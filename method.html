@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How it works: Signal, Not Noise</title>
+<meta name="description" content="Every market night, two AI agents check which headlines about S&P 500 companies really moved the stock.">
+<meta property="og:title" content="How it works: Signal, Not Noise">
+<meta property="og:description" content="Every market night, two AI agents check which headlines about S&P 500 companies really moved the stock.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2314181c'/><rect x='5' y='13' width='22' height='7' fill='%23ffe04a'/></svg>">
+<link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="index.html">Signal, <span class="faded">Not Noise</span></a>
+  <nav aria-label="Pages">
+    
+    <a href="index.html">Latest</a>
+    
+    <a href="archive.html">Archive</a>
+    
+    <a href="method.html" aria-current="page">How it works</a>
+    
+  </nav>
+</header>
+<main id="main">
+<section class="hero"><h1>How it works, and how well</h1>
+<p class="lede">Most market headlines explain nothing. The hard part is telling which ones do without inventing a story, so each step here is built to be checked.</p></section>
+
+<section class="prose">
+<h2>The pipeline</h2>
+<ol class="stages">
+<li><b>Read.</b> Every article GDELT crawled that day, from its free bulk files. Plain code keeps English market headlines that are about exactly one S&amp;P 500 company.</li>
+<li><b>Score.</b> A small model running on a laptop rates how often headlines like this come with an unusual move. An unusual move is two standard deviations beyond what the market explains, measured against that stock’s previous 120 sessions.</li>
+<li><b>Investigate.</b> When the score and the price disagree, a Claude agent gets the headline and five tools: price history, sector peers, other company news, SEC filings and similar past events. It must cite evidence for each claim.</li>
+<li><b>Challenge.</b> Plain code checks that every cited number appears in the evidence. Then a second agent argues the other side, rules on each claim and can overturn the answer. Only claims that pass both are shown.</li>
+<li><b>Publish.</b> The page shows the answer, the best objection, every lookup and what it cost.</li>
+</ol>
+<p>Each call reserves its worst-case price before it is sent, so spending cannot pass $10 a month even if the program crashes. The average page has cost 2.2¢.</p>
+</section>
+
+
+<section class="prose">
+<h2>Does the small model work?</h2>
+<p>It was tested on 30,988 headlines covering 5,334 company-days from 2 Nov 2026 to 28 Dec 2026, all later than anything it trained on. A score of 0.50 is guessing and 1.00 is perfect.</p>
+<div class="scroll"><table>
+<thead><tr><th scope="col">Model</th><th scope="col" class="num">Ranking score (AUC)</th><th scope="col" class="num">95% range</th><th scope="col" class="num">Hit rate in its top 10%</th></tr></thead>
+<tbody><tr><td>filter-v2 (embedding + coverage)</td><td class="num">0.66</td><td class="num">0.64 to 0.69</td><td class="num">27%</td></tr><tr><td>coverage only</td><td class="num">0.66</td><td class="num">0.63 to 0.68</td><td class="num">23%</td></tr><tr><td>word counts (TF-IDF)</td><td class="num">0.62</td><td class="num">0.59 to 0.65</td><td class="num">23%</td></tr><tr><td>previous stand-in (gbm-hashing-v1)</td><td class="num">0.53</td><td class="num">0.51 to 0.55</td><td class="num">13%</td></tr></tbody></table></div>
+<p class="note">It reads the day’s coverage after the close, including articles that mention the move, so this is sorting, not forecasting. Most of its skill comes from how much a company is written about. Across all test company-days, 9% had an unusual move.</p>
+</section>
+
+
+
+
+<section class="prose">
+<h2>What it cannot tell you</h2>
+<ul>
+<li>A move in the right session with a matching story is good evidence of a cause, not proof.</li>
+<li>Prices are daily. The agents see when an article came out, but not the minute the stock moved.</li>
+<li>News behind paywalls, and anything GDELT did not crawl, is invisible to it.</li>
+<li>It explains the day that just closed. It says nothing about tomorrow.</li>
+</ul>
+</section>
+</main>
+<footer>
+  <p>This is general education, not personalized financial advice.</p>
+  <p>Written by software and not reviewed by a person before publishing. Headlines belong to their publishers and link to them. News from the GDELT Project, prices from Yahoo Finance, filings from SEC EDGAR.</p>
+</footer>
+</body>
+</html>

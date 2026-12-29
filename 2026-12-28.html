@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>28 Dec 2026: Signal, Not Noise</title>
+<meta name="description" content="Every market night, two AI agents check which headlines about S&P 500 companies really moved the stock.">
+<meta property="og:title" content="28 Dec 2026: Signal, Not Noise">
+<meta property="og:description" content="Every market night, two AI agents check which headlines about S&P 500 companies really moved the stock.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2314181c'/><rect x='5' y='13' width='22' height='7' fill='%23ffe04a'/></svg>">
+<link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="index.html">Signal, <span class="faded">Not Noise</span></a>
+  <nav aria-label="Pages">
+    
+    <a href="index.html">Latest</a>
+    
+    <a href="archive.html">Archive</a>
+    
+    <a href="method.html">How it works</a>
+    
+  </nav>
+</header>
+<main id="main">
+<section class="hero">
+  <p class="date"><time datetime="2026-12-28">Monday, 28 Dec 2026</time></p>
+  <h1>13,754 market headlines.<br>
+  None survived checking.</h1>
+  <p class="lede">Each trading day, a small model reads the market news and sets aside the headlines it can judge for free. Two Claude agents investigate the puzzling ones: the first looks for what moved the stock, and the second tries to prove the first wrong.</p>
+  
+  <p class="lede"><b>None of the 130 companies in the news had an unusual day.</b> The agents checked the loudest headlines and the largest ordinary moves.</p>
+  <dl class="funnel">
+    <div><dt>market headlines read</dt><dd>13,754</dd></div>
+    <div><dt>about one S&amp;P 500 company</dt><dd>562</dd></div>
+    <div><dt>companies in the news</dt><dd>130</dd></div>
+    <div><dt>investigated by agents</dt><dd>5</dd></div>
+    <div class="last"><dt>found to have moved the stock</dt><dd>0</dd></div>
+  </dl>
+</section>
+
+<section class="cards" aria-labelledby="inv">
+  <h2 id="inv">What the agents checked</h2>
+  
+  <article class="card did_not_move">
+    <p class="who"><b>Stryker Corporation</b> <span>SYK</span></p>
+    <h3><a href="https://www.insidermonkey.com/news/stryker-syk-detracted-following-integration-noise-at-recently-acquired-inari-1881793/" rel="noopener nofollow"><span class="hl">Stryker (SYK) Detracted Following Integration Noise at Recently Acquired Inari</span></a></h3>
+    <p class="meta">insidermonkey.com, 25 Dec, 4:31 p.m. New York time</p>
+    <div class="facts">
+      <p><span class="big">+0.1%</span> that session, against −0.2% for the market</p>
+      <p><span class="big">No unusual move</span> an ordinary day for this stock</p>
+    </div>
+    <p class="summary">Stryker did nothing unusual in the 2026-12-28 session, rising only 0.1%. The article is a fund letter recap published on Christmas, and it does not report a new event that moved the stock.</p>
+    
+    <h4>What holds it up</h4>
+    <ul class="claims">
+      <li>On 2026-12-28, Stryker rose 0.1%, with an unusualness score of 0.1, far below the level of 2 that marks an unusual day. <span class="ref"><a href="#s2026-12-28-SYK-E1" data-open>E1</a></span></li><li>The headline is a recap of a fund&#39;s investor letter, and its first line describes Generation Investment Management&#39;s third-quarter letter, not a new Stryker event. <span class="ref"><a href="#s2026-12-28-SYK-E2" data-open>E2</a></span></li><li>Health care peers moved about the same way that session; the median stock moved -0.3%, and Stryker ranked 19 of 57. <span class="ref"><a href="#s2026-12-28-SYK-E3" data-open>E3</a></span></li>
+    </ul>
+    
+    
+    <h4>The strongest case against</h4>
+    <p class="objection">The stock&#39;s one-day move is small, but the article&#39;s Inari integration story could have pushed the stock on a later day, outside the session being judged.</p>
+    
+    <details>
+      <summary>Every step: 3 lookups, 0.2¢, 9 seconds</summary>
+      <ol class="steps">
+        <li><b>Investigator</b> looked up price history (E1)</li><li><b>Investigator</b> looked up other company news (E2)</li><li><b>Investigator</b> looked up sector and closest peers (E3)</li><li><b>Investigator</b> submitted an answer</li><li><b>Challenger</b> ruled on every claim</li>
+      </ol>
+      <p class="meta">1 of 4 claims did not survive checking and was dropped.</p>
+      
+      <div class="ev" id="s2026-12-28-SYK-E1">
+        <p><b>E1</b> Price history: SYK</p>
+        <pre tabindex="0">session | stock | S&amp;P 500 fund | beyond market | unusualness (z) | volume vs usual
+2026-12-18 | -0.2% | +1.5% | -0.5% | -0.2 | 2.2x
+2026-12-21 | +0.4% | +0.6% | +0.2% | +0.1 | 1.1x
+2026-12-22 | +0.2% | -0.4% | +0.3% | +0.1 | 1.1x
+2026-12-23 | +1.2% | +0.8% | +1.0% | +0.4 | 0.9x
+2026-12-24 | +1.2% | +0.8% | +1.0% | +0.4 | 0.2x
+2026-12-28 | +0.1% | -0.2% | +0.2% | +0.1 | 0.6x  &lt;- the session in question
+|z| of 2 or more is an unusual day for this stock.</pre>
+      </div>
+      
+      <div class="ev" id="s2026-12-28-SYK-E2">
+        <p><b>E2</b> Other company news: SYK</p>
+        <pre tabindex="0">13 distinct headlines (times are New York).
+  Wed 23 Dec 19:02 [prnewswire.com] INVESTOR DEADLINE: Stryker Corporation Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before February 22,2027 Deadline-SYK
+  Wed 23 Dec 20:06 [bubblear.com] SYK INVESTOR ALERT: Hagens Berman Urges Stryker Corporation (NYSE: SYK) Investors with Substantial Losses to Contact Firm Ahead of Feb. 22,2027 Lead Plaintiff Deadline
+  Thu 24 Dec 22:31 [gazettextra.com] ROSEN, LEADING INVESTOR COUNSEL, Encourages Stryker Corporation Investors to Secure Counsel...
+  Fri 25 Dec 08:46 [pr-inside.com] Pomerantz LLP Alerts Shareholders to Investor Suit Against Stryker...
+  Fri 25 Dec 15:31 [pr-inside.com] Stryker Corporation (NYSE: SYK) Investors: Class Action Lawsuit Filed...
+  Fri 25 Dec 16:31 [insidermonkey.com] Stryker (SYK) Detracted Following Integration Noise at Recently Acquired Inari
+  Fri 25 Dec 20:00 [wallstreet-online.de] Kaplan Fox Reminds Stryker Corporation (SYK) Investors with Significant Losses to Seek a Leadership Role Before Deadline on February 22,2027
+  Sat 26 Dec 13:31 [pr-inside.com] Pomerantz LLP Advises Shareholders of Class Action Against Stryker...
+  Sat 26 Dec 13:31 [pr-inside.com] Pomerantz LLP Alerts Shareholders to Investor Suit Filed Against Stryker...
+  Sat 26 Dec 22:16 [pr-inside.com] ROSEN, GLOBAL INVESTOR COUNSEL, Encourages Stryker Corporation Investors...
+  Sun 27 Dec 11:16 [pr-inside.com] Pomerantz LLP Advises Shareholders of Class Action Filing Against Stryker...
+  Sun 27 Dec 11:16 [pr-inside.com] Pomerantz LLP Alerts Shareholders to Investor Suit Involving Stryker...
+  Mon 28 Dec 15:46 [prnewswire.com] SYK Investors Have Opportunity to Lead Stryker Corporation Securities Fraud Lawsuit</pre>
+      </div>
+      
+      <div class="ev" id="s2026-12-28-SYK-E3">
+        <p><b>E3</b> Sector and closest peers: SYK</p>
+        <pre tabindex="0">Health Care: 56 other S&amp;P 500 companies on 2026-12-28.
+Median stock move -0.3%; SYK ranked 19 of 57 by return.
+Stocks that usually move with it most:
+  ZBH: -0.6% (z -0.2, correlation 0.78)
+  STE: -0.5% (z -0.3, correlation 0.71)
+  BDX: +0.3% (z +0.2, correlation 0.64)
+  ISRG: -0.4% (z -0.1, correlation 0.63)
+  GEHC: +1.0% (z +0.5, correlation 0.61)
+  BSX: -0.0% (z +0.0, correlation 0.60)</pre>
+      </div>
+      
+    </details>
+  </article>
+  
+  <article class="card did_not_move">
+    <p class="who"><b>Apple Inc.</b> <span>AAPL</span></p>
+    <h3><a href="https://www.digbycourier.ca/tech-lifts-shares-hours-after-apples-earnings-markets-wrap/" rel="noopener nofollow"><span class="hl">Tech lifts shares hours after Apple&#39;s earnings: Markets wrap</span></a></h3>
+    <p class="meta">digbycourier.ca, 28 Dec, 1:31 p.m. New York time</p>
+    <div class="facts">
+      <p><span class="big">−0.6%</span> that session, against −0.2% for the market</p>
+      <p><span class="big">No unusual move</span> an ordinary day for this stock</p>
+    </div>
+    <p class="summary">Apple&#39;s stock did not have an unusual day on 2026-12-28. It fell 0.6%, a move well within its normal range, and the headline is a market recap that names no new cause.</p>
+    
+    <h4>What holds it up</h4>
+    <ul class="claims">
+      <li>On 2026-12-28 Apple&#39;s stock fell 0.6%, which is not an unusual day for the stock. <span class="ref"><a href="#s2026-12-28-AAPL-E1" data-open>E1</a></span></li><li>The unusualness score for Apple on 2026-12-28 was -0.3, well below the 2 or more that marks an unusual day. <span class="ref"><a href="#s2026-12-28-AAPL-E1" data-open>E1</a></span></li><li>Apple&#39;s sector peers were roughly flat that day, with a median move of -0.1%, and Apple ranked 49 of 73 by return. <span class="ref"><a href="#s2026-12-28-AAPL-E4" data-open>E4</a></span></li><li>No major SEC filings from Apple appeared in the ten days before the close, so no company filing explains a move. <span class="ref"><a href="#s2026-12-28-AAPL-E3" data-open>E3</a></span></li><li>The headline is a market wrap published at 13:31 New York time that reports no new Apple event of its own. <span class="ref"><a href="#s2026-12-28-AAPL-E2" data-open>E2</a></span></li>
+    </ul>
+    
+    
+    <h4>The strongest case against</h4>
+    <p class="objection">The headline names Apple&#39;s earnings, which could be a real event the stock reacted to, but the stock&#39;s move was too small to be unusual anyway.</p>
+    
+    <details>
+      <summary>Every step: 4 lookups, 0.2¢, 9 seconds</summary>
+      <ol class="steps">
+        <li><b>Investigator</b> looked up price history (E1)</li><li><b>Investigator</b> looked up other company news (E2)</li><li><b>Investigator</b> looked up SEC filings (E3)</li><li><b>Investigator</b> looked up sector and closest peers (E4)</li><li><b>Investigator</b> submitted an answer</li><li><b>Challenger</b> ruled on every claim</li>
+      </ol>
+      
+      
+      <div class="ev" id="s2026-12-28-AAPL-E1">
+        <p><b>E1</b> Price history: AAPL</p>
+        <pre tabindex="0">session | stock | S&amp;P 500 fund | beyond market | unusualness (z) | volume vs usual
+2026-12-18 | +2.7% | +1.5% | +2.1% | +1.4 | 3.3x
+2026-12-21 | +1.3% | +0.6% | +1.0% | +0.7 | 0.8x
+2026-12-22 | -0.1% | -0.4% | +0.0% | +0.0 | 0.7x
+2026-12-23 | +0.3% | +0.8% | -0.1% | -0.1 | 0.5x
+2026-12-24 | +0.9% | +0.8% | +0.6% | +0.4 | 0.3x
+2026-12-28 | -0.6% | -0.2% | -0.5% | -0.3 | 0.5x  &lt;- the session in question
+|z| of 2 or more is an unusual day for this stock.</pre>
+      </div>
+      
+      <div class="ev" id="s2026-12-28-AAPL-E2">
+        <p><b>E2</b> Other company news: AAPL</p>
+        <pre tabindex="0">30 distinct headlines (times are New York).
+  Wed 23 Dec 19:30 [thehindu.com] Apple growers foresee a bitter future under India-U.S. trade deal
+  Thu 24 Dec 09:02 [freshplaza.com] &#34;Apple prices are reasonable, but current stock levels could support a further increase of 20 to 30 cents&#34;
+  Thu 24 Dec 12:39 [foreignpolicyjournal.com] Apple (NASDAQ: AAPL) Carries A Hidden $75-Per-Share AI Premium That Markets Have Yet To Price In, Analyst Says
+  Thu 24 Dec 16:00 [fool.com] Apple&#39;s New Way to Pay for an iPhone Could Keep Upgrades Coming in 2027
+  Fri 25 Dec 07:01 [fda.gov] Ballerina Farm Issues Voluntary Recall on Tomato Relish and Chunky Pear &amp; Apple Sauce Because of Possible Health Risk
+  Fri 25 Dec 08:31 [247wallst.com] Apple&#39;s $275 Billion China Bet and What It Means for Investors Now
+  Fri 25 Dec 11:03 [foreignpolicyjournal.com] Apple (NASDAQ: AAPL) Is Sitting On $75-Per-Share In Unrecognized AI Value, Yorkville Ives Argues
+  Fri 25 Dec 15:32 [bgr.com] 5 Software Upgrades That Could Make 2027 A Big Year For Apple-BGR
+  Sat 26 Dec 08:47 [moneycontrol.com] Vijay Sales Apple Days sale: iPhone 18 Pro at Rs 1,41,390, iPhone Duo at Rs 2,72,490 with bank offers- Moneycontrol.com
+  Sat 26 Dec 12:00 [liverpoolecho.co.uk] Shoppers nab &#39;sleek&#39; £65 Apple iPad Air in limited time deal
+  Sat 26 Dec 15:22 [manchestereveningnews.co.uk] Apple Watch Boxing Day deal sees £230 smartwatch drop to under £130
+  Sat 26 Dec 16:45 [9to5mac.com] Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it-9to5Mac
+  Sat 26 Dec 17:13 [thenews.com.pk] Gwyneth Paltrow&#39;s kids Apple and Moses share Christmas cookies with fans
+  Sun 27 Dec 02:38 [livemint.com] Discounts on Apple products: Vijay Sales offers for premium iPhones and MacBooks; check no-cost EMI options and more | Mint
+  Sun 27 Dec 11:01 [digbycourier.ca] Sources say Apple will be sued by the Biden administration in a major antitrust case
+  Sun 27 Dec 12:30 [cultofmac.com] Today in Apple history: Second-gen Apple TV hits 1 million sales
+  Mon 28 Dec 04:16 [digbycourier.ca] Apple holiday forecast disappoints on iPad, wearable demand; Stocks ace
+  Mon 28 Dec 08:17 [timesofindia.indiatimes.com] Apple CEO John Ternus on where his inspiration comes from: A lot of times for me, inspiration happens when I&#39;m out on...
+  Mon 28 Dec 10:11 [mashable.com] Apple Watch Series 12 deal: Save 18% on the 46mm model
+  Mon 28 Dec 11:17 [aol.com] Stock Of The Year: Apple
+  Mon 28 Dec 11:25 [cultofmac.com] Today in Apple history: Stock &#39;backdating&#39; scandal hits Steve Jobs
+  Mon 28 Dec 13:31 [digbycourier.ca] Tech lifts shares hours after Apple&#39;s earnings: Markets wrap</pre>
+      </div>
+      
+      <div class="ev" id="s2026-12-28-AAPL-E3">
+        <p><b>E3</b> SEC filings: AAPL</p>
+        <pre tabindex="0">No major filings in the ten days before the close.</pre>
+      </div>
+      
+      <div class="ev" id="s2026-12-28-AAPL-E4">
+        <p><b>E4</b> Sector and closest peers: AAPL</p>
+        <pre tabindex="0">Information Technology: 72 other S&amp;P 500 companies on 2026-12-28.
+Median stock move -0.1%; AAPL ranked 49 of 73 by return.
+Stocks that usually move with it most:
+  GDDY: -0.8% (z -0.2, correlation 0.40)
+  HPQ: -0.7% (z -0.2, correlation 0.37)
+  TYL: +0.7% (z +0.3, correlation 0.36)
+  IT: -0.3% (z -0.1, correlation 0.32)
+  ADSK: -0.8% (z -0.3, correlation 0.31)
+  CDW: +0.3% (z +0.2, correlation 0.30)</pre>
+      </div>
+      
+    </details>
+  </article>
+  
+  <article class="card did_not_move">
+    <p class="who"><b>PepsiCo</b> <span>PEP</span></p>
+    <h3><a href="https://www.digbycourier.ca/pepsi-stock-rises-after-earnings-and-guidance-boost/" rel="noopener nofollow"><span class="hl">Pepsi stock rises after earnings and guidance boost</span></a></h3>
+    <p class="meta">digbycourier.ca, 27 Dec, 1:16 p.m. New York time</p>
+    <div class="facts">
+      <p><span class="big">−0.4%</span> that session, against −0.2% for the market</p>
+      <p><span class="big">No unusual move</span> an ordinary day for this stock</p>
+    </div>
+    <p class="summary">PepsiCo&#39;s stock did not have an unusual day on December 28. It fell 0.4%, and the article describes an old quarterly report, not new news.</p>
+    
+    <h4>What holds it up</h4>
+    <ul class="claims">
+      <li>On the session in question, PEP fell 0.4%, which is not an unusual day for the stock (z of -0.3). <span class="ref"><a href="#s2026-12-28-PEP-E1" data-open>E1</a></span></li><li>The headline was published Sunday, December 27, after the close, and the article describes a quarter ended in June, so it does not report a new event for the December 28 session. <span class="ref"><a href="#s2026-12-28-PEP-E2" data-open>E2</a></span></li><li>No major SEC filings were made in the ten days before the close, so no new earnings release explains a move. <span class="ref"><a href="#s2026-12-28-PEP-E3" data-open>E3</a></span></li>
+    </ul>
+    
+    
+    <h4>The strongest case against</h4>
+    <p class="objection">An Elliott activist report hit during the December 28 session and could have pushed the stock down. But the stock&#39;s move was too small to be unusual, so there is nothing to explain.</p>
+    
+    <details>
+      <summary>Every step: 4 lookups, 0.2¢, 15 seconds</summary>
+      <ol class="steps">
+        <li><b>Investigator</b> looked up price history (E1)</li><li><b>Investigator</b> looked up other company news (E2)</li><li><b>Investigator</b> looked up SEC filings (E3)</li><li><b>Investigator</b> looked up sector and closest peers (E4)</li><li><b>Investigator</b> submitted an answer</li><li><b>Challenger</b> ruled on every claim</li>
+      </ol>
+      <p class="meta">1 of 4 claims did not survive checking and was dropped.</p>
+      
+      <div class="ev" id="s2026-12-28-PEP-E1">
+        <p><b>E1</b> Price history: PEP</p>
+        <pre tabindex="0">session | stock | S&amp;P 500 fund | beyond market | unusualness (z) | volume vs usual
+2026-12-18 | +2.1% | +1.5% | +2.3% | +1.6 | 3.1x
+2026-12-21 | -1.8% | +0.6% | -1.8% | -1.2 | 1.0x
+2026-12-22 | +1.7% | -0.4% | +1.7% | +1.2 | 0.6x
+2026-12-23 | +0.4% | +0.8% | +0.4% | +0.3 | 0.5x
+2026-12-24 | +1.6% | +0.8% | +1.7% | +1.2 | 0.3x
+2026-12-28 | -0.4% | -0.2% | -0.4% | -0.3 | 0.5x  &lt;- the session in question
+|z| of 2 or more is an unusual day for this stock.</pre>
+      </div>
+      
+      <div class="ev" id="s2026-12-28-PEP-E2">
+        <p><b>E2</b> Other company news: PEP</p>
+        <pre tabindex="0">7 distinct headlines (times are New York).
+  Thu 24 Dec 04:30 [fool.com] Prediction: Here&#39;s What $10,000 in PepsiCo Could Pay You in Dividends by 2036
+  Sat 26 Dec 19:46 [aol.com] PepsiCo Just Moved to Cut 1,000 Jobs. A Widow Who Bought Its Stock in 2000 Earns a 16% Yield on Her Money. Here’s What the Cuts Do to Her Dividend Check
+  Sat 26 Dec 21:01 [aol.com] A Retired IRS Auditor Lived on Her Pension and Left $22 Million at 101. Her PepsiCo Shares Would Now Pay About $320,000 a Year. Here’s What $100,000 of the Stock Pays a 6
+  Sun 27 Dec 13:16 [digbycourier.ca] Pepsi stock rises after earnings and guidance boost
+  Mon 28 Dec 06:17 [digbycourier.ca] PepsiCo (PEP) Q4 2023 Earnings
+  Mon 28 Dec 10:02 [esmmagazine.com] Activist Investor Elliott Ramps Up Pressure On PepsiCo, WSJ Reports | ESM Magazine
+  Mon 28 Dec 11:33 [247wallst.com] What Would $10,000 in Pepsi Look Like After Reinvesting Every Dividend for 15 Years?</pre>
+      </div>
+      
+      <div class="ev" id="s2026-12-28-PEP-E3">
+        <p><b>E3</b> SEC filings: PEP</p>
+        <pre tabindex="0">No major filings in the ten days before the close.</pre>
+      </div>
+      
+      <div class="ev" id="s2026-12-28-PEP-E4">
+        <p><b>E4</b> Sector and closest peers: PEP</p>
+        <pre tabindex="0">Consumer Staples: 34 other S&amp;P 500 companies on 2026-12-28.
+Median stock move +0.6%; PEP ranked 26 of 35 by return.
+Stocks that usually move with it most:
+  MDLZ: +0.7% (z +0.5, correlation 0.69)
+  CL: -0.6% (z -0.5, correlation 0.68)
+  KO: +0.8% (z +0.7, correlation 0.67)
+  COST: +0.1% (z +0.1, correlation 0.64)
+  MKC: +1.3% (z +0.6, correlation 0.63)
+  PG: -0.6% (z -0.5, correlation 0.63)</pre>
+      </div>
+      
+    </details>
+  </article>
+  
+  <article class="card did_not_move">
+    <p class="who"><b>EQT Corporation</b> <span>EQT</span></p>
+    <h3><a href="https://dailypioneer.com/business/straive-files-draft-papers-for-rs-3000-cr-ipo-entire-issue-to-be-ofs-by-eqt" rel="noopener nofollow"><span class="hl">Straive files draft papers for Rs 3,000-cr IPO; entire issue to be OFS by EQT</span></a></h3>
+    <p class="meta">dailypioneer.com, 25 Dec, 7:16 a.m. New York time</p>
+    <div class="facts">
+      <p><span class="big">−3.6%</span> that session, against −0.2% for the market</p>
+      <p><span class="big">No unusual move</span> an ordinary day for this stock</p>
+    </div>
+    <p class="summary">The headline is about Straive&#39;s Indian IPO, a portfolio company of the private firm EQT AB. The stock in question is EQT Corp, a US gas producer, which fell 3.6% on 2026-12-28, not an unusual enough day to count as a headline-driven move.</p>
+    
+    <h4>What holds it up</h4>
+    <ul class="claims">
+      <li>EQT&#39;s move on 2026-12-28 was -3.6%, with an unusualness score of -1.8, below the level of 2 that marks an unusual day for this stock. <span class="ref"><a href="#s2026-12-28-EQT-E1" data-open>E1</a></span></li><li>Energy peer EXE also fell sharply on 2026-12-28 (-4.4%, z -2.4, correlation 0.84), while most other energy stocks were flat, pointing to a sector-specific move rather than the Straive IPO news. <span class="ref"><a href="#s2026-12-28-EQT-E3" data-open>E3</a></span></li>
+    </ul>
+    
+    
+    <h4>The strongest case against</h4>
+    <p class="objection">EQT fell 3.6% on the session, the same day EXE fell 4.4%, so a shared energy-sector cause may explain the drop better than the sector-wide claim alone suggests.</p>
+    
+    <details>
+      <summary>Every step: 3 lookups, 0.2¢, 11 seconds</summary>
+      <ol class="steps">
+        <li><b>Investigator</b> looked up price history (E1)</li><li><b>Investigator</b> looked up other company news (E2)</li><li><b>Investigator</b> looked up sector and closest peers (E3)</li><li><b>Investigator</b> submitted an answer</li><li><b>Challenger</b> ruled on every claim</li>
+      </ol>
+      <p class="meta">1 of 3 claims did not survive checking and was dropped.</p>
+      
+      <div class="ev" id="s2026-12-28-EQT-E1">
+        <p><b>E1</b> Price history: EQT</p>
+        <pre tabindex="0">session | stock | S&amp;P 500 fund | beyond market | unusualness (z) | volume vs usual
+2026-12-18 | +2.6% | +1.5% | +2.3% | +1.2 | 1.9x
+2026-12-21 | -1.2% | +0.6% | -1.4% | -0.7 | 0.9x
+2026-12-22 | +4.4% | -0.4% | +4.5% | +2.4 | 1.1x
+2026-12-23 | -0.3% | +0.8% | -0.5% | -0.2 | 0.5x
+2026-12-24 | +1.1% | +0.8% | +0.9% | +0.5 | 0.3x
+2026-12-28 | -3.6% | -0.2% | -3.6% | -1.8 | 0.7x  &lt;- the session in question
+|z| of 2 or more is an unusual day for this stock.</pre>
+      </div>
+      
+      <div class="ev" id="s2026-12-28-EQT-E2">
+        <p><b>E2</b> Other company news: EQT</p>
+        <pre tabindex="0">6 distinct headlines (times are New York).
+  Fri 25 Dec 02:09 [business-standard.com] EQT-backed AI services firm Straive files for ₹3,000 crore IPO in India
+  Fri 25 Dec 03:46 [rediff.com] EQT-Backed Straive Seeks Rs 3,000 Crore Via IPO
+  Fri 25 Dec 05:01 [dealstreetasia.com] EQT-backed Singapore AI services firm Straive files for India IPO
+  Fri 25 Dec 07:16 [dailypioneer.com] Straive files draft papers for Rs 3,000-cr IPO; entire issue to be OFS by EQT
+  Fri 25 Dec 08:20 [livemint.com] EQT-backed Straive files DRHP for ₹3,000 crore IPO; entire issue to be OFS — check details | Company Business News
+  Sat 26 Dec 02:46 [vccircle.com] EQT-backed AI services firm Straive files for $323-mn IPO</pre>
+      </div>
+      
+      <div class="ev" id="s2026-12-28-EQT-E3">
+        <p><b>E3</b> Sector and closest peers: EQT</p>
+        <pre tabindex="0">Energy: 20 other S&amp;P 500 companies on 2026-12-28.
+Median stock move +0.3%; EQT ranked 20 of 21 by return.
+Stocks that usually move with it most:
+  EXE: -4.4% (z -2.4, correlation 0.84)
+  DVN: -0.4% (z -0.2, correlation 0.57)
+  FANG: +0.0% (z +0.0, correlation 0.54)
+  OXY: +1.0% (z +0.5, correlation 0.54)
+  APA: +1.2% (z +0.4, correlation 0.54)
+  EOG: +0.5% (z +0.2, correlation 0.53)</pre>
+      </div>
+      
+    </details>
+  </article>
+  
+  <article class="card did_not_move">
+    <p class="who"><b>Dollar Tree</b> <span>DLTR</span></p>
+    <h3><a href="https://www.ibtimes.com.au/dollar-tree-shares-rise-value-shoppers-sales-outlook-1882108" rel="noopener nofollow"><span class="hl">Dollar Tree Stock Rises Above $150 and Nears a 52-Week High as Shoppers of All Incomes Hunt for Lower Prices</span></a></h3>
+    <p class="meta">ibtimes.com.au, 28 Dec, 10:14 a.m. New York time</p>
+    <div class="facts">
+      <p><span class="big">+4.3%</span> that session, against −0.2% for the market</p>
+      <p><span class="big">No unusual move</span> the wider sector or market explains it better</p>
+    </div>
+    <p class="summary">Dollar Tree rose 4.3% on December 28, but that was not an unusual day for the stock, and its closest peer Dollar General rose 3.5% the same day. The headline is a price recap with no new company event behind it.</p>
+    
+    <h4>What holds it up</h4>
+    <ul class="claims">
+      <li>The stock&#39;s move on 2026-12-28 was +4.3%, with an unusualness score of +1.7, below the level of 2 that marks an unusual day for this stock. <span class="ref"><a href="#s2026-12-28-DLTR-E1" data-open>E1</a></span></li><li>Dollar General, the stock that usually moves most with Dollar Tree, rose 3.5% the same session, and Target rose 2.7%. <span class="ref"><a href="#s2026-12-28-DLTR-E3" data-open>E3</a></span></li><li>The only company headline in the session is this price recap, and no major SEC filing was made in the ten days before the close. <span class="ref"><a href="#s2026-12-28-DLTR-E2" data-open>E2</a>, <a href="#s2026-12-28-DLTR-E4" data-open>E4</a></span></li>
+    </ul>
+    
+    
+    <h4>The strongest case against</h4>
+    <p class="objection">The article&#39;s first line cites an upgraded earnings forecast, which could be a real company event, but no filing or company headline in the evidence confirms any such upgrade.</p>
+    
+    <details>
+      <summary>Every step: 4 lookups, 0.2¢, 9 seconds</summary>
+      <ol class="steps">
+        <li><b>Investigator</b> looked up price history (E1)</li><li><b>Investigator</b> looked up other company news (E2)</li><li><b>Investigator</b> looked up sector and closest peers (E3)</li><li><b>Investigator</b> looked up SEC filings (E4)</li><li><b>Investigator</b> submitted an answer</li><li><b>Challenger</b> ruled on every claim</li>
+      </ol>
+      
+      
+      <div class="ev" id="s2026-12-28-DLTR-E1">
+        <p><b>E1</b> Price history: DLTR</p>
+        <pre tabindex="0">session | stock | S&amp;P 500 fund | beyond market | unusualness (z) | volume vs usual
+2026-12-18 | +2.5% | +1.5% | +1.9% | +0.7 | 1.8x
+2026-12-21 | -3.7% | +0.6% | -4.0% | -1.5 | 0.6x
+2026-12-22 | +1.0% | -0.4% | +1.2% | +0.5 | 0.6x
+2026-12-23 | +0.7% | +0.8% | +0.4% | +0.1 | 0.5x
+2026-12-24 | -0.5% | +0.8% | -0.8% | -0.3 | 0.3x
+2026-12-28 | +4.3% | -0.2% | +4.3% | +1.7 | 1.2x  &lt;- the session in question
+|z| of 2 or more is an unusual day for this stock.</pre>
+      </div>
+      
+      <div class="ev" id="s2026-12-28-DLTR-E2">
+        <p><b>E2</b> Other company news: DLTR</p>
+        <pre tabindex="0">1 distinct headlines (times are New York).
+  Mon 28 Dec 10:14 [ibtimes.com.au] Dollar Tree Stock Rises Above $150 and Nears a 52-Week High as Shoppers of All Incomes Hunt for Lower Prices</pre>
+      </div>
+      
+      <div class="ev" id="s2026-12-28-DLTR-E3">
+        <p><b>E3</b> Sector and closest peers: DLTR</p>
+        <pre tabindex="0">Consumer Staples: 34 other S&amp;P 500 companies on 2026-12-28.
+Median stock move +0.5%; DLTR ranked 1 of 35 by return.
+Stocks that usually move with it most:
+  DG: +3.5% (z +1.6, correlation 0.71)
+  TGT: +2.7% (z +1.4, correlation 0.70)
+  PG: -0.6% (z -0.5, correlation 0.54)
+  CL: -0.6% (z -0.5, correlation 0.53)
+  CHD: -2.1% (z -1.6, correlation 0.53)
+  COST: +0.1% (z +0.1, correlation 0.52)</pre>
+      </div>
+      
+      <div class="ev" id="s2026-12-28-DLTR-E4">
+        <p><b>E4</b> SEC filings: DLTR</p>
+        <pre tabindex="0">No major filings in the ten days before the close.</pre>
+      </div>
+      
+    </details>
+  </article>
+  
+</section>
+
+
+
+
+<section class="wall">
+  <h2>The rest of the day’s company news</h2>
+  <p class="note">One headline per company, 109 of 130 shown. The marked ones came with an unusual move, whatever caused it.</p>
+  <p class="tape"><span>Bumi Atsiri breaks Indonesia’s IPO drought amid MSCI downgrade threat | FinanceAsia</span> <i>·</i> <span>American Express Stock: Are Credit Card Delinquencies Rising?</span> <i>·</i> <span>Kaplan Fox Encourages lululemon athletica inc. (LULU) Investors Seeking Recovery to Contact the Firm Before January 4,2027</span> <i>·</i> <span>Verizon Has Rarely Had a Year This Good. History Says What Its Stock Tends to Do Next.</span> <i>·</i> <span>A Four-Day Gap In Walmart (NASDAQ: WMT) Stock Sales Saves A Retiree $5,600 In Federal Taxes</span> <i>·</i> <span>Anti-Obesity Drug Market Eyes $108 Billion By 2030 As Eli Lilly (NYSE: LLY) And Novo Nordisk (NYSE: NVO) Fuel GLP-1 Race</span> <i>·</i> <span>GE Vernova (NYSE: GEV) Generates $15.3 Billion In Nine-Month Free Cash Flow, Nearly Four Times Its Adjusted EBITDA, As Orders Surge And Trench Deal Reshapes Grid Strategy</span> <i>·</i> <span>Broadcom boosts revenue forecast from AI chips, reveals stock split</span> <i>·</i> <span>Marathon Petroleum (MPC) Why This Cheap Energy Giant Could Surprise Wall Street</span> <i>·</i> <span>Altria Just Made a &#39;Best and Final&#39; $40 Billion Offer for a British Rival. A 70-Year-Old Bought 2,000 Shares the Day Before the FDA&#39;s 2017 Nicotine Shock, and It Took Almost Nine Years to Get His Price Back</span> <i>·</i> <span>Rockwell Automation’s Improving Earnings Tell Only Half the Story for Jim Cramer</span> <i>·</i> <span>Texas Instruments Sales Jumped 28%. Are Investors Pricing In Peak Earnings?</span> <i>·</i> <span>KKR-backed Vertis InvIT files draft papers for public offer | Stock Market News</span> <i>·</i> <span>Kaplan Fox Encourages Everest Group, Ltd. (NYSE: EG) Investors with...</span> <i>·</i> <span>Straive files draft papers for Rs 3,000-cr IPO; entire issue to be OFS by EQT</span> <i>·</i> <span>Visa and Mastercard Stocks Just Hit Records in a Quarter When the S&amp;P 500 Is Down</span> <i>·</i> <span>Montreal landlord sues Airbnb over fire that killed seven in $22M lawsuit</span> <i>·</i> <span>Senate Confirms Top Pentagon Nominees as GM Defense Wins Tomahawk Parts Deal</span> <i>·</i> <span>Fortinet Stock Is Up 70% From Its Post-Crash Low. Time to Take Profits Above $200?</span> <i>·</i> <span>Who is Aman Bhutani? GoDaddy CEO flags 3 mistakes candidates make during job interviews | Today News</span> <i>·</i> <span>Here’s What Supports Intercontinental Exchange (ICE) in Q3</span> <i>·</i> <span>Strong Execution and Market Share Expansion Position TJX Companies (TJX) for Long-Term Growth</span> <i>·</i> <span>Higher Interest Rates Weighed on Vulcan Materials’ (VMC) Performance</span> <i>·</i> <span>American Tower Stock Is Up 10 Days in a Row, Tying Its Longest Streak Ever</span> <i>·</i> <span>Take-Two Stock Is Lower Than the Day Before GTA 6 Launch Despite It Making $3.79 Billion on Day One</span> <i>·</i> <span>Amazon stock rises after earnings beat</span> <i>·</i> <span>“The Bulk Power Overhang Is Over”: Why Generac Stock Keeps Surging</span> <i>·</i> <span>PayPal Stock at 11 Times Earnings, Below a Rejected Buyout Price: Is It a Bargain?</span> <i>·</i> <span>Nike’s Financial Results Miss Estimates As Sales Decline</span> <i>·</i> <span>INTC DEADLINE: ROSEN, TOP-RANKED INVESTOR COUNSEL, Encourages Intel...</span> <i>·</i> <span>Starbucks Is About to Beat McDonald’s Stock for the First Time Since 2020</span> <i>·</i> <span>Stryker (SYK) Detracted Following Integration Noise at Recently Acquired Inari</span> <i>·</i> <span>Here&#39;s What $10,000 in NextEra Energy Would Pay You in Dividends in 2027</span> <i>·</i> <span>Palo Alto Networks to Acquire Clutch Security to Strengthen AI Agent Identity Protection</span> <i>·</i> <span>Qualcomm&#39;s (NASDAQ: QCOM) $18B China Revenue Base Faces Fresh Threat From MATCH Act Chip Export Controls</span> <i>·</i> <span>Accenture Q1 results point to steady demand and gradual recovery for Indian IT</span> <i>·</i> <span>The U.S. Navy has awarded a $37 million contract to Huntington Ingalls Industries – The Lao Times</span> <i>·</i> <span>Zscaler Stock Trades $5 Below CrowdStrike’s Offer. Free Money or a Trap?</span> <i>·</i> <span>Anthropic (ANT) Surpasses Meta (NASDAQ: META) In Market Value Despite Earning A Fraction Of Its Revenue</span> <i>·</i> <span>Wall Street Bullishness On RTX Corporation (NYSE: RTX) Clashes With Quantitative Hold Signal</span> <i>·</i> <span>Berkshire Hathaway: NYSE Says Glitch Resolved That Showed 99.97% Share</span> <i>·</i> <span>Coinbase CEO Brian Armstrong Takes On Stock Exchanges With Trades That Stay Open Overnight</span> <i>·</i> <span>Here’s How Many AbbVie Shares You’d Need to Own to Collect $10,000 in Yearly Dividends</span> <i>·</i> <span>AppLovin vs. Pinterest: What Revenue Trends Over the Past Eight Quarters Tell Investors</span> <i>·</i> <span>ROSEN, NATIONAL TRIAL LAWYERS, Encourages ServiceNow, Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action-NOW</span> <i>·</i> <span>Cisco Just Jumped 5% Into an Earnings Report That Has Moved the Stock 8% or More Three Times Running</span> <i>·</i> <span>Palantir CEO Alex Karp sends strong warning to wealthy Americans</span> <i>·</i> <span>Michael Burry Is Betting a Buyer Will Pay Up to $120 a Share for Fiserv</span> <i>·</i> <span>Costco’s Profit Just Jumped 26% and the Stock Barely Moved. Here’s Why</span> <i>·</i> <span>Zoetis: Bargain at 13x Earnings or a Moat That&#39;s Gone?</span> <i>·</i> <span>Nearly a dozen San Diego County stores to be sold under Kroger-Albertsons merger-NBC 7 San Diego</span> <i>·</i> <span>Xylem Analytics Germany Sales GmbH &amp; Co. KG-Weilheim in Oberbayern, Germany</span> <i>·</i> <span>Baker Hughes secures long-term services deal for Rio Grande LNG facility</span> <i>·</i> <span>Merck Just Raised Its Dividend but the Drug Behind Nearly Half Its Revenue Faces a 2028 Patent Cliff</span> <i>·</i> <span>Direct Sales Agent Specialist at Allstate / Insurance Journal Jobs</span> <i>·</i> <span>Pepsi stock rises after earnings and guidance boost</span> <i>·</i> <span>Here&#39;s How Much Phillips 66 Stock You&#39;d Need to Own to Collect $2,000 a Month in Passive Income</span> <i>·</i> <span>Why Keurig Dr Pepper Inc. (KDP) Could Be a Top Consumer Staples Stock for 2027</span> <i>·</i> <span>Johnson &amp; Johnson Has Raised Its Dividend 64 Years in a Row. History Says Year 65 Arrives in 2027.</span> <i>·</i> <span>Amgen Is Up Nearly 50% This Year and Just Raised Its Dividend Another 4.8%</span> <i>·</i> <span>Realty Income&#39;s 5 Dividend Hikes This Year Added Up to Only 1.7%. Here&#39;s When I Expect the Payout to Double.</span> <i>·</i> <span>Dow Jones Top Company Headlines at 9 PM ET: Luxury&#39;s Hottest Growth Trend Is Off-Limits to Investors | Disney...</span> <i>·</i> <span>Salesforce brings AWS Marketplace sales to New Zealand</span> <i>·</i> <span>Wells Fargo (WFC) 2Q 2023 Earnings</span> <i>·</i> <span>U.S. stocks fall as early gains fade ahead of Oracle results</span> <i>·</i> <span>Sixth Circuit Allows FedEx a Foreign Tax Credit on Earnings Not Taxed in the United States</span> <i>·</i> <span>Wearable Heart Monitoring Devices Market to Reach US$10.66 Billion by 2035 at 13.8% CAGR; BioIntelliSense Secures FDA Clearance for BioButton Pro Continuous Wearable Patient Monitoring System-Key Players: Medtronic, VitalConnect, Abbott</span> <i>·</i> <span>Alphabet Stock Is Headed for a Losing Year. History Says What Happens to &#34;Magnificent Seven&#34; Stocks After One.</span> <i>·</i> <span>Halliburton wins GranMorgu drilling contract offshore Suriname</span> <i>·</i> <span>Outlook 2027: Heidi Fischer, Cboe Global Markets-Traders Magazine</span> <i>·</i> <span>Medical Grade Molecular Sieve Market Growth Outlook: US$195 Million Business Opportunity by 2032 | Honeywell, Arkema, Tosoh Corporation, BASF</span> <i>·</i> <span>Corning Stock Is Back Below Its Dot-Com Peak From 2000. Here&#39;s Why I Don&#39;t Think History Is Repeating.</span> <i>·</i> <span>737 Boeing Revises Guidance, Delays Maximum Inspections</span> <i>·</i> <span>Alphamin Resources Corp (APH) Share Price, Chart, SENS and Consensus | Sharenet</span> <i>·</i> <span>Booking CEO Glenn Fogel: People continue to spend on travel despite economic concerns-Australian Bloggers</span> <i>·</i> <span>McDonald&#39;s (MCD) Q2 2024 Earnings</span> <i>·</i> <span>NYT Shares Fall to 10-year Low After Morgan Stanley Cashes Out</span> <i>·</i> <span>Pfizer Fell 5% Over 3 Months: This Wall Street Pro Expects 27% Gains Moving Forward</span> <i>·</i> <span>State Farm Agrees to Keep Paying Living Expenses for Eaton and Palisades Fire Victims Through January 24, but the Lawsuit Is Not Over » Live Insurance News</span> <i>·</i> <span>Stock Market Today: Dow Falls After Trump&#39;s &#39;Precision Strike&#39; On Cuba; Nvidia Shares Tumble (Live Coverage)</span> <i>·</i> <span>Goldman Sachs (GS) Earnings 3Q 2023</span> <i>·</i> <span>Tapestry and Capri announce a luxury mega merger</span> <i>·</i> <span>Dollar Tree Stock Rises Above $150 and Nears a 52-Week High as Shoppers of All Incomes Hunt for Lower Prices</span> <i>·</i> <span>United Airlines CEO blasts FAA call to cancel, delay flights amid bad weather</span> <i>·</i> <span>Why Micron Stock Dropped on Monday</span> <i>·</i> <span>Class Action Lawsuit Filed: Lennar Corporation (LEN) - Lead Plaintiff...</span> <i>·</i> <span>Netflix stock Burry warning: big dumb deal risk after 30% fall</span> <i>·</i> <span>Chipotle Made Long-Term Investors a Fortune but the Last 5 Years Tell a Different Story</span> <i>·</i> <span>Tesla Stock Drops Nearly 3% as Delivery Report, Cybercab Pause and Failed SpaceX Merger Talks Worry Investors</span> <i>·</i> <span>Bank of America reveals its top chip-stock picks for 2027</span> <i>·</i> <span>Why Sandisk Stock Dropped on Monday</span> <i>·</i> <span>Lawsuit accuses Corteva of misleading investors about $250M inventory buildup in Brazil-Inside INdiana Business</span> <i>·</i> <span>Her Father Gave Her $6,626 of AT&amp;T Stock Between 1955 and 1962. She Reinvested the Dividends and Kept Every Spinoff. By 1999 She Had 10 Stocks Worth More Than $1 Million</span> <i>·</i> <span>Equifax lawsuit settlement claim: who qualifies for $95 to $280 tonight</span> <i>·</i> <span>Super Micro Computer&#39;s (NASDAQ: SMCI) Paper-Thin Margins Put It At The Center Of The Nvidia Chip-Smuggling Fallout</span> <i>·</i> <span>Biogen Stock Is Up 73% in 2026, Heading for Its Best Year Since 2013</span> <i>·</i> <span>Tech lifts shares hours after Apple&#39;s earnings: Markets wrap</span> <i>·</i> <span>SLB secures sixth ExxonMobil umbilical contract in Guyana</span> <i>·</i> <span>3 Takeaways on Zimmer Biomet&#39;s Costs, Margins, and Outlook</span> <i>·</i> <span>3 Opportunities Cencora Highlighted on Its Latest Earnings Call</span> <i>·</i> <span>Why Is Royal Caribbean Cruises Stock Falling Monday?</span> <i>·</i> <span>Moody&#39;s upgrades Azerbaijan to Baa2, its highest rating on record</span> <i>·</i> <span>LyondellBasell: Too Cheap To Ignore At 6x Earnings</span> <i>·</i> <span>ROSEN, RECOGNIZED INVESTOR RIGHTS COUNSEL, Encourages Caterpillar Inc....</span> <i>·</i> <span>Better-Than-Expected Earnings Reaffirm Growth Prospects in Microsoft Corp. (MSFT)</span> <i>·</i> <span>10 Stocks From Warren Buffett’s Final Portfolio as CEO That Beat Coca-Cola on Dividend Growth</span> <i>·</i> <span>Danaher (DHR) Outlook Improved as Bioprocessing Orders and Core Businesses Rebound</span> <i>·</i> <span>Humana (NYSE:HUM) Nostives on Q4 Loss, Grim Outlook</span> <i>·</i> <span>First Solar Earns a 58% Gross Margin and Trades Like a Dying Stock</span></p>
+</section>
+
+
+<section class="cost">
+  <h2>What tonight cost</h2>
+  <p><b>2.2¢</b> of Claude Haiku 5.5, bringing the month to $0.46 of a $10 hard cap. Page made 29 Dec, 12:51 p.m. New York time. <a href="data/2026-12-28.json">Raw data for this page</a></p>
+  <p class="pager"></p>
+</section>
+<script>
+function openTarget(){var t=location.hash&&document.getElementById(location.hash.slice(1)),d=t&&t.closest('details');if(d){d.open=true;t.scrollIntoView({block:'center'})}}
+addEventListener('hashchange',openTarget);openTarget();
+document.querySelectorAll('[data-open]').forEach(function(a){a.addEventListener('click',function(){if(a.hash===location.hash)openTarget()})});
+</script>
+</main>
+<footer>
+  <p>This is general education, not personalized financial advice.</p>
+  <p>Written by software and not reviewed by a person before publishing. Headlines belong to their publishers and link to them. News from the GDELT Project, prices from Yahoo Finance, filings from SEC EDGAR.</p>
+</footer>
+</body>
+</html>
