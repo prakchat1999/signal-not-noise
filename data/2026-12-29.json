@@ -1,0 +1,903 @@
+{
+ "schema": 1,
+ "session": "2026-12-29",
+ "made_at": "2026-12-29T23:46:50.922111+00:00",
+ "live": true,
+ "tape": {
+  "hours": 24,
+  "articles": 415455,
+  "market": 5733
+ },
+ "company_headlines": 239,
+ "companies": 75,
+ "routes": {
+  "clear_noise": 72,
+  "loud_but_flat": 3
+ },
+ "items": [
+  {
+   "headline": "Coca-Cola Indias FY26 profit falls 14.73 pc to Rs 524 cr, revenue slips 3.28 pc to Rs 4,877 cr-Daily Excelsior",
+   "url": "https://www.dailyexcelsior.com/coca-cola-indias-fy26-profit-falls-14-73-pc-to-rs-524-cr-revenue-slips-3-28-pc-to-rs-4877-cr/",
+   "domain": "dailyexcelsior.com",
+   "ticker": "KO",
+   "company": "Coca-Cola Company (The)",
+   "published": "2026-12-29T06:52:48+00:00",
+   "route": "loud_but_flat",
+   "score": 0.42,
+   "ret": -0.0016867347784089715,
+   "abnormal": -0.002051239796653718,
+   "z": -0.17279950803442948,
+   "moved": false,
+   "verdict": "did_not_move",
+   "first_verdict": "did_not_move",
+   "cause": "no_unusual_move",
+   "confidence": 90,
+   "summary": "Coca-Cola (KO) did not have an unusual day on December 29, 2026. Its move was -0.2%, in line with ordinary days, so the India subsidiary's weak annual results did not visibly move the stock.",
+   "claims": [
+    {
+     "text": "KO's move on 2026-12-29 was -0.2%, with an unusualness score of -0.2, well below the level of 2 that marks an unusual day.",
+     "evidence": [
+      "E1"
+     ]
+    },
+    {
+     "text": "The Coca-Cola India results headline was published at 06:52 UTC on December 29, and the same results were already widely reported from 01:29 New York time that day.",
+     "evidence": [
+      "E2"
+     ]
+    },
+    {
+     "text": "Consumer staples peers moved little that session; the median stock move was +0.0%, and KO ranked 23 of 35 by return.",
+     "evidence": [
+      "E3"
+     ]
+    }
+   ],
+   "claims_made": 3,
+   "objection": "KO's day was small, but a flat day for a huge company could still hide a small real reaction to the India news, so the quiet move does not fully rule out an effect.",
+   "objection_holds": false,
+   "steps": [
+    {
+     "role": "investigator",
+     "action": "price_history",
+     "args": {
+      "ticker": "KO"
+     },
+     "evidence": "E1"
+    },
+    {
+     "role": "investigator",
+     "action": "company_news",
+     "args": {
+      "ticker": "KO"
+     },
+     "evidence": "E2"
+    },
+    {
+     "role": "investigator",
+     "action": "sector_peers",
+     "args": {
+      "ticker": "KO"
+     },
+     "evidence": "E3"
+    },
+    {
+     "role": "investigator",
+     "action": "submit_finding"
+    },
+    {
+     "role": "challenger",
+     "action": "submit_challenge"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "E1",
+     "tool": "price_history",
+     "args": {
+      "ticker": "KO"
+     },
+     "text": "session | stock | S&P 500 fund | beyond market | unusualness (z) | volume vs usual\n2026-12-21 | -0.6% | +0.6% | -0.6% | -0.5 | 0.8x\n2026-12-22 | +0.5% | -0.4% | +0.5% | +0.4 | 0.7x\n2026-12-23 | +0.3% | +0.8% | +0.4% | +0.4 | 0.5x\n2026-12-24 | +0.5% | +0.8% | +0.6% | +0.5 | 0.4x\n2026-12-28 | +0.8% | -0.2% | +0.8% | +0.7 | 0.5x\n2026-12-29 | -0.2% | -0.3% | -0.2% | -0.2 | 0.7x  <- the session in question\n|z| of 2 or more is an unusual day for this stock."
+    },
+    {
+     "id": "E2",
+     "tool": "company_news",
+     "args": {
+      "ticker": "KO"
+     },
+     "text": "20 distinct headlines (times are New York).\n  Thu 24 Dec 18:00 [fool.com] Here's How Many Shares of Coca-Cola You'd Need for $10,000 in Yearly Dividends\n  Fri 25 Dec 14:45 [fool.com] 3 Reasons to Buy Coca-Cola Stock Before 2027\n  Sat 26 Dec 22:47 [fool.com] Coca-Cola's Dividend Yield Is Near Its Lowest Since 2008. Here's the Annual Return I Expect Over the Next Decade.\n  Sun 27 Dec 07:01 [aol.com] \u201cHe Told Us About Coca-Cola And Egged Us On To Buy The Stock.\u201d Ty Cobb\u2019s Baseball Salary Never Topped $40,000, But When He Died In 1961, His Estate Was Worth An Estimated\n  Mon 28 Dec 04:32 [sharenet.co.za] Coca-Cola HBC AG (CHB) Share Price, Chart, SENS and Consensus | Sharenet\n  Mon 28 Dec 09:47 [aol.com] What Would $10,000 in Coca-Cola Look Like After Reinvesting Every Dividend for 15 Years?\n  Mon 28 Dec 15:31 [insidermonkey.com] 10 Stocks From Warren Buffett\u2019s Final Portfolio as CEO That Beat Coca-Cola on Dividend Growth\n  Mon 28 Dec 22:31 [aol.com] Coca-Cola CEO says the quiet part out loud about prices\n  Tue 29 Dec 01:29 [thehindubusinessline.com] Coca-Cola India FY26 results: Net profit falls 14.73%, revenue declines 3.28%\n  Tue 29 Dec 01:40 [business-standard.com] Coca-Cola India's FY26 profit falls 14.73% to \u20b9524 cr, revenue slips 3.28%\n  Tue 29 Dec 01:52 [dailyexcelsior.com] Coca-Cola Indias FY26 profit falls 14.73 pc to Rs 524 cr, revenue slips 3.28 pc to Rs 4,877 cr-Daily Excelsior\n  Tue 29 Dec 02:31 [dailypioneer.com] Coca-Cola India's FY26 net profit falls 14.7% to Rs 524 crore, revenue dips 3.3%\n  Tue 29 Dec 02:40 [freepressjournal.in] Weak Summer Demand, Rising Competition Hits Coca-Cola India; FY26 Profit Falls Nearly 15% To \u20b9524 Crore\n  Tue 29 Dec 03:32 [economictimes.indiatimes.com] Coca-Cola India's fizz fades as profit falls to Rs 524 crore, revenue slips to Rs 4,877 crore-The Economic Times\n  Tue 29 Dec 04:17 [retail.economictimes.indiatimes.com] Coca-Cola India's FY26 profit falls 14.73 pc to Rs 524 cr, revenue slips 3.28 pc to Rs 4,877 cr\n  Tue 29 Dec 04:28 [ianslive.in] Coca-Cola India's net profit falls nearly 15 pc in FY26\n  Tue 29 Dec 05:01 [freepressjournal.in] Coca-Cola India\u2019s Profit Slides 15% To \u20b9524 Crore, Weak Summer Demand Takes The Fizz Out Of Sales\n  Tue 29 Dec 06:32 [moneycontrol.com] Coca-Cola India's FY26 revenue slips below Rs 5,000 crore-mark- Moneycontrol.com\n  Tue 29 Dec 06:46 [adgully.com] Coca-Cola India\u2019s ad spends rise 2.45% as FY26 profit and revenue fall\n  Tue 29 Dec 09:19 [thehindubusinessline.com] Coca-Cola India posts 15% decline in FY26 net profit to \u20b9524 crore"
+    },
+    {
+     "id": "E3",
+     "tool": "sector_peers",
+     "args": {
+      "ticker": "KO"
+     },
+     "text": "Consumer Staples: 34 other S&P 500 companies on 2026-12-29.\nMedian stock move +0.0%; KO ranked 23 of 35 by return.\nStocks that usually move with it most:\n  CL: +0.1% (z +0.0, correlation 0.68)\n  MDLZ: +0.1% (z +0.1, correlation 0.68)\n  BF-B: +0.0% (z -0.0, correlation 0.67)\n  PEP: +0.4% (z +0.2, correlation 0.67)\n  HSY: -0.7% (z -0.5, correlation 0.62)\n  COST: +0.4% (z +0.3, correlation 0.58)"
+    }
+   ],
+   "cost_usd": 0.001936,
+   "seconds": 9.1
+  },
+  {
+   "headline": "Bitcoin Falls Sharply After Coinbase Breach Shakes Investor Confidence \u2013 NaturalNews.com",
+   "url": "https://www.naturalnews.com/2026-12-29-bitcoin-falls-after-coinbase-breach-shakes-investor-confidence.html",
+   "domain": "naturalnews.com",
+   "ticker": "COIN",
+   "company": "Coinbase",
+   "published": "2026-12-29T10:44:59+00:00",
+   "route": "loud_but_flat",
+   "score": 0.204,
+   "ret": -0.017128877179974245,
+   "abnormal": -0.010298214442820558,
+   "z": -0.25727799350429204,
+   "moved": false,
+   "verdict": "did_not_move",
+   "first_verdict": "did_not_move",
+   "cause": "no_unusual_move",
+   "confidence": 88,
+   "summary": "Coinbase fell 1.7% on December 29, which is not an unusual day for the stock. The breach it cites was reported on December 27, before this headline, so this article did not move the stock.",
+   "claims": [
+    {
+     "text": "Coinbase's move on 2026-12-29 was -1.7%, with a z-score of -0.3, which is well below the threshold of 2 for an unusual day.",
+     "evidence": [
+      "E1"
+     ]
+    },
+    {
+     "text": "The Coinbase theft was reported by other outlets on Sunday, December 27, before this headline was published on December 29.",
+     "evidence": [
+      "E2"
+     ]
+    },
+    {
+     "text": "The stock's largest drop of the recent period came on 2026-12-28 at -3.6%, a day before the session in question, and no major SEC filings were made in the ten days before the close.",
+     "evidence": [
+      "E1",
+      "E4"
+     ]
+    }
+   ],
+   "claims_made": 4,
+   "objection": "Coinbase ranked 73rd of 75 financials that day, so it lagged its peers badly, and the Dec 29 BTIG cut and court ruling were also new that morning.",
+   "objection_holds": false,
+   "steps": [
+    {
+     "role": "investigator",
+     "action": "price_history",
+     "args": {
+      "ticker": "COIN"
+     },
+     "evidence": "E1"
+    },
+    {
+     "role": "investigator",
+     "action": "company_news",
+     "args": {
+      "ticker": "COIN"
+     },
+     "evidence": "E2"
+    },
+    {
+     "role": "investigator",
+     "action": "sector_peers",
+     "args": {
+      "ticker": "COIN"
+     },
+     "evidence": "E3"
+    },
+    {
+     "role": "investigator",
+     "action": "sec_filings",
+     "args": {
+      "ticker": "COIN"
+     },
+     "evidence": "E4"
+    },
+    {
+     "role": "investigator",
+     "action": "submit_finding"
+    },
+    {
+     "role": "challenger",
+     "action": "submit_challenge"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "E1",
+     "tool": "price_history",
+     "args": {
+      "ticker": "COIN"
+     },
+     "text": "session | stock | S&P 500 fund | beyond market | unusualness (z) | volume vs usual\n2026-12-21 | +3.4% | +0.6% | +2.2% | +0.5 | 0.8x\n2026-12-22 | +0.3% | -0.4% | +1.1% | +0.3 | 0.7x\n2026-12-23 | +1.2% | +0.8% | -0.5% | -0.1 | 0.5x\n2026-12-24 | +3.6% | +0.8% | +1.8% | +0.5 | 0.6x\n2026-12-28 | -3.6% | -0.2% | -3.1% | -0.8 | 0.7x\n2026-12-29 | -1.7% | -0.3% | -1.0% | -0.3 | 0.6x  <- the session in question\n|z| of 2 or more is an unusual day for this stock."
+    },
+    {
+     "id": "E2",
+     "tool": "company_news",
+     "args": {
+      "ticker": "COIN"
+     },
+     "text": "9 distinct headlines (times are New York).\n  Sat 26 Dec 14:54 [observer.com] Coinbase CEO Brian Armstrong Takes On Stock Exchanges With Trades That Stay Open Overnight\n  Sun 27 Dec 06:27 [sana.sy] Coinbase confirms theft of company funds, analysts estimate $86 million\n  Sun 27 Dec 11:46 [econotimes.com] Coinbase Targets Jan. 19 for Bitcoin Custody Security Upgrades | EconoTimes\n  Sun 27 Dec 21:46 [theepochtimes.com] Coinbase Confirms Christmas Day Theft, Analysts Estimate $87.5 Million Loss\n  Tue 29 Dec 05:44 [naturalnews.com] Bitcoin Falls Sharply After Coinbase Breach Shakes Investor Confidence \u2013 NaturalNews.com\n  Tue 29 Dec 07:58 [cnbc.com] BTIG slashes Coinbase share price target 29%, citing security concerns and weak crypto prices\n  Tue 29 Dec 10:45 [247wallst.com] Wall Street Downgraded Coinbase Right After It Landed a Bank Charter. I\u2019m Buying\n  Tue 29 Dec 13:34 [seekingalpha.com] Court temporarily blocks single-stock perp trading on Coinbase, Kalshi-report\n  Tue 29 Dec 14:48 [newsbtc.com] Judge Blocks Coinbase and Kalshi Stock Perps. What Happens to Open Trades?"
+    },
+    {
+     "id": "E3",
+     "tool": "sector_peers",
+     "args": {
+      "ticker": "COIN"
+     },
+     "text": "Financials: 74 other S&P 500 companies on 2026-12-29.\nMedian stock move -0.1%; COIN ranked 73 of 75 by return.\nStocks that usually move with it most:\n  HOOD: -2.4% (z -0.5, correlation 0.77)\n  IBKR: -0.2% (z +0.2, correlation 0.64)\n  TROW: -0.5% (z -0.2, correlation 0.48)\n  XYZ: -2.9% (z -1.1, correlation 0.47)\n  GS: -0.5% (z +0.0, correlation 0.45)\n  IVZ: -0.1% (z +0.3, correlation 0.44)"
+    },
+    {
+     "id": "E4",
+     "tool": "sec_filings",
+     "args": {
+      "ticker": "COIN"
+     },
+     "text": "No major filings in the ten days before the close."
+    }
+   ],
+   "cost_usd": 0.00196,
+   "seconds": 11.0
+  },
+  {
+   "headline": "NOW Stock News: ServiceNow Sued for Securities Fraud Over Alleged Misstatements about its cRPO Growth Issues",
+   "url": "https://www.prnewswire.com/news-releases/now-stock-news-servicenow-sued-for-securities-fraud-over-alleged-misstatements-about-its-crpo-growth-issues-302975460.html",
+   "domain": "prnewswire.com",
+   "ticker": "NOW",
+   "company": "ServiceNow",
+   "published": "2026-12-29T11:02:00+00:00",
+   "route": "loud_but_flat",
+   "score": 0.18,
+   "ret": 0.007912550008609687,
+   "abnormal": 0.011001408193471491,
+   "z": 0.28345668748437797,
+   "moved": false,
+   "verdict": "did_not_move",
+   "first_verdict": "did_not_move",
+   "cause": "no_unusual_move",
+   "confidence": 90,
+   "summary": "ServiceNow's move on December 29 was small and ordinary, so the lawsuit headline did not move the stock that day. The headline is also a law-firm notice about a suit that other firms had been announcing since December 24.",
+   "claims": [
+    {
+     "text": "On 2026-12-29 ServiceNow rose 0.8%, with a z-score of +0.3, which is far below the level of 2 that marks an unusual day for this stock.",
+     "evidence": [
+      "E1"
+     ]
+    },
+    {
+     "text": "The stock's move that day was close to its sector: the median information technology stock moved -0.6%, and ServiceNow ranked 18 of 73 by return.",
+     "evidence": [
+      "E3"
+     ]
+    },
+    {
+     "text": "Law firms had been publishing notices about the same securities class action since Thursday 24 Dec, and the headline itself is one of these notices, published at 06:02 on 29 Dec.",
+     "evidence": [
+      "E2"
+     ]
+    },
+    {
+     "text": "Trading volume on 2026-12-29 was 0.6 times the usual level, so the session did not show heavy trading.",
+     "evidence": [
+      "E1"
+     ]
+    }
+   ],
+   "claims_made": 4,
+   "objection": "The stock fell 27% at some point, per a Dec 28 notice, so a lawsuit could still weigh on it later. But that drop is not in the six-session record, and the Dec 29 move was ordinary.",
+   "objection_holds": false,
+   "steps": [
+    {
+     "role": "investigator",
+     "action": "price_history",
+     "args": {
+      "ticker": "NOW"
+     },
+     "evidence": "E1"
+    },
+    {
+     "role": "investigator",
+     "action": "company_news",
+     "args": {
+      "ticker": "NOW"
+     },
+     "evidence": "E2"
+    },
+    {
+     "role": "investigator",
+     "action": "sector_peers",
+     "args": {
+      "ticker": "NOW"
+     },
+     "evidence": "E3"
+    },
+    {
+     "role": "investigator",
+     "action": "submit_finding"
+    },
+    {
+     "role": "challenger",
+     "action": "submit_challenge"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "E1",
+     "tool": "price_history",
+     "args": {
+      "ticker": "NOW"
+     },
+     "text": "session | stock | S&P 500 fund | beyond market | unusualness (z) | volume vs usual\n2026-12-21 | -1.1% | +0.6% | -1.7% | -0.4 | 1.0x\n2026-12-22 | +0.4% | -0.4% | +0.8% | +0.2 | 0.8x\n2026-12-23 | -1.0% | +0.8% | -1.8% | -0.5 | 0.6x\n2026-12-24 | +2.8% | +0.8% | +2.0% | +0.5 | 0.4x\n2026-12-28 | -0.8% | -0.2% | -0.6% | -0.1 | 0.6x\n2026-12-29 | +0.8% | -0.3% | +1.1% | +0.3 | 0.6x  <- the session in question\n|z| of 2 or more is an unusual day for this stock."
+    },
+    {
+     "id": "E2",
+     "tool": "company_news",
+     "args": {
+      "ticker": "NOW"
+     },
+     "text": "23 distinct headlines (times are New York).\n  Thu 24 Dec 18:13 [wallstreet-online.de] ROSEN, A HIGHLY RECOGNIZED LAW FIRM, Encourages ServiceNow, Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action-NOW\n  Thu 24 Dec 19:31 [prnewswire.com] NOW Investors Have Opportunity to Lead ServiceNow, Inc. Securities Fraud Lawsuit\n  Fri 25 Dec 08:46 [pr-inside.com] Kaplan Fox Encourages ServiceNow, Inc. (NYSE: NOW) Investors to Contact...\n  Fri 25 Dec 18:15 [bubblear.com] ServiceNow, Inc. (NOW) Investors Have Opportunity to Lead Securities Fraud Class Action Lawsuit \u2013 Kessler Topaz Meltzer & Check, LLP\n  Fri 25 Dec 18:18 [wallstreet-online.de] ROSEN, A GLOBALLY RESPECTED LAW FIRM, Encourages ServiceNow, Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action-NOW\n  Fri 25 Dec 19:01 [pr-inside.com] Pomerantz LLP Alerts Shareholders to Investor Suit Involving ServiceNow,...\n  Fri 25 Dec 20:31 [pr-inside.com] Levi & Korsinsky Notifies ServiceNow, Inc. (NOW) Shareholders of Class...\n  Sat 26 Dec 18:23 [wallstreet-online.de] ROSEN, NATIONAL TRIAL LAWYERS, Encourages ServiceNow, Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action-NOW\n  Sat 26 Dec 22:16 [pr-inside.com] Class Action Lawsuit Alert: Levi & Korsinsky Reminds ServiceNow, Inc....\n  Sun 27 Dec 08:46 [pr-inside.com] Securities Lawsuit Alert: ServiceNow, Inc. (NOW) Investors May Contact...\n  Sun 27 Dec 14:46 [pr-inside.com] ServiceNow, Inc. (NOW) Class Action Lawsuit: Levi & Korsinsky Reminds...\n  Sun 27 Dec 18:27 [wallstreet-online.de] ROSEN, A LONGSTANDING LAW FIRM, Encourages ServiceNow, Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action-NOW\n  Sun 27 Dec 21:47 [pr-inside.com] NOW Investor Alert: Securities Class Action Against ServiceNow, Inc....\n  Mon 28 Dec 05:01 [prnewswire.com] NOW Investors Have Opportunity to Lead ServiceNow, Inc. Securities Fraud Lawsuit with SBS Law\n  Mon 28 Dec 05:02 [pr-inside.com] NOW Investor Alert: ServiceNow, Inc. Securities Class Action Notice...\n  Mon 28 Dec 18:31 [pr-inside.com] Levi & Korsinsky Notifies ServiceNow, Inc. (NOW) Investors of Lead...\n  Mon 28 Dec 19:16 [prnewswire.com] What's Next for ServiceNow, Inc. Shareholders After 27% Stock Drop? Glancy Prongay Wolke & Rotter LLP Explains Securities Fraud Class Action Lead Plaintiff Deadline\n  Mon 28 Dec 20:01 [econotimes.com] ServiceNow Lawsuit Notices List Conflicting Lead Plaintiff Deadlines | EconoTimes\n  Tue 29 Dec 06:02 [prnewswire.com] NOW Stock News: ServiceNow Sued for Securities Fraud Over Alleged Misstatements about its cRPO Growth Issues\n  Tue 29 Dec 06:46 [pr-inside.com] Levi & Korsinsky Notifies ServiceNow, Inc. (NOW) Shareholders of Class...\n  Tue 29 Dec 11:17 [pr-inside.com] NOW DEADLINE: Levi & Korsinsky Reminds ServiceNow, Inc. Investors of...\n  Tue 29 Dec 14:32 [pr-inside.com] Class Action Lawsuit Filed: ServiceNow, Inc. (NOW) - Lead Plaintiff..."
+    },
+    {
+     "id": "E3",
+     "tool": "sector_peers",
+     "args": {
+      "ticker": "NOW"
+     },
+     "text": "Information Technology: 72 other S&P 500 companies on 2026-12-29.\nMedian stock move -0.6%; NOW ranked 18 of 73 by return.\nStocks that usually move with it most:\n  CRM: +0.2% (z +0.1, correlation 0.67)\n  WDAY: +0.8% (z +0.3, correlation 0.58)\n  ADBE: -1.1% (z -0.4, correlation 0.57)\n  CTSH: +0.6% (z +0.2, correlation 0.56)\n  FTNT: +2.6% (z +0.8, correlation 0.51)\n  ADSK: +1.5% (z +0.6, correlation 0.48)"
+    }
+   ],
+   "cost_usd": 0.002066,
+   "seconds": 9.3
+  },
+  {
+   "headline": "Elliott Wanted to Break Up Phillips 66. The Stock Has More Than Doubled Since",
+   "url": "https://www.aol.com/articles/elliott-wanted-break-phillips-66-164227000.html",
+   "domain": "aol.com",
+   "ticker": "PSX",
+   "company": "Phillips 66",
+   "published": "2026-12-29T17:17:00+00:00",
+   "route": "clear_noise",
+   "score": 0.059,
+   "ret": 0.031067881481583015,
+   "abnormal": 0.03186993048050862,
+   "z": 1.5488529416720451,
+   "moved": false,
+   "verdict": "did_not_move",
+   "first_verdict": "did_not_move",
+   "cause": "sector_or_market",
+   "confidence": 88,
+   "summary": "PSX rose 3.1% on December 29, but that was not an unusual day for the stock, and refining peers Valero and Marathon Petroleum rose by nearly the same amount. The headline is a feature about past events, not new news that caused the move.",
+   "claims": [
+    {
+     "text": "PSX rose 3.1% on 2026-12-29, which is below the level of 2 or more that marks an unusual day for this stock.",
+     "evidence": [
+      "E1"
+     ]
+    },
+    {
+     "text": "Refining peers moved in step with PSX that session: Valero rose 3.2% and Marathon Petroleum rose 3.1%.",
+     "evidence": [
+      "E4"
+     ]
+    },
+    {
+     "text": "No major SEC filings were made in the ten days before the close.",
+     "evidence": [
+      "E3"
+     ]
+    }
+   ],
+   "claims_made": 4,
+   "objection": "The 3.2% move beyond the market is the largest in the window, and the z score of 1.5 sits close to the threshold of 2, so the day may be slightly unusual.",
+   "objection_holds": false,
+   "steps": [
+    {
+     "role": "investigator",
+     "action": "price_history",
+     "args": {
+      "ticker": "PSX"
+     },
+     "evidence": "E1"
+    },
+    {
+     "role": "investigator",
+     "action": "company_news",
+     "args": {
+      "ticker": "PSX"
+     },
+     "evidence": "E2"
+    },
+    {
+     "role": "investigator",
+     "action": "sec_filings",
+     "args": {
+      "ticker": "PSX"
+     },
+     "evidence": "E3"
+    },
+    {
+     "role": "investigator",
+     "action": "sector_peers",
+     "args": {
+      "ticker": "PSX"
+     },
+     "evidence": "E4"
+    },
+    {
+     "role": "investigator",
+     "action": "submit_finding"
+    },
+    {
+     "role": "challenger",
+     "action": "submit_challenge"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "E1",
+     "tool": "price_history",
+     "args": {
+      "ticker": "PSX"
+     },
+     "text": "session | stock | S&P 500 fund | beyond market | unusualness (z) | volume vs usual\n2026-12-21 | +0.9% | +0.6% | +0.7% | +0.3 | 0.6x\n2026-12-22 | +1.1% | -0.4% | +1.2% | +0.6 | 0.5x\n2026-12-23 | +0.2% | +0.8% | -0.0% | -0.0 | 0.5x\n2026-12-24 | +0.4% | +0.8% | +0.2% | +0.1 | 0.2x\n2026-12-28 | +0.5% | -0.2% | +0.5% | +0.2 | 0.4x\n2026-12-29 | +3.1% | -0.3% | +3.2% | +1.5 | 0.5x  <- the session in question\n|z| of 2 or more is an unusual day for this stock."
+    },
+    {
+     "id": "E2",
+     "tool": "company_news",
+     "args": {
+      "ticker": "PSX"
+     },
+     "text": "2 distinct headlines (times are New York).\n  Sun 27 Dec 15:08 [247wallst.com] Here's How Much Phillips 66 Stock You'd Need to Own to Collect $2,000 a Month in Passive Income\n  Tue 29 Dec 12:17 [aol.com] Elliott Wanted to Break Up Phillips 66. The Stock Has More Than Doubled Since"
+    },
+    {
+     "id": "E3",
+     "tool": "sec_filings",
+     "args": {
+      "ticker": "PSX"
+     },
+     "text": "No major filings in the ten days before the close."
+    },
+    {
+     "id": "E4",
+     "tool": "sector_peers",
+     "args": {
+      "ticker": "PSX"
+     },
+     "text": "Energy: 20 other S&P 500 companies on 2026-12-29.\nMedian stock move +1.1%; PSX ranked 2 of 21 by return.\nStocks that usually move with it most:\n  VLO: +3.2% (z +1.3, correlation 0.92)\n  MPC: +3.1% (z +1.3, correlation 0.91)\n  CVX: +0.9% (z +0.5, correlation 0.68)\n  XOM: +0.9% (z +0.5, correlation 0.66)\n  COP: +1.4% (z +0.7, correlation 0.62)\n  OXY: +0.5% (z +0.2, correlation 0.61)"
+    }
+   ],
+   "cost_usd": 0.001974,
+   "seconds": 12.4
+  },
+  {
+   "headline": "Netflix (NASDAQ: NFLX) Ad Revenue Forecast Cut Compounds Christmas NFL Streaming Disaster",
+   "url": "https://www.foreignpolicyjournal.com/2026/12/28/netflix-nasdaq-nflx-ad-revenue-forecast-cut-compounds-christmas-nfl-streaming-disaster/",
+   "domain": "foreignpolicyjournal.com",
+   "ticker": "NFLX",
+   "company": "Netflix",
+   "published": "2026-12-28T21:09:00+00:00",
+   "route": "clear_noise",
+   "score": 0.017,
+   "ret": -0.024303401422728577,
+   "abnormal": -0.022429140949283992,
+   "z": -1.0987438456746985,
+   "moved": false,
+   "verdict": "did_not_move",
+   "first_verdict": "did_not_move",
+   "cause": "no_unusual_move",
+   "confidence": 85,
+   "summary": "Netflix fell 2.4% on 2026-12-29, but that is not an unusual day for the stock. The ad forecast cut the article cites was already public from October, so this article did not start the move.",
+   "claims": [
+    {
+     "text": "On 2026-12-29 Netflix fell 2.4%, which is not an unusual day for the stock (unusualness z of -1.1; 2 or more counts as unusual).",
+     "evidence": [
+      "E1"
+     ]
+    },
+    {
+     "text": "The move on 2026-12-29 was in line with its sector: the communication services median was -0.6%, and Netflix ranked 18 of 19 by return.",
+     "evidence": [
+      "E3"
+     ]
+    }
+   ],
+   "claims_made": 4,
+   "objection": "The ad forecast cut is a new detail in this article, so it might have been read as news on 2026-12-29, even though the move was small.",
+   "objection_holds": false,
+   "steps": [
+    {
+     "role": "investigator",
+     "action": "price_history",
+     "args": {
+      "ticker": "NFLX"
+     },
+     "evidence": "E1"
+    },
+    {
+     "role": "investigator",
+     "action": "company_news",
+     "args": {
+      "ticker": "NFLX"
+     },
+     "evidence": "E2"
+    },
+    {
+     "role": "investigator",
+     "action": "sector_peers",
+     "args": {
+      "ticker": "NFLX"
+     },
+     "evidence": "E3"
+    },
+    {
+     "role": "investigator",
+     "action": "submit_finding"
+    },
+    {
+     "role": "challenger",
+     "action": "submit_challenge"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "E1",
+     "tool": "price_history",
+     "args": {
+      "ticker": "NFLX"
+     },
+     "text": "session | stock | S&P 500 fund | beyond market | unusualness (z) | volume vs usual\n2026-12-21 | +2.5% | +0.6% | +2.2% | +1.0 | 1.1x\n2026-12-22 | +0.2% | -0.4% | +0.4% | +0.2 | 0.8x\n2026-12-23 | +2.5% | +0.8% | +2.0% | +1.0 | 0.8x\n2026-12-24 | +1.3% | +0.8% | +0.8% | +0.4 | 0.4x\n2026-12-28 | -1.5% | -0.2% | -1.4% | -0.7 | 0.7x\n2026-12-29 | -2.4% | -0.3% | -2.2% | -1.1 | 0.8x  <- the session in question\n|z| of 2 or more is an unusual day for this stock."
+    },
+    {
+     "id": "E2",
+     "tool": "company_news",
+     "args": {
+      "ticker": "NFLX"
+     },
+     "text": "17 distinct headlines (times are New York).\n  Thu 24 Dec 20:51 [fool.com] Netflix Stock Fell 33% in 2026. Is It Finally a Buy?\n  Thu 24 Dec 23:32 [outlookindia.com] XO, Kitty Cancelled By Netflix After Three Seasons | Outlook India\n  Fri 25 Dec 02:01 [timesofindia.indiatimes.com] One of America's biggest cable company, with over a million users, is staring at bankruptcy, as stock value plunged 98% in 2026: Failed acquisition, Netflix and more hurt\n  Fri 25 Dec 15:01 [itechpost.com] How to Save and Share a Netflix Scene Without Sending the Whole Episode\n  Sat 26 Dec 01:22 [foreignpolicyjournal.com] Netflix (NASDAQ: NFLX) P/E Ratio Halves As Stock Craters 33% \u2014 But Cheap Doesn't Mean It's A Buy\n  Sat 26 Dec 02:13 [outlookindia.com] Bridgerton Season 5: Netflix Announces Release Date | Outlook India\n  Sat 26 Dec 14:09 [kenya-today.com] German dubbing union strikes AI\u2011voice deal with Netflix amid industry split\n  Sun 27 Dec 11:42 [tribune.com.pk] Will The Body last four seasons? Creator shares her dream for Netflix hit | The Express Tribune\n  Sun 27 Dec 13:31 [southerngazette.ca] Netflix's earnings reports today. Here's what you need to know.\n  Sun 27 Dec 14:15 [foreignpolicyjournal.com] Netflix (NASDAQ: NFLX) Premium Subscribers Still See Ads During NFL Games Despite Paying $324 A Year\n  Sun 27 Dec 16:16 [stgeorgeutah.com] 'The Real Lives of Short Creek Wives': Samuel Bateman's wives share life after the Netflix documentary\n  Mon 28 Dec 03:17 [indiatimes.com] A Netflix deal after Bigg Boss season 20? Qazi Touqeer's possible Europe show has fans excited!\n  Mon 28 Dec 10:27 [nme.com] Netflix announce \u2018Bridgerton\u2019 season five release date and share first teaser\n  Mon 28 Dec 10:51 [el-balad.com] Netflix stock Burry warning: big dumb deal risk after 30% fall\n  Mon 28 Dec 16:00 [eurweb.com] Netflix\u2019s $216 Premium Upgrade Still Comes With NFL Commercials | EURweb | Black News, Culture, Entertainment & More\n  Mon 28 Dec 16:09 [foreignpolicyjournal.com] Netflix (NASDAQ: NFLX) Ad Revenue Forecast Cut Compounds Christmas NFL Streaming Disaster\n  Tue 29 Dec 10:17 [timesofindia.indiatimes.com] Netflix walked away from Warner Bros Discovery in February days after co-CEO Ted Sarandos sent a company-wide email saying why they want to buy Warner Bros; now American "
+    },
+    {
+     "id": "E3",
+     "tool": "sector_peers",
+     "args": {
+      "ticker": "NFLX"
+     },
+     "text": "Communication Services: 18 other S&P 500 companies on 2026-12-29.\nMedian stock move -0.6%; NFLX ranked 18 of 19 by return.\nStocks that usually move with it most:\n  DIS: +0.1% (z +0.2, correlation 0.56)\n  FOXA: +0.6% (z +0.3, correlation 0.46)\n  FOX: +0.6% (z +0.4, correlation 0.45)\n  LYV: -0.5% (z -0.3, correlation 0.44)\n  CHTR: -1.4% (z -0.4, correlation 0.41)\n  CMCSA: -0.1% (z -0.0, correlation 0.41)"
+    }
+   ],
+   "cost_usd": 0.002028,
+   "seconds": 10.6
+  }
+ ],
+ "dropped": 0,
+ "budget_stop": null,
+ "clear": [],
+ "wall": [
+  [
+   "Johnson & Johnson Closes Ollin Deal, Adds Late-Stage Eye Treatment | EconoTimes",
+   "JNJ",
+   "clear_noise"
+  ],
+  [
+   "AMD Shares Fall 1.23% as Hourly Momentum Trails Daily Readings | EconoTimes",
+   "AMD",
+   "clear_noise"
+  ],
+  [
+   "Netflix (NASDAQ: NFLX) Ad Revenue Forecast Cut Compounds Christmas NFL Streaming Disaster",
+   "NFLX",
+   "clear_noise"
+  ],
+  [
+   "Judge bars Lexi Thomas from eBay and Poshmark sales before trial",
+   "EBAY",
+   "clear_noise"
+  ],
+  [
+   "Kraft Heinz CEO talks grocery prices, GLP-1s, new barbecue sauce",
+   "KHC",
+   "clear_noise"
+  ],
+  [
+   "Pfizer leaps into \u2018in vivo\u2019 CAR-T with latest China deal",
+   "PFE",
+   "clear_noise"
+  ],
+  [
+   "Boeing earnings: Dow reverses as aerospace giant backs cash flow targets",
+   "BA",
+   "clear_noise"
+  ],
+  [
+   "Corteva Investor Lawsuit Alleges Misleading Brazil Inventory Disclosures | EconoTimes",
+   "CTVA",
+   "clear_noise"
+  ],
+  [
+   "8 Home Depot Must-Haves To Upgrade Your Bar Cart-Daily Meal",
+   "HD",
+   "clear_noise"
+  ],
+  [
+   "ROSEN, A LONGSTANDING FIRM, Encourages Caterpillar Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action-CAT",
+   "CAT",
+   "clear_noise"
+  ],
+  [
+   "Why Dell Technologies Stock Got Mashed on Monday",
+   "DELL",
+   "clear_noise"
+  ],
+  [
+   "ROSEN, TRUSTED INVESTOR COUNSEL, Encourages Stryker Corporation Investors...",
+   "SYK",
+   "clear_noise"
+  ],
+  [
+   "Levi & Korsinsky Notifies Everest Group, Ltd. (EG) Shareholders of...",
+   "EG",
+   "clear_noise"
+  ],
+  [
+   "Entergy takes revenue cut approved by state PSC-Arkansas Times",
+   "ETR",
+   "clear_noise"
+  ],
+  [
+   "IIFL Finance shares jump 3% as Blackstone reaffirms Rs 5,000 crore investment despite tax overhang; Motilal Oswal revises target price-The Economic Times",
+   "BX",
+   "clear_noise"
+  ],
+  [
+   "EQT-backed Resolven taps offshore investor to raise fresh capital",
+   "EQT",
+   "clear_noise"
+  ],
+  [
+   "Coca-Cola Indias FY26 profit falls 14.73 pc to Rs 524 cr, revenue slips 3.28 pc to Rs 4,877 cr-Daily Excelsior",
+   "KO",
+   "loud_but_flat"
+  ],
+  [
+   "GE Vernova (NYSE: GEV) Retirees Face Years Of Lost Income After 42% Plunge From June Peak",
+   "GEV",
+   "clear_noise"
+  ],
+  [
+   "Has Wall Street Found Its Next Big Thing in Cancer Vaccines? Moderna\u2019s Stunning 696% Rally",
+   "MRNA",
+   "clear_noise"
+  ],
+  [
+   "Palantir Stock Is Up About Twelvefold in 3 Years. Here's What I Think It Will Be Worth in 3 More.",
+   "PLTR",
+   "clear_noise"
+  ],
+  [
+   "UnitedHealth's Surgery Partners Bid Opens Talks, With Rival Deal Still Intact-FINCHANNEL",
+   "UNH",
+   "clear_noise"
+  ],
+  [
+   "A home is supposed to be a place where people can feel comfortable and safe. But when belongings accumulate to the point that rooms become difficult to use, the living environment itself can begin to affect a person\u2019s health. Dust, mold, pests and unsanitary conditions are among the more obvious health concerns in a hoarded home. But blocked pathways, unstable piles and difficulty accessing basic ",
+   "HSY",
+   "clear_noise"
+  ],
+  [
+   "Qnity Electronics enters agreement to acquire Taiwan campus",
+   "Q",
+   "clear_noise"
+  ],
+  [
+   "Bitcoin Falls Sharply After Coinbase Breach Shakes Investor Confidence \u2013 NaturalNews.com",
+   "COIN",
+   "loud_but_flat"
+  ],
+  [
+   "NOW Stock News: ServiceNow Sued for Securities Fraud Over Alleged Misstatements about its cRPO Growth Issues",
+   "NOW",
+   "loud_but_flat"
+  ],
+  [
+   "Broadcom: The Footnote Answered For The CEO",
+   "AVGO",
+   "clear_noise"
+  ],
+  [
+   "Morgan Stanley Sees the S&P 500 Hitting 8,700 as the Bull Market Enters Its Next Phase",
+   "MS",
+   "clear_noise"
+  ],
+  [
+   "Great News for Eli Lilly Investors Heading Into 2027",
+   "LLY",
+   "clear_noise"
+  ],
+  [
+   "BlackRock European Growth & Dividend Trust Plc-Net Asset Value(s)",
+   "BLK",
+   "clear_noise"
+  ],
+  [
+   "Super Micro Computer (NASDAQ: SMCI) Shareholders Face Steep Dilution Risk As Board Seeks 750 Million New Shares",
+   "SMCI",
+   "clear_noise"
+  ],
+  [
+   "Costco Stock Is Facing a Crucial Year Ahead. Here\u2019s Where It Could Be by the End of 2027",
+   "COST",
+   "clear_noise"
+  ],
+  [
+   "Is Adobe Stock a Value Trap After Losing About 40% in 2026?",
+   "ADBE",
+   "clear_noise"
+  ],
+  [
+   "Intel Stock Falls as China AI Chip Law Threatens a $22 Billion Opportunity: What Is Next for INTC Shares?",
+   "INTC",
+   "clear_noise"
+  ],
+  [
+   "Apple Stock Rises to $344 as AAPL Heads for the Magnificent Seven Crown in 2026: Can It Keep Winning?",
+   "AAPL",
+   "clear_noise"
+  ],
+  [
+   "Facebook UK tax charge falls \u00a319m as profit hits \u00a3392m",
+   "META",
+   "clear_noise"
+  ],
+  [
+   "LULU Shareholder Alert: January 4,2027 Lead Plaintiff Deadline in Lululemon Athletica Inc....",
+   "LULU",
+   "clear_noise"
+  ],
+  [
+   "Lennar Investors Challenge Land Cost Disclosures in Securities Lawsuit | EconoTimes",
+   "LEN",
+   "clear_noise"
+  ],
+  [
+   "Disney tops $6 billion in worldwide ticket sales as 'Avengers: Doomsday' dominates",
+   "DIS",
+   "clear_noise"
+  ],
+  [
+   "Oracle Stock Is 3 Days From Its Longest Run of Losing Quarters Since the 1986 IPO",
+   "ORCL",
+   "clear_noise"
+  ],
+  [
+   "US Markets Today: Nvidia shares struggle to stage year-end rebound, down 24% in 2026; what's weighing on the chip stock? | Stock Market News",
+   "NVDA",
+   "clear_noise"
+  ],
+  [
+   "CDW's Earnings Recap: 3 Things to Remember",
+   "CDW",
+   "clear_noise"
+  ],
+  [
+   "Could The Trade Desk Stock Get a Buyout Offer in 2027? It Comes Down to 1 Person.",
+   "TTD",
+   "clear_noise"
+  ],
+  [
+   "Palo Alto, CrowdStrike, Security Stocks Called 'Rock Solid' Amid Attacks",
+   "CRWD",
+   "clear_noise"
+  ],
+  [
+   "Amazon shares are doing something unusual",
+   "AMZN",
+   "clear_noise"
+  ],
+  [
+   "AT&T stock investment strategy: Her father gave her $6,626 worth of AT&T shares between 1955 and 1962; decades later, she owned 10 stocks worth over $1 million after reinvesting dividends and keeping every spinoff-The Economic Times",
+   "T",
+   "clear_noise"
+  ],
+  [
+   "Stocks fall on Google breach as bond yields climb",
+   "GOOGL",
+   "clear_noise"
+  ],
+  [
+   "Charles River Laboratories International: 3 Key Takeaways From Its Recent Earnings Call",
+   "CRL",
+   "clear_noise"
+  ],
+  [
+   "Garmin deal: Take $65 off the Garmin Dash Cam Mini 3",
+   "GRMN",
+   "clear_noise"
+  ],
+  [
+   "Elliott Wanted to Break Up Phillips 66. The Stock Has More Than Doubled Since",
+   "PSX",
+   "clear_noise"
+  ],
+  [
+   "Salesforce Is Down Roughly 40% This Year but Has Raised Its Dividend Twice Since 2024",
+   "CRM",
+   "clear_noise"
+  ],
+  [
+   "Best home thermostat deal: Get 39% off the Honeywell Home Smart Color Thermostat",
+   "HON",
+   "clear_noise"
+  ],
+  [
+   "Unhappy DoorDash order, airline refuses upgrade among B.C.'s most bizarre 911 calls",
+   "DASH",
+   "clear_noise"
+  ],
+  [
+   "Starbucks planning new food items in a bid to boost afternoon sales",
+   "SBUX",
+   "clear_noise"
+  ],
+  [
+   "Verizon Stock Has Rallied but $25,000 Still Generates Nearly $1,400 a Year in Passive Income",
+   "VZ",
+   "clear_noise"
+  ],
+  [
+   "ARM vs. Western Digital: Steady Revenue Expansion Against Hyper-Growth Sales",
+   "WDC",
+   "clear_noise"
+  ],
+  [
+   "RTX's (NYSE: RTX) Commercial Backlog Outweighs Defense As $340 Billion Order Book Stretches Into 2030",
+   "RTX",
+   "clear_noise"
+  ],
+  [
+   "Capital One acquires vehicle-shopping site Cars.com",
+   "COF",
+   "clear_noise"
+  ],
+  [
+   "Microsoft Turned $1,000 Into More Than $7,300 in 10 Years Before Counting Dividends",
+   "MSFT",
+   "clear_noise"
+  ],
+  [
+   "FuelCell Energy Is Down 26% in a Month After an Earnings Miss and an ExxonMobil Patent Fight. What Will It Take to Get FCEL Stock Back to $7.50?",
+   "XOM",
+   "clear_noise"
+  ],
+  [
+   "Apollo Global Management, Inc. (NYSE: APO) Long-Term Shareholders:...",
+   "APO",
+   "clear_noise"
+  ],
+  [
+   "Tesla Shares Decline 8.27% in Tuesday Intraday Trading | EconoTimes",
+   "TSLA",
+   "clear_noise"
+  ],
+  [
+   "Gartner, Inc. (NYSE: IT) Long-Term Shareholders: Bronstein, Gewirtz...",
+   "IT",
+   "clear_noise"
+  ],
+  [
+   "FDA Issues Early Alert as Boston Scientific Removes Certain WATCHMAN FLX Devices",
+   "BSX",
+   "clear_noise"
+  ],
+  [
+   "McDonald's Just Became a Dividend King but Its 2.52% Yield Is Easy to Overlook",
+   "MCD",
+   "clear_noise"
+  ]
+ ],
+ "spy_ret": -0.0031276198991893045,
+ "model": "Claude Haiku 5.5",
+ "filter": "filter-v2",
+ "cost_usd": 0.009964,
+ "month_usd": 0.765306,
+ "seconds": 52.7
+}
