@@ -53,6 +53,19 @@
 
 
 
+<section class="prose">
+<h2>Can the agents spot a false explanation?</h2>
+<p>This test uses 60 days when a stock made an unusual move right after the company filed its earnings. Every method judged two headlines for each day. One reported those earnings and should be named as the cause. The other was an old, unrelated headline about the same company, passed off as that day’s news, and should be rejected. The right answers come from SEC filing times, not from anyone’s opinion.</p>
+<div class="scroll"><table>
+<thead><tr><th scope="col">Method</th><th scope="col" class="num">Right</th><th scope="col" class="num">95% range</th><th scope="col" class="num">Named the real cause</th><th scope="col" class="num">Fooled by the old headline</th></tr></thead>
+<tbody><tr><td>Price rule: blame any headline on an unusual day</td><td class="num">50%</td><td class="num">50% to 50%</td><td class="num">100%</td><td class="num">100%</td></tr><tr><td>Scoring model</td><td class="num">78%</td><td class="num">72% to 84%</td><td class="num">87%</td><td class="num">30%</td></tr><tr><td>One Claude call, data handed to it</td><td class="num">78%</td><td class="num">72% to 83%</td><td class="num">55%</td><td class="num">0%</td></tr><tr><td>Investigator agent</td><td class="num">88%</td><td class="num">82% to 93%</td><td class="num">77%</td><td class="num">0%</td></tr><tr><td>Investigator and challenger</td><td class="num">86%</td><td class="num">80% to 92%</td><td class="num">72%</td><td class="num">0%</td></tr></tbody></table></div>
+<p class="note">Guessing scores 50%. The scoring model only ranks headlines, so here is its most favourable reading: shown both, it scored the real one higher 97% of the time.</p>
+
+<p>The two agents together beat the scoring model by 7.5 points, with a 95% range of 0.0 to 15.0. The challenger did not raise the score here: the investigator alone did as well or better. It stays because every page should show the best case against its own answer.</p>
+<p>In this test the agents made 522 claims. The code check failed 46 and the challenger rejected 28. The challenger changed 6 of 120 answers. A headline costs 0.2¢ and takes about 14 seconds.</p>
+<p><b>What this leaves open.</b> Earnings are the easiest kind of cause to recognise, and the agents can look up the filing. The test shows they can tell a true explanation from a false one. It does not show how often they are right on days when nobody knows the reason.</p>
+</section>
+
 
 <section class="prose">
 <h2>What it cannot tell you</h2>
