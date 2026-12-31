@@ -1,0 +1,934 @@
+{
+ "schema": 1,
+ "session": "2026-12-30",
+ "made_at": "2026-12-31T00:30:08.916249+00:00",
+ "live": true,
+ "tape": {
+  "hours": 24,
+  "articles": 422483,
+  "market": 5822
+ },
+ "company_headlines": 227,
+ "companies": 67,
+ "routes": {
+  "clear_noise": 64,
+  "loud_but_flat": 3
+ },
+ "items": [
+  {
+   "headline": "Kalshi and Coinbase stock perpetual futures halted: Jan. 5 deadline",
+   "url": "https://www.el-balad.com/17081392",
+   "domain": "el-balad.com",
+   "ticker": "COIN",
+   "company": "Coinbase",
+   "published": "2026-12-30T14:52:42+00:00",
+   "route": "loud_but_flat",
+   "score": 0.283,
+   "ret": -0.03215766001091702,
+   "abnormal": -0.012278414463155831,
+   "z": -0.30707323085096316,
+   "moved": false,
+   "verdict": "did_not_move",
+   "first_verdict": "did_not_move",
+   "cause": "no_unusual_move",
+   "confidence": 90,
+   "summary": "COIN fell 3.2% on December 30, but that was not an unusual day for the stock. The stop-trading news was already widely reported on December 29, and this headline is a later rewrite of it.",
+   "claims": [
+    {
+     "text": "COIN's December 30 move of -3.2% was not unusual for the stock; its unusualness score was -0.3, well below the level of 2 that marks an unusual day.",
+     "evidence": [
+      "E1"
+     ]
+    },
+    {
+     "text": "The broader market also fell on December 30 (S&P 500 fund -0.9%), and COIN's move beyond the market was -1.2%, a modest figure.",
+     "evidence": [
+      "E1"
+     ]
+    },
+    {
+     "text": "The court stay on Coinbase and Kalshi stock perpetuals was reported many times on December 29, before this December 30 headline at 09:52 New York time.",
+     "evidence": [
+      "E2"
+     ]
+    },
+    {
+     "text": "Coinbase's closest sector peers also fell on December 30 (HOOD -2.5%, IBKR -1.8%), and the sector median was -1.1%, so the drop was broadly shared across financials.",
+     "evidence": [
+      "E3"
+     ]
+    }
+   ],
+   "claims_made": 4,
+   "objection": "",
+   "objection_holds": false,
+   "steps": [
+    {
+     "role": "investigator",
+     "action": "price_history",
+     "args": {
+      "ticker": "COIN"
+     },
+     "evidence": "E1"
+    },
+    {
+     "role": "investigator",
+     "action": "company_news",
+     "args": {
+      "ticker": "COIN"
+     },
+     "evidence": "E2"
+    },
+    {
+     "role": "investigator",
+     "action": "sector_peers",
+     "args": {
+      "ticker": "COIN"
+     },
+     "evidence": "E3"
+    },
+    {
+     "role": "investigator",
+     "action": "sec_filings",
+     "args": {
+      "ticker": "COIN"
+     },
+     "evidence": "E4"
+    },
+    {
+     "role": "investigator",
+     "action": "submit_finding"
+    },
+    {
+     "role": "challenger",
+     "action": "submit_challenge"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "E1",
+     "tool": "price_history",
+     "args": {
+      "ticker": "COIN"
+     },
+     "text": "session | stock | S&P 500 fund | beyond market | unusualness (z) | volume vs usual\n2026-12-22 | +0.3% | -0.4% | +1.1% | +0.3 | 0.7x\n2026-12-23 | +1.2% | +0.8% | -0.5% | -0.1 | 0.5x\n2026-12-24 | +3.6% | +0.8% | +1.8% | +0.5 | 0.6x\n2026-12-28 | -3.6% | -0.2% | -3.1% | -0.8 | 0.7x\n2026-12-29 | -1.7% | -0.3% | -1.0% | -0.3 | 0.6x\n2026-12-30 | -3.2% | -0.9% | -1.2% | -0.3 | 0.7x  <- the session in question\n|z| of 2 or more is an unusual day for this stock."
+    },
+    {
+     "id": "E2",
+     "tool": "company_news",
+     "args": {
+      "ticker": "COIN"
+     },
+     "text": "13 distinct headlines (times are New York).\n  Tue 29 Dec 05:44 [naturalnews.com] Bitcoin Falls Sharply After Coinbase Breach Shakes Investor Confidence \u2013 NaturalNews.com\n  Tue 29 Dec 07:58 [cnbc.com] BTIG slashes Coinbase share price target 29%, citing security concerns and weak crypto prices\n  Tue 29 Dec 10:45 [247wallst.com] Wall Street Downgraded Coinbase Right After It Landed a Bank Charter. I\u2019m Buying\n  Tue 29 Dec 13:34 [seekingalpha.com] Court temporarily blocks single-stock perp trading on Coinbase, Kalshi-report\n  Tue 29 Dec 14:48 [newsbtc.com] Judge Blocks Coinbase and Kalshi Stock Perps. What Happens to Open Trades?\n  Tue 29 Dec 16:16 [econotimes.com] Judge Stays Stock Perpetual Approvals for Coinbase, Kalshi and Bitnomial | EconoTimes\n  Tue 29 Dec 17:04 [thenews.com.pk] US judge blocks Kalshi and Coinbase stock perpetuals over leverage and SEC rules\n  Tue 29 Dec 17:42 [investinglive.com] Stock perps halted at Coinbase and Kalshi: what US traders need to know\n  Tue 29 Dec 17:59 [businesstimes.com.sg] US judge blocks Kalshi, Coinbase stock perpetuals\n  Wed 30 Dec 02:01 [zerohedge.com] \"Perpetual\" Lasted Eight Weeks: Court Freezes Single-Stock Perps In Win For Citadel, Cboe Over Coinbase And Kalshi | ZeroHedge\n  Wed 30 Dec 02:16 [newsbtc.com] Fake Solana Deposits Cost Coinbase $87.5M, More Than Its Q3 Operating Profit\n  Wed 30 Dec 09:52 [el-balad.com] Kalshi and Coinbase stock perpetual futures halted: Jan. 5 deadline\n  Wed 30 Dec 11:21 [cointelegraph.com] CME Lawsuit Could Upend Coinbase\u2019s Bitcoin Perpetuals"
+    },
+    {
+     "id": "E3",
+     "tool": "sector_peers",
+     "args": {
+      "ticker": "COIN"
+     },
+     "text": "Financials: 74 other S&P 500 companies on 2026-12-30.\nMedian stock move -1.1%; COIN ranked 73 of 75 by return.\nStocks that usually move with it most:\n  HOOD: -2.5% (z -0.0, correlation 0.77)\n  IBKR: -1.8% (z -0.1, correlation 0.65)\n  TROW: -1.9% (z -0.8, correlation 0.48)\n  XYZ: -0.2% (z +0.5, correlation 0.48)\n  GS: -1.3% (z +0.0, correlation 0.45)\n  IVZ: -1.1% (z +0.3, correlation 0.45)"
+    },
+    {
+     "id": "E4",
+     "tool": "sec_filings",
+     "args": {
+      "ticker": "COIN"
+     },
+     "text": "No major filings in the ten days before the close."
+    }
+   ],
+   "cost_usd": 0.002045,
+   "seconds": 16.5
+  },
+  {
+   "headline": "Nasdaq Today: Composite Edges Up to 24,952 as Cybersecurity Stocks Surge After Hackers Steal Google AI Code",
+   "url": "https://www.ibtimes.com.au/nasdaq-cybersecurity-stocks-google-ai-code-theft-1882395",
+   "domain": "ibtimes.com.au",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc. (Class A)",
+   "published": "2026-12-30T14:59:16+00:00",
+   "route": "loud_but_flat",
+   "score": 0.235,
+   "ret": -0.012257048326465347,
+   "abnormal": -0.0011278395144093366,
+   "z": -0.05542166613215437,
+   "moved": false,
+   "verdict": "did_not_move",
+   "first_verdict": "did_not_move",
+   "cause": "no_unusual_move",
+   "confidence": 90,
+   "summary": "Alphabet (GOOGL) did not have an unusual day on 2026-12-30. The Google code-theft news was already public a day earlier, and the stock's move that day was small and in line with the market.",
+   "claims": [
+    {
+     "text": "GOOGL fell 1.2% on 2026-12-30, which is not an unusual day for the stock (unusualness score -0.1).",
+     "evidence": [
+      "E1"
+     ]
+    },
+    {
+     "text": "The S&P 500 fell 0.9% that day, and GOOGL's part of the move not explained by the market was -0.1%.",
+     "evidence": [
+      "E1"
+     ]
+    },
+    {
+     "text": "Alphabet's 8-K cybersecurity incident filing was made on Tuesday 29 Dec at 09:24, a day before the session in question.",
+     "evidence": [
+      "E4"
+     ]
+    },
+    {
+     "text": "Headlines confirming the hacker theft of Gemini AI code were already out on 29 Dec, including one at 16:12, before the 30 Dec headline at 09:59 New York time.",
+     "evidence": [
+      "E2"
+     ]
+    },
+    {
+     "text": "The cybersecurity stock rally was focused on other companies such as SentinelOne and Rubrik, while GOOGL ranked 14 of 19 Communication Services stocks that day.",
+     "evidence": [
+      "E2",
+      "E3"
+     ]
+    }
+   ],
+   "claims_made": 5,
+   "objection": "A breach of Google's own systems could hurt Alphabet directly, so a small drop might hide real news. But the stock's drop was not unusual, and the market fell about as much.",
+   "objection_holds": false,
+   "steps": [
+    {
+     "role": "investigator",
+     "action": "price_history",
+     "args": {
+      "ticker": "GOOGL"
+     },
+     "evidence": "E1"
+    },
+    {
+     "role": "investigator",
+     "action": "company_news",
+     "args": {
+      "ticker": "GOOGL"
+     },
+     "evidence": "E2"
+    },
+    {
+     "role": "investigator",
+     "action": "sector_peers",
+     "args": {
+      "ticker": "GOOGL"
+     },
+     "evidence": "E3"
+    },
+    {
+     "role": "investigator",
+     "action": "sec_filings",
+     "args": {
+      "ticker": "GOOGL"
+     },
+     "evidence": "E4"
+    },
+    {
+     "role": "investigator",
+     "action": "submit_finding"
+    },
+    {
+     "role": "challenger",
+     "action": "submit_challenge"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "E1",
+     "tool": "price_history",
+     "args": {
+      "ticker": "GOOGL"
+     },
+     "text": "session | stock | S&P 500 fund | beyond market | unusualness (z) | volume vs usual\n2026-12-22 | -0.1% | -0.4% | +0.4% | +0.2 | 0.6x\n2026-12-23 | -0.2% | +0.8% | -1.1% | -0.6 | 0.5x\n2026-12-24 | +1.2% | +0.8% | +0.2% | +0.1 | 0.4x\n2026-12-28 | -0.9% | -0.2% | -0.7% | -0.3 | 0.5x\n2026-12-29 | -1.6% | -0.3% | -1.2% | -0.6 | 0.7x\n2026-12-30 | -1.2% | -0.9% | -0.1% | -0.1 | 0.7x  <- the session in question\n|z| of 2 or more is an unusual day for this stock."
+    },
+    {
+     "id": "E2",
+     "tool": "company_news",
+     "args": {
+      "ticker": "GOOGL"
+     },
+     "text": "27 distinct headlines (times are New York).\n  Mon 28 Dec 22:01 [androidcentral.com] Google Play just made storage upgrades and app deals easier\n  Mon 28 Dec 22:19 [wvtf.org] Despite 40+ speakers opposed, Botetourt board approves Google deal\n  Mon 28 Dec 23:16 [timesofindia.indiatimes.com] Google's former CEO Eric Schmidt says he got frightened by the 'non-stop answer' that a Chinese AI model gave when he asked him how to build a...\n  Tue 29 Dec 00:31 [kpvi.com] Utah leaders approve $6.1B, 73-year tax incentive deal with Google to build up to 14 data centers\n  Tue 29 Dec 03:17 [hurriyetdailynews.com] Google faces six antitrust probes in T\u00fcrkiye-T\u00fcrkiye News\n  Tue 29 Dec 09:31 [sltrib.com] Utah just approved a multibillion-dollar tax break for a new Google data center. What do Utahns get out of the deal?\n  Tue 29 Dec 11:16 [cnbc.com] Cyber stocks are up on Alphabet's AI breach \u2014 plus, our next moves on Anthropic, SpaceX\n  Tue 29 Dec 12:06 [financialpost.com] Stocks fall on Google breach as bond yields climb\n  Tue 29 Dec 16:12 [ibtimes.com] Tech stocks slide as Alphabet confirms hackers stole code from two Gemini AI models\n  Tue 29 Dec 20:03 [abqjournal.com] New Mexico Supreme Court hits pause on $130 billion Google data center deal in Lea County\n  Wed 30 Dec 00:58 [seekingalpha.com] Alphabet: The December Rally Does Not Fix The Per-Share Math (Downgrade To Hold)\n  Wed 30 Dec 01:56 [businesstoday.in] NPCI likely to delay UPI market share cap to 2027: Here's what PhonePe and Google Pay users should know-BusinessToday\n  Wed 30 Dec 05:57 [seekingalpha.com] Cybersecurity stocks rise after Google AI code breach\n  Wed 30 Dec 09:31 [zerohedge.com] Futures Flat Ahead Of Fed Minutes As Google Hack Lifts Cyber Stocks, Oil Slides | ZeroHedge\n  Wed 30 Dec 09:59 [ibtimes.com.au] Nasdaq Today: Composite Edges Up to 24,952 as Cybersecurity Stocks Surge After Hackers Steal Google AI Code\n  Wed 30 Dec 10:01 [ibtimes.com.au] SentinelOne Stock Jumps 9% as Google Hack and Wyoming Cyber Emergency Push S Shares Close to $40 on Wednesday\n  Wed 30 Dec 10:02 [ibtimes.com.au] Rubrik Stock Surges Nearly 9% Above $162 as Investors Rush to Cyber Recovery Firms After Google AI Code Theft\n  Wed 30 Dec 11:45 [mashable.com] Google Fitbit Air Stephen Curry Edition deal: Record-low $99.99\n  Wed 30 Dec 11:55 [investorideas.com] Cybersecurity Stocks Run Following Google Cyber Attack\n  Wed 30 Dec 12:46 [aol.com] Billionaire Investor Stanley Druckenmiller Eliminated His Fund's Position in Alphabet and Piled Into a Stock That Is Positioning Itself Like Shopify But for Videogames\n  Wed 30 Dec 13:23 [seekingalpha.com] Commvault climbs 6% amid cybersecurity stocks\u2019 advance after Google AI-code breach\n  Wed 30 Dec 14:39 [investinglive.com] Google\u2019s Gemini AI code was stolen. Wall Street still doesn\u2019t know how bad it is"
+    },
+    {
+     "id": "E3",
+     "tool": "sector_peers",
+     "args": {
+      "ticker": "GOOGL"
+     },
+     "text": "Communication Services: 18 other S&P 500 companies on 2026-12-30.\nMedian stock move -0.7%; GOOGL ranked 14 of 19 by return.\nStocks that usually move with it most:\n  GOOG: -1.2% (z -0.1, correlation 1.00)\n  META: -2.3% (z -0.5, correlation 0.34)\n  TTD: -3.8% (z -0.7, correlation 0.29)\n  NFLX: -1.2% (z -0.3, correlation 0.28)\n  TTWO: -1.5% (z -0.4, correlation 0.26)\n  DIS: -0.5% (z -0.1, correlation 0.22)"
+    },
+    {
+     "id": "E4",
+     "tool": "sec_filings",
+     "args": {
+      "ticker": "GOOGL"
+     },
+     "text": "  Tue 29 Dec 09:24 8-K: cybersecurity incident"
+    }
+   ],
+   "cost_usd": 0.002257,
+   "seconds": 133.0
+  },
+  {
+   "headline": "Why Fortinet Stock Rallied on Wednesday",
+   "url": "https://www.fool.com/investing/2026/12/30/why-fortinet-stock-rallied-on-wednesday/",
+   "domain": "fool.com",
+   "ticker": "FTNT",
+   "company": "Fortinet",
+   "published": "2026-12-30T19:00:36+00:00",
+   "route": "loud_but_flat",
+   "score": 0.202,
+   "ret": 0.03273887311774826,
+   "abnormal": 0.04300817531777935,
+   "z": 1.210815550383272,
+   "moved": false,
+   "verdict": "did_not_move",
+   "first_verdict": "did_not_move",
+   "cause": "sector_or_market",
+   "confidence": 80,
+   "summary": "Fortinet rose 3.3% on December 30, but that was not an unusual day for the stock. Its cybersecurity peers rose at the same time, so the sector move better explains it than this article.",
+   "claims": [
+    {
+     "text": "The December 30 move of +3.3% was not unusual for Fortinet; its unusualness score was +1.2, and two or more counts as unusual.",
+     "evidence": [
+      "E1"
+     ]
+    },
+    {
+     "text": "Fortinet's cybersecurity peers also rose strongly that session: Palo Alto Networks +3.0%, CrowdStrike +3.4%, and Datadog +3.8%.",
+     "evidence": [
+      "E3"
+     ]
+    },
+    {
+     "text": "The stock ranked 4th of 73 information technology companies by return, while the sector median was -0.9%, so the rise was part of a group move.",
+     "evidence": [
+      "E3"
+     ]
+    },
+    {
+     "text": "No major SEC filings were made in the ten days before the close, so no company filing explains the move.",
+     "evidence": [
+      "E4"
+     ]
+    }
+   ],
+   "claims_made": 5,
+   "objection": "The stock beat the market by 4.3% that day, the largest such gap in the six-day window, so the move might be unusual even if the raw z-score is modest.",
+   "objection_holds": false,
+   "steps": [
+    {
+     "role": "investigator",
+     "action": "price_history",
+     "args": {
+      "ticker": "FTNT"
+     },
+     "evidence": "E1"
+    },
+    {
+     "role": "investigator",
+     "action": "company_news",
+     "args": {
+      "ticker": "FTNT"
+     },
+     "evidence": "E2"
+    },
+    {
+     "role": "investigator",
+     "action": "sector_peers",
+     "args": {
+      "ticker": "FTNT"
+     },
+     "evidence": "E3"
+    },
+    {
+     "role": "investigator",
+     "action": "sec_filings",
+     "args": {
+      "ticker": "FTNT"
+     },
+     "evidence": "E4"
+    },
+    {
+     "role": "investigator",
+     "action": "submit_finding"
+    },
+    {
+     "role": "challenger",
+     "action": "submit_challenge"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "E1",
+     "tool": "price_history",
+     "args": {
+      "ticker": "FTNT"
+     },
+     "text": "session | stock | S&P 500 fund | beyond market | unusualness (z) | volume vs usual\n2026-12-22 | +0.8% | -0.4% | +1.3% | +0.4 | 0.7x\n2026-12-23 | +1.4% | +0.8% | +0.4% | +0.1 | 0.5x\n2026-12-24 | +1.4% | +0.8% | +0.4% | +0.1 | 0.3x\n2026-12-28 | +0.3% | -0.2% | +0.6% | +0.2 | 0.4x\n2026-12-29 | +2.6% | -0.3% | +2.9% | +0.8 | 0.7x\n2026-12-30 | +3.3% | -0.9% | +4.3% | +1.2 | 0.8x  <- the session in question\n|z| of 2 or more is an unusual day for this stock."
+    },
+    {
+     "id": "E2",
+     "tool": "company_news",
+     "args": {
+      "ticker": "FTNT"
+     },
+     "text": "3 distinct headlines (times are New York).\n  Tue 29 Dec 18:33 [fool.com] Why Fortinet Stock Was Up Today\n  Wed 30 Dec 14:00 [fool.com] Why Fortinet Stock Rallied on Wednesday\n  Wed 30 Dec 14:19 [investors.com] With Fortinet Stock On The Rise, This Strategy Offers Lower-Cost Exposure"
+    },
+    {
+     "id": "E3",
+     "tool": "sector_peers",
+     "args": {
+      "ticker": "FTNT"
+     },
+     "text": "Information Technology: 72 other S&P 500 companies on 2026-12-30.\nMedian stock move -0.9%; FTNT ranked 4 of 73 by return.\nStocks that usually move with it most:\n  PANW: +3.0% (z +1.1, correlation 0.75)\n  CRWD: +3.4% (z +1.1, correlation 0.68)\n  FFIV: +1.9% (z +0.9, correlation 0.57)\n  DDOG: +3.8% (z +1.3, correlation 0.51)\n  NOW: +1.0% (z +0.5, correlation 0.51)\n  AKAM: +2.7% (z +1.3, correlation 0.47)"
+    },
+    {
+     "id": "E4",
+     "tool": "sec_filings",
+     "args": {
+      "ticker": "FTNT"
+     },
+     "text": "No major filings in the ten days before the close."
+    }
+   ],
+   "cost_usd": 0.001983,
+   "seconds": 12.0
+  },
+  {
+   "headline": "Levi & Korsinsky Notifies Lennar Corporation (LEN) Shareholders of...",
+   "url": "https://www.pr-inside.com/levi-korsinsky-notifies-lennar-corporation-len-shareholders-of-r5258668.htm",
+   "domain": "pr-inside.com",
+   "ticker": "LEN",
+   "company": "Lennar",
+   "published": "2026-12-30T20:02:00+00:00",
+   "route": "clear_noise",
+   "score": 0.057,
+   "ret": -0.04202875349871438,
+   "abnormal": -0.039764293007508195,
+   "z": -1.5002682028968277,
+   "moved": false,
+   "verdict": "did_not_move",
+   "first_verdict": "did_not_move",
+   "cause": "sector_or_market",
+   "confidence": 85,
+   "summary": "Lennar fell 4.2% on December 30, but that was not an unusual day for the stock, and homebuilder peers fell too. The headline is a law firm's reminder about a lawsuit that had been publicized since December 28, so it is not a new event.",
+   "claims": [
+    {
+     "text": "Lennar's December 30 move of -4.2% scored a z of -1.5, below the level of 2 or more that marks an unusual day for this stock.",
+     "evidence": [
+      "E1"
+     ]
+    },
+    {
+     "text": "Homebuilder peers fell on the same day: D.R. Horton (DHI) was down 2.6% and PulteGroup (PHM) was down 2.6%.",
+     "evidence": [
+      "E3"
+     ]
+    },
+    {
+     "text": "The headline is a law firm's shareholder notice about a class action, and similar notices about the same lawsuit appeared from December 28 onward, starting with a December 28 19:02 alert.",
+     "evidence": [
+      "E2"
+     ]
+    },
+    {
+     "text": "The lawsuit alerts name no new company event, so the headline reports no new cause for a price move.",
+     "evidence": [
+      "E2"
+     ]
+    }
+   ],
+   "claims_made": 4,
+   "objection": "Lennar fell 4.2%, the biggest drop among its peers, so a real company cause could still exist, and the z-score depends on the chosen threshold.",
+   "objection_holds": false,
+   "steps": [
+    {
+     "role": "investigator",
+     "action": "price_history",
+     "args": {
+      "ticker": "LEN"
+     },
+     "evidence": "E1"
+    },
+    {
+     "role": "investigator",
+     "action": "company_news",
+     "args": {
+      "ticker": "LEN"
+     },
+     "evidence": "E2"
+    },
+    {
+     "role": "investigator",
+     "action": "sector_peers",
+     "args": {
+      "ticker": "LEN"
+     },
+     "evidence": "E3"
+    },
+    {
+     "role": "investigator",
+     "action": "submit_finding"
+    },
+    {
+     "role": "challenger",
+     "action": "sec_filings",
+     "args": {
+      "ticker": "LEN"
+     },
+     "evidence": "E4"
+    },
+    {
+     "role": "challenger",
+     "action": "submit_challenge"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "E1",
+     "tool": "price_history",
+     "args": {
+      "ticker": "LEN"
+     },
+     "text": "session | stock | S&P 500 fund | beyond market | unusualness (z) | volume vs usual\n2026-12-22 | -0.2% | -0.4% | -0.1% | -0.0 | 1.2x\n2026-12-23 | +0.9% | +0.8% | +0.7% | +0.3 | 1.0x\n2026-12-24 | -0.3% | +0.8% | -0.5% | -0.2 | 0.4x\n2026-12-28 | +1.3% | -0.2% | +1.3% | +0.5 | 0.8x\n2026-12-29 | -1.0% | -0.3% | -1.0% | -0.4 | 0.6x\n2026-12-30 | -4.2% | -0.9% | -4.0% | -1.5 | 0.8x  <- the session in question\n|z| of 2 or more is an unusual day for this stock."
+    },
+    {
+     "id": "E2",
+     "tool": "company_news",
+     "args": {
+      "ticker": "LEN"
+     },
+     "text": "14 distinct headlines (times are New York).\n  Mon 28 Dec 19:02 [pr-inside.com] LEN Investor Alert: Lennar Corporation Securities Class Action Notice...\n  Tue 29 Dec 10:17 [pr-inside.com] LEN LAWSUIT ALERT: Levi & Korsinsky Notifies Lennar Corporation Investors...\n  Tue 29 Dec 10:31 [gazettextra.com] LEN DEADLINE: SueWallSt Reminds Lennar Corporation Investors of Upcoming Securities Class...\n  Tue 29 Dec 10:32 [econotimes.com] Lennar Investors Challenge Land Cost Disclosures in Securities Lawsuit | EconoTimes\n  Tue 29 Dec 14:02 [pr-inside.com] LEN Shareholder Alert: Lennar Corporation Securities Class Action Lawsuit...\n  Tue 29 Dec 17:32 [pr-inside.com] Levi & Korsinsky Reminds Lennar Corporation Investors of the Pending...\n  Tue 29 Dec 18:16 [pr-inside.com] Kaplan Fox Class Action Reminder: Lennar Corporation (NYSE: LEN) Lead...\n  Tue 29 Dec 18:46 [pr-inside.com] LEN Shareholder Alert: Lennar Corporation Securities Class Action Lawsuit...\n  Tue 29 Dec 18:47 [pr-inside.com] LEN DEADLINE: ROSEN, GLOBAL INVESTOR COUNSEL, Encourages Lennar Corporation...\n  Tue 29 Dec 21:46 [prnewswire.com] Lennar Corporation Class Action Reminder-Robbins LLP Encourages LEN Investors to Contact the Firm for Information About Their Rights Before the January 11,2027 Lead Plain\n  Wed 30 Dec 10:32 [prnewswire.com] LEN DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds Lennar (NYSE: LEN) Investors of Securities Class Action Lawsuit Deadline on January 11,2027\n  Wed 30 Dec 10:32 [prnewswire.com] LEN Shareholder Alert: Lennar Corporation Securities Class Action Lawsuit-Investors Should Contact Levi & Korsinsky\n  Wed 30 Dec 10:47 [pr-inside.com] LEN Investor Alert: Lennar Corporation Securities Class Action Notice...\n  Wed 30 Dec 15:02 [pr-inside.com] Levi & Korsinsky Notifies Lennar Corporation (LEN) Shareholders of..."
+    },
+    {
+     "id": "E3",
+     "tool": "sector_peers",
+     "args": {
+      "ticker": "LEN"
+     },
+     "text": "Consumer Discretionary: 47 other S&P 500 companies on 2026-12-30.\nMedian stock move -1.0%; LEN ranked 48 of 48 by return.\nStocks that usually move with it most:\n  DHI: -2.6% (z -1.0, correlation 0.90)\n  PHM: -2.6% (z -1.1, correlation 0.87)\n  NVR: -1.4% (z -0.5, correlation 0.78)\n  HD: -1.8% (z -0.9, correlation 0.75)\n  LOW: -2.0% (z -0.9, correlation 0.73)\n  POOL: -1.2% (z -0.4, correlation 0.65)"
+    },
+    {
+     "id": "E4",
+     "tool": "sec_filings",
+     "args": {
+      "ticker": "LEN"
+     },
+     "text": "No major filings in the ten days before the close."
+    }
+   ],
+   "cost_usd": 0.002086,
+   "seconds": 10.2
+  },
+  {
+   "headline": "Cisco Stock Finally Beat Its Dot-Com Peak\u2026 Sort Of",
+   "url": "https://www.aol.com/articles/cisco-stock-finally-beat-dot-150820000.html",
+   "domain": "aol.com",
+   "ticker": "CSCO",
+   "company": "Cisco",
+   "published": "2026-12-30T15:32:00+00:00",
+   "route": "clear_noise",
+   "score": 0.143,
+   "ret": 0.01800672834029271,
+   "abnormal": 0.030251187566977568,
+   "z": 1.469243564649919,
+   "moved": false,
+   "verdict": "did_not_move",
+   "first_verdict": "did_not_move",
+   "cause": "no_unusual_move",
+   "confidence": 85,
+   "summary": "Cisco rose 1.8% on December 30, which is not an unusual day for the stock. The headline is a feature piece about a price milestone, not a new company event.",
+   "claims": [
+    {
+     "text": "On 2026-12-30 Cisco rose 1.8%, with an unusualness score of 1.5, below the 2 that marks an unusual day for this stock.",
+     "evidence": [
+      "E1"
+     ]
+    },
+    {
+     "text": "The stock's rise on December 29 (+2.1%, unusualness 1.2) came before the headline was published on December 30 at 10:32 New York time, so the article did not start that move.",
+     "evidence": [
+      "E1",
+      "E2"
+     ]
+    }
+   ],
+   "claims_made": 3,
+   "objection": "The stock beat the market by 3.0% that day, and its two-day run was large. The z-score of 1.5 sits close to the threshold of 2, so the day may be more unusual than the verdict admits.",
+   "objection_holds": false,
+   "steps": [
+    {
+     "role": "investigator",
+     "action": "price_history",
+     "args": {
+      "ticker": "CSCO"
+     },
+     "evidence": "E1"
+    },
+    {
+     "role": "investigator",
+     "action": "company_news",
+     "args": {
+      "ticker": "CSCO"
+     },
+     "evidence": "E2"
+    },
+    {
+     "role": "investigator",
+     "action": "submit_finding"
+    },
+    {
+     "role": "challenger",
+     "action": "submit_challenge"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "E1",
+     "tool": "price_history",
+     "args": {
+      "ticker": "CSCO"
+     },
+     "text": "session | stock | S&P 500 fund | beyond market | unusualness (z) | volume vs usual\n2026-12-22 | -0.7% | -0.4% | -0.1% | -0.1 | 0.9x\n2026-12-23 | +0.4% | +0.8% | -0.7% | -0.3 | 1.4x\n2026-12-24 | +1.6% | +0.8% | +0.6% | +0.3 | 0.3x\n2026-12-28 | -0.8% | -0.2% | -0.5% | -0.2 | 0.8x\n2026-12-29 | +2.1% | -0.3% | +2.5% | +1.2 | 0.7x\n2026-12-30 | +1.8% | -0.9% | +3.0% | +1.5 | 0.7x  <- the session in question\n|z| of 2 or more is an unusual day for this stock."
+    },
+    {
+     "id": "E2",
+     "tool": "company_news",
+     "args": {
+      "ticker": "CSCO"
+     },
+     "text": "2 distinct headlines (times are New York).\n  Wed 30 Dec 10:32 [aol.com] Cisco Stock Finally Beat Its Dot-Com Peak\u2026 Sort Of\n  Wed 30 Dec 12:04 [fool.com] Cisco Systems Just Hit a New All-Time High. Is the Stock a Buy for 2027?"
+    }
+   ],
+   "cost_usd": 0.001671,
+   "seconds": 9.8
+  }
+ ],
+ "dropped": 0,
+ "budget_stop": null,
+ "clear": [],
+ "wall": [
+  [
+   "Starbucks Tests New Food Lineup to Lift Afternoon Sales",
+   "SBUX",
+   "clear_noise"
+  ],
+  [
+   "Aptiv Is Out of the S&P 500, and It\u2019s Going Strait to the Small-Cap Index",
+   "APTV",
+   "clear_noise"
+  ],
+  [
+   "Capital One acquires vehicle-shopping site Cars.com",
+   "COF",
+   "clear_noise"
+  ],
+  [
+   "Insulet Corporation (NASDAQ: PODD) Long-Term Shareholders: Bronstein,...",
+   "PODD",
+   "clear_noise"
+  ],
+  [
+   "Wynn Resorts extends CEO's contract through 2030",
+   "WYNN",
+   "clear_noise"
+  ],
+  [
+   "Meta's (NASDAQ: META) $2.5 Billion Woman: How A Single Counteroffer Reshaped Sheryl Sandberg's Fortune",
+   "META",
+   "clear_noise"
+  ],
+  [
+   "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
+   "MU",
+   "clear_noise"
+  ],
+  [
+   "Kaplan Fox Encourages lululemon athletica inc. (NASDAQ: LULU) Investors...",
+   "LULU",
+   "clear_noise"
+  ],
+  [
+   "Disney Just Crossed $6 Billion at the Global Box Office and Wall Street Has Another Reason to Pay Attention",
+   "DIS",
+   "clear_noise"
+  ],
+  [
+   "Walmart (NYSE: WMT) Stock Price Trades At A Premium While Diesel's $1.74 Drop Historically Fails To Reward Shareholders",
+   "WMT",
+   "clear_noise"
+  ],
+  [
+   "ROSEN, RECOGNIZED INVESTOR COUNSEL, Encourages Stryker Corporation...",
+   "SYK",
+   "clear_noise"
+  ],
+  [
+   "Kaplan Fox is Investigating Advanced Micro Devices, Inc. (NASDAQ:AMD)...",
+   "AMD",
+   "clear_noise"
+  ],
+  [
+   "Northrop Grumman secures $14m Iraq Support Contract | Iraq Business News",
+   "NOC",
+   "clear_noise"
+  ],
+  [
+   "Coca-Cola India FY26 profit slides 14.7% as ad spends rise 2.45%",
+   "KO",
+   "clear_noise"
+  ],
+  [
+   "The Pfizer layoffs: Workers forced to pay for capitalist anti-science",
+   "PFE",
+   "clear_noise"
+  ],
+  [
+   "AppLovin vs. Snap: Revenue Trends Provide Key Insights for Investors About These Digital Ad Companies",
+   "APP",
+   "clear_noise"
+  ],
+  [
+   "RTX\u2019s Raytheon awarded $137.4M logistics contract for ALR-67(V)3 systems",
+   "V",
+   "clear_noise"
+  ],
+  [
+   "Lockheed Martin secures $69.8M Army contract modification for AH-64 Apache sensor support",
+   "LMT",
+   "clear_noise"
+  ],
+  [
+   "Trump's Overnight Cuba Strike Puts Detroit on Edge: GM and Ford Say Nothing's Broken Yet, but Analysts Warn Gulf Shipping and Rare Earths Could Be Next",
+   "GM",
+   "clear_noise"
+  ],
+  [
+   "Broadcom Is The One AI Stock That Can Buck The Trend",
+   "AVGO",
+   "clear_noise"
+  ],
+  [
+   "Nexus Ventures, Qualcomm-backed MoveInSync Technology Solutions files IPO papers",
+   "QCOM",
+   "clear_noise"
+  ],
+  [
+   "Microsoft: Still A Quality Growth Stock",
+   "MSFT",
+   "clear_noise"
+  ],
+  [
+   "Moderna Inc Stock price history, chart, earnings",
+   "MRNA",
+   "clear_noise"
+  ],
+  [
+   "Apple\u2019s iPhone 18e specs leaked with flagship upgrades: Camera Control, Dynamic Island tipped for first time | Mint",
+   "AAPL",
+   "clear_noise"
+  ],
+  [
+   "PayPal and Stripe-backed Xflow more than triples monthly net revenue in 2026, targets $100 million in annualized net revenue by 2030",
+   "PYPL",
+   "clear_noise"
+  ],
+  [
+   "Corteva, Inc. (NYSE: CTVA) Investors: Class Action Lawsuit Filed-Lead Plaintiff Deadline February 22,2027-Contact Bronstein, Gewirtz & Grossman",
+   "CTVA",
+   "clear_noise"
+  ],
+  [
+   "Chip Export Crackdown And Dilution Fears Put Super Micro Computer (NASDAQ: SMCI) Under Mounting Pressure",
+   "SMCI",
+   "clear_noise"
+  ],
+  [
+   "BlackRock European Growth & Dividend Trust Plc-Net Asset Value(s)",
+   "BLK",
+   "clear_noise"
+  ],
+  [
+   "Oracle\u2019s $15.7 Billion Chip Financing Deal Signals New AI Infrastructure Strategy",
+   "ORCL",
+   "clear_noise"
+  ],
+  [
+   "Stocks making the biggest moves Wednesday: Johnson & Johnson, Okta, NRG & more",
+   "JNJ",
+   "clear_noise"
+  ],
+  [
+   "We May Be Witnessing a Historic Rotation Into Healthcare Stocks (and I'm Not Talking About Eli Lilly)",
+   "LLY",
+   "clear_noise"
+  ],
+  [
+   "INTC DEADLINE: Levi & Korsinsky Reminds Intel Corporation Investors...",
+   "INTC",
+   "clear_noise"
+  ],
+  [
+   "NVR Stock Is Having a Worse Year Than 2007 or 2008",
+   "NVR",
+   "clear_noise"
+  ],
+  [
+   "NetNewsLedger-Nvidia stock enters 2027 with AI spending in focus",
+   "NVDA",
+   "clear_noise"
+  ],
+  [
+   "Kalshi and Coinbase stock perpetual futures halted: Jan. 5 deadline",
+   "COIN",
+   "loud_but_flat"
+  ],
+  [
+   "Nasdaq Today: Composite Edges Up to 24,952 as Cybersecurity Stocks Surge After Hackers Steal Google AI Code",
+   "GOOGL",
+   "loud_but_flat"
+  ],
+  [
+   "Sandisk Stock Is Down 70% As Flash Prices Could Drop 8% Next Quarter",
+   "SNDK",
+   "clear_noise"
+  ],
+  [
+   "Cisco Stock Finally Beat Its Dot-Com Peak\u2026 Sort Of",
+   "CSCO",
+   "clear_noise"
+  ],
+  [
+   "Uber Shares Trade at $58.77 as Hourly RSI Stands at 26.43 | EconoTimes",
+   "UBER",
+   "clear_noise"
+  ],
+  [
+   "Palantir Stock: $221 by End of 2027 on Slower Growth-El-Balad.com",
+   "PLTR",
+   "clear_noise"
+  ],
+  [
+   "BA DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds Boeing (NYSE: BA) Investors of Securities Class Action Lawsuit Deadline on February 2,2027",
+   "BA",
+   "clear_noise"
+  ],
+  [
+   "NRG Energy stock climbs on new Texas data center deal with major hyperscaler",
+   "NRG",
+   "clear_noise"
+  ],
+  [
+   "Why CrowdStrike Stock Was Climbing Today",
+   "CRWD",
+   "clear_noise"
+  ],
+  [
+   "Costco's Hot Dog Combo Still Costs $1.50, but $1,000 in the Stock a Decade Ago Has Grown to More Than $7,000",
+   "COST",
+   "clear_noise"
+  ],
+  [
+   "Intercontinental Exchange plans to offer futures on jobs, inflation data",
+   "ICE",
+   "clear_noise"
+  ],
+  [
+   "Palo Alto hits a record, shrugs off a downgrade \u2014 plus, a big win for GE Vernova",
+   "GEV",
+   "clear_noise"
+  ],
+  [
+   "Levi & Korsinsky Notifies Caterpillar Inc. (CAT) Investors of Lead...",
+   "CAT",
+   "clear_noise"
+  ],
+  [
+   "McDonald's Israel goes mehadrin: Around 80 kosher branches set for upgrade",
+   "MCD",
+   "clear_noise"
+  ],
+  [
+   "3 Takeaways From Owens Corning's Latest Earnings",
+   "GLW",
+   "clear_noise"
+  ],
+  [
+   "ServiceNow, Inc. (NOW) Securities Class Action: Investors With Losses...",
+   "NOW",
+   "clear_noise"
+  ],
+  [
+   "AT&T Stock Needs 43 Cents by New Year\u2019s Eve to Avoid a Losing Year",
+   "T",
+   "clear_noise"
+  ],
+  [
+   "Netflix's (NASDAQ: NFLX) Surging Content Costs Pose A Greater Threat Than Any Acquisition Rumor",
+   "NFLX",
+   "clear_noise"
+  ],
+  [
+   "Why Fortinet Stock Rallied on Wednesday",
+   "FTNT",
+   "loud_but_flat"
+  ],
+  [
+   "Did Domino's Pizza, Inc. Insiders Breach their Fiduciary Duties to Shareholders?",
+   "DPZ",
+   "clear_noise"
+  ],
+  [
+   "Forget high fuel price, this is why electric car sales, including 2026 Tesla Model Y, BYD Sealion 7 & Geely EX5 are up and why EVs won't decline | Opinion",
+   "TSLA",
+   "clear_noise"
+  ],
+  [
+   "Did Humana Inc. Insiders Breach their Fiduciary Duties to Shareholders?",
+   "HUM",
+   "clear_noise"
+  ],
+  [
+   "Celsius vs. Colgate-Palmolive: Which Consumer Products Business Has the Surperior Revenue Trend?",
+   "CL",
+   "clear_noise"
+  ],
+  [
+   "Lumentum (LITE) Gained 11 Hedge Fund Holders in Q3 Before Marvell\u2019s Buyout Offer",
+   "LITE",
+   "clear_noise"
+  ],
+  [
+   "UPS Stock Is Up 9 Straight Days While It Fights to Get Its Packages Back",
+   "UPS",
+   "clear_noise"
+  ],
+  [
+   "Levi & Korsinsky Notifies Lennar Corporation (LEN) Shareholders of...",
+   "LEN",
+   "clear_noise"
+  ],
+  [
+   "An Analyst Gave Carvana a $1 Price Target in 2022. $1,000 Invested at That Month\u2019s Low Is Now Worth More Than $90,000",
+   "CVNA",
+   "clear_noise"
+  ],
+  [
+   "Mondelez Has Delivered Bigger Stock Gains but Hershey Has More Cash Behind Its Dividend",
+   "HSY",
+   "clear_noise"
+  ]
+ ],
+ "spy_ret": -0.009045640869538074,
+ "model": "Claude Haiku 5.5",
+ "filter": "filter-v2",
+ "cost_usd": 0.010042,
+ "month_usd": 0.775347,
+ "seconds": 181.9
+}
