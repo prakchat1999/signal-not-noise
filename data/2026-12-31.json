@@ -1,0 +1,864 @@
+{
+ "schema": 1,
+ "session": "2026-12-31",
+ "made_at": "2027-01-01T02:28:03.503669+00:00",
+ "live": true,
+ "tape": {
+  "hours": 24,
+  "articles": 382814,
+  "market": 5790
+ },
+ "company_headlines": 209,
+ "companies": 76,
+ "routes": {
+  "clear_noise": 73,
+  "loud_but_flat": 3
+ },
+ "items": [
+  {
+   "headline": "Stryker Investors Challenge Inari Supply Disclosures in Proposed Lawsuit | EconoTimes",
+   "url": "https://econotimes.com/Stryker-Investors-Challenge-Inari-Supply-Disclosures-in-Proposed-Lawsuit-1790931",
+   "domain": "econotimes.com",
+   "ticker": "SYK",
+   "company": "Stryker Corporation",
+   "published": "2026-12-30T23:32:00+00:00",
+   "route": "loud_but_flat",
+   "score": 0.21,
+   "ret": -0.009609561408717715,
+   "abnormal": -0.007149797134741364,
+   "z": -0.3021812815326419,
+   "moved": false,
+   "verdict": "did_not_move",
+   "first_verdict": "did_not_move",
+   "cause": "no_unusual_move",
+   "confidence": 92,
+   "summary": "Stryker had an ordinary day on December 31, 2026, falling 1.0% in line with its sector. The headline reports a proposed lawsuit notice, not a new event that would move the shares.",
+   "claims": [
+    {
+     "text": "On 2026-12-31 Stryker fell 1.0%, with an unusualness score of -0.3, well below the level of 2 that marks an unusual day.",
+     "evidence": [
+      "E1"
+     ]
+    },
+    {
+     "text": "Health care peers moved similarly that day: ZBH -1.3%, STE -1.0%, BDX -1.2%, and the sector median was -0.4%.",
+     "evidence": [
+      "E3"
+     ]
+    },
+    {
+     "text": "The headline is about a proposed class action over cyberattack disclosures, and many law firm notices on the same stock appeared in the same days without any unusual price move.",
+     "evidence": [
+      "E2"
+     ]
+    }
+   ],
+   "claims_made": 3,
+   "objection": "Stryker fell three sessions in a row, from December 29 to 31, so a slow drift could be news-driven. But each day's move was small and not unusual for the stock.",
+   "objection_holds": false,
+   "steps": [
+    {
+     "role": "investigator",
+     "action": "price_history",
+     "args": {
+      "ticker": "SYK"
+     },
+     "evidence": "E1"
+    },
+    {
+     "role": "investigator",
+     "action": "company_news",
+     "args": {
+      "ticker": "SYK"
+     },
+     "evidence": "E2"
+    },
+    {
+     "role": "investigator",
+     "action": "sector_peers",
+     "args": {
+      "ticker": "SYK"
+     },
+     "evidence": "E3"
+    },
+    {
+     "role": "investigator",
+     "action": "submit_finding"
+    },
+    {
+     "role": "challenger",
+     "action": "submit_challenge"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "E1",
+     "tool": "price_history",
+     "args": {
+      "ticker": "SYK"
+     },
+     "text": "session | stock | S&P 500 fund | beyond market | unusualness (z) | volume vs usual\n2026-12-23 | +1.2% | +0.8% | +1.0% | +0.4 | 0.9x\n2026-12-24 | +1.2% | +0.8% | +1.0% | +0.4 | 0.2x\n2026-12-28 | +0.1% | -0.2% | +0.2% | +0.1 | 0.6x\n2026-12-29 | -1.2% | -0.3% | -1.1% | -0.5 | 0.8x\n2026-12-30 | -1.1% | -0.9% | -0.8% | -0.4 | 0.7x\n2026-12-31 | -1.0% | -0.8% | -0.7% | -0.3 | 0.7x  <- the session in question\n|z| of 2 or more is an unusual day for this stock."
+    },
+    {
+     "id": "E2",
+     "tool": "company_news",
+     "args": {
+      "ticker": "SYK"
+     },
+     "text": "7 distinct headlines (times are New York).\n  Tue 29 Dec 19:46 [pr-inside.com] ROSEN, RECOGNIZED INVESTOR COUNSEL, Encourages Stryker Corporation...\n  Wed 30 Dec 07:16 [pr-inside.com] Pomerantz LLP Advises Shareholders of Class Action Involving Stryker...\n  Wed 30 Dec 18:32 [econotimes.com] Stryker Investors Challenge Inari Supply Disclosures in Proposed Lawsuit | EconoTimes\n  Wed 30 Dec 19:45 [wallstreet-online.de] INVESTOR DEADLINE: Stryker Corporation (SYK) Investors with Substantial Losses May Seek to Lead Class Action Lawsuit-February 22,2027 Deadline\n  Wed 30 Dec 20:46 [pr-inside.com] ROSEN, RECOGNIZED INVESTOR COUNSEL, Encourages Stryker Corporation...\n  Thu 31 Dec 10:17 [prnewswire.com] SueWallSt Reminds Stryker Corporation Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of February 22,2027-SYK\n  Thu 31 Dec 13:32 [prnewswire.com] INVESTOR ALERT: Stryker Corporation (SYK) Investors with Substantial Losses May Seek to Lead Class Action Lawsuit-February 22,2027 Deadline"
+    },
+    {
+     "id": "E3",
+     "tool": "sector_peers",
+     "args": {
+      "ticker": "SYK"
+     },
+     "text": "Health Care: 55 other S&P 500 companies on 2026-12-31.\nMedian stock move -0.4%; SYK ranked 46 of 56 by return.\nStocks that usually move with it most:\n  ZBH: -1.3% (z -0.4, correlation 0.78)\n  STE: -1.0% (z -0.6, correlation 0.73)\n  BDX: -1.2% (z -0.7, correlation 0.64)\n  ISRG: +0.2% (z +0.4, correlation 0.63)\n  RMD: -0.1% (z +0.1, correlation 0.62)\n  BSX: +1.3% (z +0.7, correlation 0.61)"
+    }
+   ],
+   "cost_usd": 0.001658,
+   "seconds": 16.4
+  },
+  {
+   "headline": "Palantir Stock at a Record High: Strong Business, Steep Price",
+   "url": "https://www.fool.com/investing/2026/12/31/palantir-stock-at-a-record-high-strong-business-steep-price/?source=iedfolrf0000001",
+   "domain": "fool.com",
+   "ticker": "PLTR",
+   "company": "Palantir Technologies",
+   "published": "2026-12-31T20:27:39+00:00",
+   "route": "loud_but_flat",
+   "score": 0.195,
+   "ret": -0.01117793022393343,
+   "abnormal": 0.007712393306170431,
+   "z": 0.2234457969391895,
+   "moved": false,
+   "verdict": "did_not_move",
+   "first_verdict": "did_not_move",
+   "cause": "no_unusual_move",
+   "confidence": 90,
+   "summary": "Palantir's share price did not have an unusual day on December 31, 2026. The headline is an analysis piece about valuation, not a new event, so it did not cause any move.",
+   "claims": [
+    {
+     "text": "Palantir fell 1.1% on 2026-12-31, which is not an unusual day for the stock.",
+     "evidence": [
+      "E1"
+     ]
+    },
+    {
+     "text": "The day's move was near zero on the unusualness scale (z +0.2), well below the level of 2 that marks an unusual day.",
+     "evidence": [
+      "E1"
+     ]
+    },
+    {
+     "text": "The stock's sector peers were also weak that day, with a median move of -1.4%, and Palantir ranked 31 of 72 by return.",
+     "evidence": [
+      "E3"
+     ]
+    },
+    {
+     "text": "The headline is a Motley Fool analysis piece on valuation and a William Blair analyst's view, and it reports no new company event.",
+     "evidence": [
+      "E2"
+     ]
+    }
+   ],
+   "claims_made": 4,
+   "objection": "The headline says the stock hit a record high, which is a real price event. But it names no cause, and the record-high news was already out on December 30, so it cannot explain a day when the stock fell 1.1%.",
+   "objection_holds": false,
+   "steps": [
+    {
+     "role": "investigator",
+     "action": "price_history",
+     "args": {
+      "ticker": "PLTR"
+     },
+     "evidence": "E1"
+    },
+    {
+     "role": "investigator",
+     "action": "company_news",
+     "args": {
+      "ticker": "PLTR"
+     },
+     "evidence": "E2"
+    },
+    {
+     "role": "investigator",
+     "action": "sector_peers",
+     "args": {
+      "ticker": "PLTR"
+     },
+     "evidence": "E3"
+    },
+    {
+     "role": "investigator",
+     "action": "submit_finding"
+    },
+    {
+     "role": "challenger",
+     "action": "submit_challenge"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "E1",
+     "tool": "price_history",
+     "args": {
+      "ticker": "PLTR"
+     },
+     "text": "session | stock | S&P 500 fund | beyond market | unusualness (z) | volume vs usual\n2026-12-23 | +1.0% | +0.8% | -0.7% | -0.2 | 0.9x\n2026-12-24 | +0.2% | +0.8% | -1.6% | -0.5 | 0.4x\n2026-12-28 | -0.6% | -0.2% | -0.2% | -0.0 | 0.7x\n2026-12-29 | +0.8% | -0.3% | +1.5% | +0.4 | 0.6x\n2026-12-30 | +2.1% | -0.9% | +4.1% | +1.2 | 1.2x\n2026-12-31 | -1.1% | -0.8% | +0.8% | +0.2 | 0.8x  <- the session in question\n|z| of 2 or more is an unusual day for this stock."
+    },
+    {
+     "id": "E2",
+     "tool": "company_news",
+     "args": {
+      "ticker": "PLTR"
+     },
+     "text": "9 distinct headlines (times are New York).\n  Wed 30 Dec 10:39 [fool.com] Prediction: This Will Be Palantir's Stock Price at the End of 2027\n  Wed 30 Dec 10:54 [el-balad.com] Palantir Stock: $221 by End of 2027 on Slower Growth-El-Balad.com\n  Wed 30 Dec 19:46 [247wallst.com] Palantir (PLTR) Stock Hits New 52-Week High\n  Wed 30 Dec 21:28 [foreignpolicyjournal.com] Palantir (NASDAQ: PLTR) Crosses Historic Revenue Milestone As Commercial AI Demand Drives All-Time High\n  Thu 31 Dec 03:48 [livemint.com] US markets today: Palantir shares m-cap top $500 bn as stock doubles from June lows: Can it join $1 trn club in 2027? | Stock Market News\n  Thu 31 Dec 04:45 [fool.com] Palantir vs. Snowflake: Which Is the Better AI Software Stock to Own for 2027?\n  Thu 31 Dec 11:15 [fool.com] Figma vs. Palantir Technologies: Which Tech Stock Is a Better Buy for 2027?\n  Thu 31 Dec 13:47 [fool.com] Palantir Stock Just Hit a Record High. Here's the Big Software Stock I Think Has an Easier 2027 Ahead.\n  Thu 31 Dec 15:27 [fool.com] Palantir Stock at a Record High: Strong Business, Steep Price"
+    },
+    {
+     "id": "E3",
+     "tool": "sector_peers",
+     "args": {
+      "ticker": "PLTR"
+     },
+     "text": "Information Technology: 71 other S&P 500 companies on 2026-12-31.\nMedian stock move -1.4%; PLTR ranked 31 of 72 by return.\nStocks that usually move with it most:\n  ZBRA: -0.8% (z +0.1, correlation 0.69)\n  DDOG: -0.8% (z +0.1, correlation 0.54)\n  TEL: -2.6% (z -0.9, correlation 0.53)\n  QCOM: -1.3% (z +0.2, correlation 0.51)\n  INTC: -1.9% (z +0.2, correlation 0.49)\n  KEYS: -1.5% (z +0.0, correlation 0.48)"
+    }
+   ],
+   "cost_usd": 0.001726,
+   "seconds": 6.0
+  },
+  {
+   "headline": "SueWallSt Reminds Shareholders of a Lead Plaintiff Deadline of February 19,2027 in Caterpillar Inc. Lawsuit-CAT",
+   "url": "https://www.prnewswire.com/news-releases/suewallst-reminds-shareholders-of-a-lead-plaintiff-deadline-of-february-19-2027-in-caterpillar-inc-lawsuit---cat-302976463.html",
+   "domain": "prnewswire.com",
+   "ticker": "CAT",
+   "company": "Caterpillar Inc.",
+   "published": "2026-12-31T15:17:00+00:00",
+   "route": "loud_but_flat",
+   "score": 0.172,
+   "ret": -0.011112667973722568,
+   "abnormal": 0.003224740098613737,
+   "z": 0.16469171222936288,
+   "moved": false,
+   "verdict": "did_not_move",
+   "first_verdict": "did_not_move",
+   "cause": "no_unusual_move",
+   "confidence": 92,
+   "summary": "Caterpillar's December 31 move was small and not unusual for the stock. The headline is a law-firm reminder about a lawsuit that other firms had already been publicizing since December 29.",
+   "claims": [
+    {
+     "text": "On 2026-12-31 Caterpillar fell 1.1%, which is not an unusual day for the stock (z +0.2).",
+     "evidence": [
+      "E1"
+     ]
+    },
+    {
+     "text": "The stock's move that day was close to its sector: the median industrial stock fell 1.4%, and CAT ranked 26 of 74.",
+     "evidence": [
+      "E3"
+     ]
+    }
+   ],
+   "claims_made": 4,
+   "objection": "The lawsuit could still matter to readers who had not seen the earlier alerts, and a reminder about a deadline might draw new buyers or sellers later, though no move showed up that day.",
+   "objection_holds": false,
+   "steps": [
+    {
+     "role": "investigator",
+     "action": "price_history",
+     "args": {
+      "ticker": "CAT"
+     },
+     "evidence": "E1"
+    },
+    {
+     "role": "investigator",
+     "action": "company_news",
+     "args": {
+      "ticker": "CAT"
+     },
+     "evidence": "E2"
+    },
+    {
+     "role": "investigator",
+     "action": "sector_peers",
+     "args": {
+      "ticker": "CAT"
+     },
+     "evidence": "E3"
+    },
+    {
+     "role": "investigator",
+     "action": "submit_finding"
+    },
+    {
+     "role": "challenger",
+     "action": "submit_challenge"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "E1",
+     "tool": "price_history",
+     "args": {
+      "ticker": "CAT"
+     },
+     "text": "session | stock | S&P 500 fund | beyond market | unusualness (z) | volume vs usual\n2026-12-23 | +2.1% | +0.8% | +0.8% | +0.4 | 0.6x\n2026-12-24 | +0.4% | +0.8% | -0.9% | -0.5 | 0.2x\n2026-12-28 | -0.4% | -0.2% | -0.0% | -0.0 | 0.6x\n2026-12-29 | -0.4% | -0.3% | +0.1% | +0.1 | 0.4x\n2026-12-30 | -1.7% | -0.9% | -0.2% | -0.1 | 0.5x\n2026-12-31 | -1.1% | -0.8% | +0.3% | +0.2 | 0.6x  <- the session in question\n|z| of 2 or more is an unusual day for this stock."
+    },
+    {
+     "id": "E2",
+     "tool": "company_news",
+     "args": {
+      "ticker": "CAT"
+     },
+     "text": "13 distinct headlines (times are New York).\n  Tue 29 Dec 20:31 [pr-inside.com] ROSEN, SKILLED TRIAL COUNSEL, Encourages Caterpillar Inc. Investors...\n  Tue 29 Dec 21:46 [pr-inside.com] CAT LAWSUIT ALERT: Levi & Korsinsky Notifies Caterpillar Inc. Investors...\n  Wed 30 Dec 07:16 [pr-inside.com] Pomerantz LLP Announces Securities Class Action Lawsuit Against Caterpillar...\n  Wed 30 Dec 11:46 [pr-inside.com] Levi & Korsinsky Notifies Caterpillar Inc. (CAT) Investors of Lead...\n  Wed 30 Dec 18:32 [pr-inside.com] ROSEN, SKILLED INVESTOR RIGHTS COUNSEL, Encourages Caterpillar Inc....\n  Wed 30 Dec 19:16 [pr-inside.com] Class Action Lawsuit Filed: Caterpillar Inc. (CAT) - Lead Plaintiff...\n  Thu 31 Dec 08:46 [pr-inside.com] Class Action Lawsuit Alert: Levi & Korsinsky Reminds Caterpillar Inc....\n  Thu 31 Dec 10:01 [prnewswire.com] Faruqi & Faruqi, LLP Urges Caterpillar Inc. (NYSE: CAT) Investors to Seek Counsel Before the February 19,2027 Lead Plaintiff Deadline in the Securities Class Action\n  Thu 31 Dec 10:01 [pr-inside.com] ROSEN, LEADING INVESTOR COUNSEL, Encourages Caterpillar Inc. Investors...\n  Thu 31 Dec 10:17 [prnewswire.com] SueWallSt Reminds Shareholders of a Lead Plaintiff Deadline of February 19,2027 in Caterpillar Inc. Lawsuit-CAT\n  Thu 31 Dec 11:30 [fool.com] Caterpillar Stock Is Down About 45% From Its High. Here's the Price Where I'd Start Buying.\n  Thu 31 Dec 11:31 [pr-inside.com] Caterpillar Inc. (CAT) Class Action Lawsuit: Levi & Korsinsky Reminds...\n  Thu 31 Dec 13:31 [pr-inside.com] Caterpillar Inc. (CAT) Securities Class Action: Investors With Losses..."
+    },
+    {
+     "id": "E3",
+     "tool": "sector_peers",
+     "args": {
+      "ticker": "CAT"
+     },
+     "text": "Industrials: 73 other S&P 500 companies on 2026-12-31.\nMedian stock move -1.4%; CAT ranked 26 of 74 by return.\nStocks that usually move with it most:\n  ETN: -2.0% (z -0.2, correlation 0.77)\n  FIX: -1.8% (z +0.0, correlation 0.76)\n  JCI: -1.8% (z -0.4, correlation 0.75)\n  AME: -1.4% (z -0.4, correlation 0.75)\n  TT: -2.4% (z -1.0, correlation 0.75)\n  VRT: -2.5% (z -0.0, correlation 0.75)"
+    }
+   ],
+   "cost_usd": 0.001754,
+   "seconds": 9.0
+  },
+  {
+   "headline": "Meetings are not work, says Southwest Airlines CEO\u2014and he took action, by blocking his calendar every afternoon from Wednesday to Friday",
+   "url": "https://fortune.com/article/southwest-airlines-ceo-bob-jordan-meetings-not-work-blocks-off-calendar-productivity-hacks-leadership-strategy/",
+   "domain": "fortune.com",
+   "ticker": "LUV",
+   "company": "Southwest Airlines",
+   "published": "2026-12-31T17:47:00+00:00",
+   "route": "clear_noise",
+   "score": 0.05,
+   "ret": -0.03816266528793599,
+   "abnormal": -0.0288224483029995,
+   "z": -1.3726394547854561,
+   "moved": false,
+   "verdict": "did_not_move",
+   "first_verdict": "did_not_move",
+   "cause": "sector_or_market",
+   "confidence": 85,
+   "summary": "Southwest fell 3.8% on December 31, but that was not an unusual day for the stock. Airline peers fell about as much on the same day, so the headline does not explain the drop.",
+   "claims": [
+    {
+     "text": "Southwest (LUV) fell 3.8% on 2026-12-31, but its unusualness score was -1.4, below the level of 2 that marks an unusual day for this stock.",
+     "evidence": [
+      "E1"
+     ]
+    },
+    {
+     "text": "The only Southwest headline in the session is the Fortune article about the CEO blocking his calendar, published at 12:47 New York time.",
+     "evidence": [
+      "E2"
+     ]
+    },
+    {
+     "text": "Airline peers fell the same day: Delta (DAL) fell 3.3% and United (UAL) fell 4.2%, and LUV ranked 72 of 74 industrial stocks by return.",
+     "evidence": [
+      "E3"
+     ]
+    }
+   ],
+   "claims_made": 3,
+   "objection": "The stock fell 2.9% more than the market, so some of the drop could be company-specific, and the CEO article might have added to it.",
+   "objection_holds": false,
+   "steps": [
+    {
+     "role": "investigator",
+     "action": "price_history",
+     "args": {
+      "ticker": "LUV"
+     },
+     "evidence": "E1"
+    },
+    {
+     "role": "investigator",
+     "action": "company_news",
+     "args": {
+      "ticker": "LUV"
+     },
+     "evidence": "E2"
+    },
+    {
+     "role": "investigator",
+     "action": "sector_peers",
+     "args": {
+      "ticker": "LUV"
+     },
+     "evidence": "E3"
+    },
+    {
+     "role": "investigator",
+     "action": "submit_finding"
+    },
+    {
+     "role": "challenger",
+     "action": "submit_challenge"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "E1",
+     "tool": "price_history",
+     "args": {
+      "ticker": "LUV"
+     },
+     "text": "session | stock | S&P 500 fund | beyond market | unusualness (z) | volume vs usual\n2026-12-23 | +3.8% | +0.8% | +2.9% | +1.4 | 0.7x\n2026-12-24 | +1.5% | +0.8% | +0.6% | +0.3 | 0.4x\n2026-12-28 | -0.9% | -0.2% | -0.6% | -0.3 | 0.5x\n2026-12-29 | -1.1% | -0.3% | -0.7% | -0.3 | 1.0x\n2026-12-30 | +2.2% | -0.9% | +3.2% | +1.5 | 0.8x\n2026-12-31 | -3.8% | -0.8% | -2.9% | -1.4 | 1.0x  <- the session in question\n|z| of 2 or more is an unusual day for this stock."
+    },
+    {
+     "id": "E2",
+     "tool": "company_news",
+     "args": {
+      "ticker": "LUV"
+     },
+     "text": "1 distinct headlines (times are New York).\n  Thu 31 Dec 12:47 [fortune.com] Meetings are not work, says Southwest Airlines CEO\u2014and he took action, by blocking his calendar every afternoon from Wednesday to Friday"
+    },
+    {
+     "id": "E3",
+     "tool": "sector_peers",
+     "args": {
+      "ticker": "LUV"
+     },
+     "text": "Industrials: 73 other S&P 500 companies on 2026-12-31.\nMedian stock move -1.4%; LUV ranked 72 of 74 by return.\nStocks that usually move with it most:\n  DAL: -3.3% (z -1.2, correlation 0.84)\n  UAL: -4.2% (z -1.2, correlation 0.81)\n  SWK: -2.5% (z -0.8, correlation 0.61)\n  MAS: -2.3% (z -0.8, correlation 0.60)\n  BLDR: -2.3% (z -0.4, correlation 0.57)\n  AOS: -1.5% (z -0.6, correlation 0.50)"
+    }
+   ],
+   "cost_usd": 0.001543,
+   "seconds": 14.5
+  },
+  {
+   "headline": "Asia Pacific poised for resilient growth, but gains remain uneven: Mastercard Economics Institute 2027 Outlook",
+   "url": "https://en.antaranews.com/news/452227/asia-pacific-poised-for-resilient-growth-but-gains-remain-uneven-mastercard-economics-institute-2027-outlook",
+   "domain": "en.antaranews.com",
+   "ticker": "MA",
+   "company": "Mastercard",
+   "published": "2026-12-31T10:32:29+00:00",
+   "route": "clear_noise",
+   "score": 0.041,
+   "ret": -0.019097799876291344,
+   "abnormal": -0.016336397037056007,
+   "z": -1.2438677125693214,
+   "moved": false,
+   "verdict": "did_not_move",
+   "first_verdict": "did_not_move",
+   "cause": "no_unusual_move",
+   "confidence": 85,
+   "summary": "Mastercard fell 1.9% on 2026-12-31, but that was not an unusual day for the stock. The headline is a regional economic outlook, and Visa, its closest peer, fell by a similar amount.",
+   "claims": [
+    {
+     "text": "Mastercard's move on 2026-12-31 was -1.9%, with an unusualness score of -1.2, below the level of 2 or more that marks an unusual day.",
+     "evidence": [
+      "E1"
+     ]
+    },
+    {
+     "text": "Visa, the stock that usually moves most with Mastercard, fell 2.0% the same session, and the broader financial sector had a median move of -0.7%.",
+     "evidence": [
+      "E3"
+     ]
+    }
+   ],
+   "claims_made": 4,
+   "objection": "The stock's move after the market was -1.6%, bigger than its total drop of -1.9% minus the market's -0.8%. Its Visa peer fell 2.0%, so the day may still reflect sector news rather than the outlook.",
+   "objection_holds": false,
+   "steps": [
+    {
+     "role": "investigator",
+     "action": "price_history",
+     "args": {
+      "ticker": "MA"
+     },
+     "evidence": "E1"
+    },
+    {
+     "role": "investigator",
+     "action": "company_news",
+     "args": {
+      "ticker": "MA"
+     },
+     "evidence": "E2"
+    },
+    {
+     "role": "investigator",
+     "action": "sector_peers",
+     "args": {
+      "ticker": "MA"
+     },
+     "evidence": "E3"
+    },
+    {
+     "role": "investigator",
+     "action": "submit_finding"
+    },
+    {
+     "role": "challenger",
+     "action": "submit_challenge"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "E1",
+     "tool": "price_history",
+     "args": {
+      "ticker": "MA"
+     },
+     "text": "session | stock | S&P 500 fund | beyond market | unusualness (z) | volume vs usual\n2026-12-23 | +0.5% | +0.8% | +0.3% | +0.2 | 0.5x\n2026-12-24 | +1.8% | +0.8% | +1.5% | +1.2 | 0.3x\n2026-12-28 | -0.5% | -0.2% | -0.4% | -0.3 | 0.5x\n2026-12-29 | +0.2% | -0.3% | +0.3% | +0.2 | 0.9x\n2026-12-30 | -1.0% | -0.9% | -0.7% | -0.5 | 0.7x\n2026-12-31 | -1.9% | -0.8% | -1.6% | -1.2 | 1.4x  <- the session in question\n|z| of 2 or more is an unusual day for this stock."
+    },
+    {
+     "id": "E2",
+     "tool": "company_news",
+     "args": {
+      "ticker": "MA"
+     },
+     "text": "1 distinct headlines (times are New York).\n  Thu 31 Dec 05:32 [en.antaranews.com] Asia Pacific poised for resilient growth, but gains remain uneven: Mastercard Economics Institute 2027 Outlook"
+    },
+    {
+     "id": "E3",
+     "tool": "sector_peers",
+     "args": {
+      "ticker": "MA"
+     },
+     "text": "Financials: 73 other S&P 500 companies on 2026-12-31.\nMedian stock move -0.7%; MA ranked 70 of 74 by return.\nStocks that usually move with it most:\n  V: -2.0% (z -1.3, correlation 0.93)\n  MCO: -1.3% (z -0.6, correlation 0.65)\n  ICE: -0.7% (z -0.4, correlation 0.62)\n  MRSH: -0.7% (z -0.5, correlation 0.62)\n  PRU: -0.6% (z -0.0, correlation 0.59)\n  MSCI: -0.6% (z -0.1, correlation 0.59)"
+    }
+   ],
+   "cost_usd": 0.001832,
+   "seconds": 131.8
+  }
+ ],
+ "dropped": 0,
+ "budget_stop": null,
+ "clear": [],
+ "wall": [
+  [
+   "Mondelez Has Delivered Bigger Stock Gains but Hershey Has More Cash Behind Its Dividend",
+   "HSY",
+   "clear_noise"
+  ],
+  [
+   "Vertiv Is Down About 50% From Its High Even After Raising Guidance. Here's What It Needs to Show in 2027.",
+   "VRT",
+   "clear_noise"
+  ],
+  [
+   "Dana Stock Tumbles Nearly 10% as Auto Parts Giant Gets Hit by Downgrade Before Its $5.1 Billion Eaton Deal",
+   "ETN",
+   "clear_noise"
+  ],
+  [
+   "Nike Stock Sinks Again to $32.47 as Sneaker Giant Nears Its Worst Year Ever With One Trading Day Left in 2026",
+   "NKE",
+   "clear_noise"
+  ],
+  [
+   "McDonald's Stock Falls $1.42 as Investors Wait for New 2027 Value Menu to Win Back Budget-Minded Diners",
+   "MCD",
+   "clear_noise"
+  ],
+  [
+   "Coca-Cola Stock Dips but Beats the Dow After a Huge 2026 Rally: What Its Big 2027 Revenue Hit Really Means",
+   "KO",
+   "clear_noise"
+  ],
+  [
+   "Johnson & Johnson Stock Falls a Day After $5.5 Billion Talc Settlement Clears a Major Hurdle: What to Know",
+   "JNJ",
+   "clear_noise"
+  ],
+  [
+   "Stryker Investors Challenge Inari Supply Disclosures in Proposed Lawsuit | EconoTimes",
+   "SYK",
+   "loud_but_flat"
+  ],
+  [
+   "Alo's Aggressive Store Expansion Puts Lululemon (NASDAQ: LULU) Under Pressure As Shares Sit 81% Off Their Peak",
+   "LULU",
+   "clear_noise"
+  ],
+  [
+   "Why Cisco Stock Bumped Higher Today",
+   "CSCO",
+   "clear_noise"
+  ],
+  [
+   "Super Micro (SMCI) Trades at Four Times Earnings. Bargain or Value Trap?",
+   "SMCI",
+   "clear_noise"
+  ],
+  [
+   "Contract dispute between Cigna, Mount Sinai could leave tens of thousands looking for new doctors-Newsday",
+   "CI",
+   "clear_noise"
+  ],
+  [
+   "CTVA INVESTOR DEADLINE: Corteva, Inc. Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before February 22,2027 Deadline",
+   "CTVA",
+   "clear_noise"
+  ],
+  [
+   "'They Would Run Away From This Deal in a Second,' Mark Cuban Just Wrote of UnitedHealth's Latest Takeover Bid. Here's the Math for a 71-Year-Old Retiree on One of Its Medicare Plans Who Needs Both Cataracts Removed",
+   "UNH",
+   "clear_noise"
+  ],
+  [
+   "Why Akamai Technologies Stock Was a Winner on Wednesday",
+   "AKAM",
+   "clear_noise"
+  ],
+  [
+   "Marvel Posts Black Widow Tribute Video After \u2018Avengers: Doomsday,\u2019 Igniting Fan Demand to Bring Scarlett Johansson Back After Disney Lawsuit",
+   "DIS",
+   "clear_noise"
+  ],
+  [
+   "General Mills' CEO Hands Over the Job This Week After Saying the Company Returned $17 Billion to Shareholders. A 67-Year-Old Who Bought 1,000 Shares on His First Day Has Collected Every Dividend and Still Has Less Than He Paid",
+   "GIS",
+   "clear_noise"
+  ],
+  [
+   "Newmont Shares Fall Nearly 2% on ASX as Gold Miner Trades 15% Under 52-Week High Amid Broader Market Decline",
+   "NEM",
+   "clear_noise"
+  ],
+  [
+   "Bilingual Direct Sales Agent Specialist at Allstate / Insurance Journal Jobs",
+   "ALL",
+   "clear_noise"
+  ],
+  [
+   "Trump downplayed Nvidia CEO\u2019s affair with alleged spy to protect chip sales: Report",
+   "NVDA",
+   "clear_noise"
+  ],
+  [
+   "Gen Digital (GEN) Breaks New Ground With Shares at an All-Time High",
+   "GEN",
+   "clear_noise"
+  ],
+  [
+   "Intel CEO turns to startup model to speed up CPU development as RosaicLabs link emerges",
+   "INTC",
+   "clear_noise"
+  ],
+  [
+   "Verizon's CEO says AI agents will need their own plans",
+   "VZ",
+   "clear_noise"
+  ],
+  [
+   "Walmart brings back Sriram Venkataraman as Flipkart group CFO- Moneycontrol.com",
+   "WMT",
+   "clear_noise"
+  ],
+  [
+   "Boom or Bubble? Moderna Stock Has Soared 747% in 2026. Here's What Its Valuation Says Now.",
+   "MRNA",
+   "clear_noise"
+  ],
+  [
+   "PANW stock price today: Palo Alto Networks hits record high, nearly triples in 2026; what's driving the rally? | Stock Market News",
+   "PANW",
+   "clear_noise"
+  ],
+  [
+   "Here's How Many Shares of PepsiCo You'd Need for $10,000 in Yearly Dividends",
+   "PEP",
+   "clear_noise"
+  ],
+  [
+   "Judge freezes CFTC approvals of Kalshi, Coinbase and Bitnomial single-stock perpetuals",
+   "COIN",
+   "clear_noise"
+  ],
+  [
+   "Warren Buffett's Successor, Greg Abel, Enters 2027 With 61% of Berkshire Hathaway's $352 Billion Portfolio in 5 Unstoppable Stocks",
+   "BRK-B",
+   "clear_noise"
+  ],
+  [
+   "Asia Pacific poised for resilient growth, but gains remain uneven: Mastercard Economics Institute 2027 Outlook",
+   "MA",
+   "clear_noise"
+  ],
+  [
+   "Nu vs. PayPal: Which Fintech Stock Has More Upside in 2027?",
+   "PYPL",
+   "clear_noise"
+  ],
+  [
+   "Kaaka USA Advance Booking Update: Chiranjeevi's Film Crosses $100K In US Pre-Sales",
+   "BKNG",
+   "clear_noise"
+  ],
+  [
+   "Boeing Investors Must File for Lead Role in 737 Suit by Feb. 2 | EconoTimes",
+   "BA",
+   "clear_noise"
+  ],
+  [
+   "Salesforce CEO Marc Benioff shares tech jobs that AI will create most in 2027, says: Help wanted to...",
+   "CRM",
+   "clear_noise"
+  ],
+  [
+   "Brown & Brown, Inc. announces 2026 fourth-quarter earnings release and conference call dates",
+   "BRO",
+   "clear_noise"
+  ],
+  [
+   "Meet Mira Kulkarni, who started Forest Essentials with \u20b92 lakh at 45; now acquired by Est\u00e9e Lauder | Company Business News",
+   "EL",
+   "clear_noise"
+  ],
+  [
+   "BlackRock European Growth & Dividend Trust Plc-Net Asset Value(s)",
+   "BLK",
+   "clear_noise"
+  ],
+  [
+   "Qualcomm Fell 13% in 3 Months: Two Wall Street Analysts Expect Roughly 80% Gains From Here",
+   "QCOM",
+   "clear_noise"
+  ],
+  [
+   "Lilly (LLY) Highlights Zepbound Weight-Loss Benefits As New Savings Offer Begins; Stock Down",
+   "LLY",
+   "clear_noise"
+  ],
+  [
+   "Ravens Need To Upgrade From Derrick Henry In 2027, Longtime NFL GM Contends",
+   "GM",
+   "clear_noise"
+  ],
+  [
+   "Google AI Breach Echoes SolarWinds. Here's What Cybersecurity Stocks Did in the Year After.",
+   "GOOGL",
+   "clear_noise"
+  ],
+  [
+   "CCI clears Blackstone-backed ASK Group's acquisition of SageOne Investment Managers- Moneycontrol.com",
+   "BX",
+   "clear_noise"
+  ],
+  [
+   "Is Pfizer's Dividend Safe in 2027?",
+   "PFE",
+   "clear_noise"
+  ],
+  [
+   "CenterPoint Energy files natural gas upgrade plan, proposes rate adjustments-WBIW",
+   "CNP",
+   "clear_noise"
+  ],
+  [
+   "Here's Why Sandisk Could Have the Most Upside of Any Stock in the Market in 2027",
+   "SNDK",
+   "clear_noise"
+  ],
+  [
+   "SueWallSt Reminds Shareholders of a Lead Plaintiff Deadline of February 19,2027 in Caterpillar Inc. Lawsuit-CAT",
+   "CAT",
+   "loud_but_flat"
+  ],
+  [
+   "Will Netflix Do 'A Big, Dumb Deal' To Spur Growth In 2027?",
+   "NFLX",
+   "clear_noise"
+  ],
+  [
+   "Microsoft finally gave the Windows Run dialog a proper upgrade",
+   "MSFT",
+   "clear_noise"
+  ],
+  [
+   "What Wall Street Is Watching After Oracle Stock's Brutal 2026 Slide",
+   "ORCL",
+   "clear_noise"
+  ],
+  [
+   "Amazon Offloads Levoit Top-Fill Humidifiers After 100K+ Sold, Ring In the New Year With a Record Low Deal",
+   "AMZN",
+   "clear_noise"
+  ],
+  [
+   "NOW DEADLINE: Levi & Korsinsky Reminds ServiceNow, Inc. Investors of...",
+   "NOW",
+   "clear_noise"
+  ],
+  [
+   "Amcor plc is the Highest Yielding Dividend Aristocrat-Here's What $5,000 Invested 10 Years Ago is Now",
+   "AMCR",
+   "clear_noise"
+  ],
+  [
+   "Meetings are not work, says Southwest Airlines CEO\u2014and he took action, by blocking his calendar every afternoon from Wednesday to Friday",
+   "LUV",
+   "clear_noise"
+  ],
+  [
+   "Stock Of The Day Cardinal Health Offers Growth And Defense",
+   "CAH",
+   "clear_noise"
+  ],
+  [
+   "Why The iPhone 20 Screen Could Be Apple\u2019s Biggest Upgrade Yet",
+   "AAPL",
+   "clear_noise"
+  ],
+  [
+   "The Road Ahead for Uber Stock Looks More Interesting Than Ever",
+   "UBER",
+   "clear_noise"
+  ],
+  [
+   "Tom Lee Has a New Favorite Magnificent 7 Stock for 2027 and It's Not Tesla",
+   "TSLA",
+   "clear_noise"
+  ],
+  [
+   "Levi & Korsinsky Notifies Lennar Corporation (LEN) Shareholders of...",
+   "LEN",
+   "clear_noise"
+  ],
+  [
+   "Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs",
+   "DDOG",
+   "clear_noise"
+  ],
+  [
+   "Micron Shares Extend Losing Streak to Eight Trading Sessions | EconoTimes",
+   "MU",
+   "clear_noise"
+  ],
+  [
+   "Meta Platforms\u2019 (META) New AI Agent Muse Is Reinforcing Investor Confidence in Its AI Strategy",
+   "META",
+   "clear_noise"
+  ],
+  [
+   "Intercontinental Exchange (ICE) Accelerates Electronic Fixed-Income Expansion via MarketAxess Acquisition",
+   "ICE",
+   "clear_noise"
+  ],
+  [
+   "UPS Yields Nearly 6% and Its Dividend Eats Up 90% of Projected Adjusted Earnings",
+   "UPS",
+   "clear_noise"
+  ],
+  [
+   "Palantir Stock at a Record High: Strong Business, Steep Price",
+   "PLTR",
+   "loud_but_flat"
+  ]
+ ],
+ "spy_ret": -0.008497707448512748,
+ "model": "Claude Haiku 5.5",
+ "filter": "filter-v2",
+ "cost_usd": 0.008513,
+ "month_usd": 0.008513,
+ "seconds": 178.1
+}

@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>31 Dec 2026: Signal, Not Noise</title>
+<meta name="description" content="Every market night, two AI agents check which headlines about S&P 500 companies really moved the stock.">
+<meta property="og:title" content="31 Dec 2026: Signal, Not Noise">
+<meta property="og:description" content="Every market night, two AI agents check which headlines about S&P 500 companies really moved the stock.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2314181c'/><rect x='5' y='13' width='22' height='7' fill='%23ffe04a'/></svg>">
+<link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="index.html">Signal, <span class="faded">Not Noise</span></a>
+  <nav aria-label="Pages">
+    
+    <a href="index.html">Latest</a>
+    
+    <a href="archive.html">Archive</a>
+    
+    <a href="method.html">How it works</a>
+    
+  </nav>
+</header>
+<main id="main">
+<section class="hero">
+  <p class="date"><time datetime="2026-12-31">Thursday, 31 Dec 2026</time></p>
+  <h1>5,790 market headlines.<br>
+  None survived checking.</h1>
+  <p class="lede">Each trading day, a small model reads the market news and sets aside the headlines it can judge for free. Two Claude agents investigate the puzzling ones: the first looks for what moved the stock, and the second tries to prove the first wrong.</p>
+  
+  <p class="lede"><b>None of the 76 companies in the news had an unusual day.</b> The agents checked the loudest headlines and the largest ordinary moves.</p>
+  <dl class="funnel">
+    <div><dt>market headlines read</dt><dd>5,790</dd></div>
+    <div><dt>about one S&amp;P 500 company</dt><dd>209</dd></div>
+    <div><dt>companies in the news</dt><dd>76</dd></div>
+    <div><dt>investigated by agents</dt><dd>5</dd></div>
+    <div class="last"><dt>found to have moved the stock</dt><dd>0</dd></div>
+  </dl>
+</section>
+
+<section class="cards" aria-labelledby="inv">
+  <h2 id="inv">What the agents checked</h2>
+  
+  <article class="card did_not_move">
+    <p class="who"><b>Stryker Corporation</b> <span>SYK</span></p>
+    <h3><a href="https://econotimes.com/Stryker-Investors-Challenge-Inari-Supply-Disclosures-in-Proposed-Lawsuit-1790931" rel="noopener nofollow"><span class="hl">Stryker Investors Challenge Inari Supply Disclosures in Proposed Lawsuit | EconoTimes</span></a></h3>
+    <p class="meta">econotimes.com, 30 Dec, 6:32 p.m. New York time</p>
+    <div class="facts">
+      <p><span class="big">−1.0%</span> that session, against −0.8% for the market</p>
+      <p><span class="big">No unusual move</span> an ordinary day for this stock</p>
+    </div>
+    <p class="summary">Stryker had an ordinary day on December 31, 2026, falling 1.0% in line with its sector. The headline reports a proposed lawsuit notice, not a new event that would move the shares.</p>
+    
+    <h4>What holds it up</h4>
+    <ul class="claims">
+      <li>On 2026-12-31 Stryker fell 1.0%, with an unusualness score of -0.3, well below the level of 2 that marks an unusual day. <span class="ref"><a href="#s2026-12-31-SYK-E1" data-open>E1</a></span></li><li>Health care peers moved similarly that day: ZBH -1.3%, STE -1.0%, BDX -1.2%, and the sector median was -0.4%. <span class="ref"><a href="#s2026-12-31-SYK-E3" data-open>E3</a></span></li><li>The headline is about a proposed class action over cyberattack disclosures, and many law firm notices on the same stock appeared in the same days without any unusual price move. <span class="ref"><a href="#s2026-12-31-SYK-E2" data-open>E2</a></span></li>
+    </ul>
+    
+    
+    <h4>The strongest case against</h4>
+    <p class="objection">Stryker fell three sessions in a row, from December 29 to 31, so a slow drift could be news-driven. But each day&#39;s move was small and not unusual for the stock.</p>
+    
+    <details>
+      <summary>Every step: 3 lookups, 0.2¢, 16 seconds</summary>
+      <ol class="steps">
+        <li><b>Investigator</b> looked up price history (E1)</li><li><b>Investigator</b> looked up other company news (E2)</li><li><b>Investigator</b> looked up sector and closest peers (E3)</li><li><b>Investigator</b> submitted an answer</li><li><b>Challenger</b> ruled on every claim</li>
+      </ol>
+      
+      
+      <div class="ev" id="s2026-12-31-SYK-E1">
+        <p><b>E1</b> Price history: SYK</p>
+        <pre tabindex="0">session | stock | S&amp;P 500 fund | beyond market | unusualness (z) | volume vs usual
+2026-12-23 | +1.2% | +0.8% | +1.0% | +0.4 | 0.9x
+2026-12-24 | +1.2% | +0.8% | +1.0% | +0.4 | 0.2x
+2026-12-28 | +0.1% | -0.2% | +0.2% | +0.1 | 0.6x
+2026-12-29 | -1.2% | -0.3% | -1.1% | -0.5 | 0.8x
+2026-12-30 | -1.1% | -0.9% | -0.8% | -0.4 | 0.7x
+2026-12-31 | -1.0% | -0.8% | -0.7% | -0.3 | 0.7x  &lt;- the session in question
+|z| of 2 or more is an unusual day for this stock.</pre>
+      </div>
+      
+      <div class="ev" id="s2026-12-31-SYK-E2">
+        <p><b>E2</b> Other company news: SYK</p>
+        <pre tabindex="0">7 distinct headlines (times are New York).
+  Tue 29 Dec 19:46 [pr-inside.com] ROSEN, RECOGNIZED INVESTOR COUNSEL, Encourages Stryker Corporation...
+  Wed 30 Dec 07:16 [pr-inside.com] Pomerantz LLP Advises Shareholders of Class Action Involving Stryker...
+  Wed 30 Dec 18:32 [econotimes.com] Stryker Investors Challenge Inari Supply Disclosures in Proposed Lawsuit | EconoTimes
+  Wed 30 Dec 19:45 [wallstreet-online.de] INVESTOR DEADLINE: Stryker Corporation (SYK) Investors with Substantial Losses May Seek to Lead Class Action Lawsuit-February 22,2027 Deadline
+  Wed 30 Dec 20:46 [pr-inside.com] ROSEN, RECOGNIZED INVESTOR COUNSEL, Encourages Stryker Corporation...
+  Thu 31 Dec 10:17 [prnewswire.com] SueWallSt Reminds Stryker Corporation Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of February 22,2027-SYK
+  Thu 31 Dec 13:32 [prnewswire.com] INVESTOR ALERT: Stryker Corporation (SYK) Investors with Substantial Losses May Seek to Lead Class Action Lawsuit-February 22,2027 Deadline</pre>
+      </div>
+      
+      <div class="ev" id="s2026-12-31-SYK-E3">
+        <p><b>E3</b> Sector and closest peers: SYK</p>
+        <pre tabindex="0">Health Care: 55 other S&amp;P 500 companies on 2026-12-31.
+Median stock move -0.4%; SYK ranked 46 of 56 by return.
+Stocks that usually move with it most:
+  ZBH: -1.3% (z -0.4, correlation 0.78)
+  STE: -1.0% (z -0.6, correlation 0.73)
+  BDX: -1.2% (z -0.7, correlation 0.64)
+  ISRG: +0.2% (z +0.4, correlation 0.63)
+  RMD: -0.1% (z +0.1, correlation 0.62)
+  BSX: +1.3% (z +0.7, correlation 0.61)</pre>
+      </div>
+      
+    </details>
+  </article>
+  
+  <article class="card did_not_move">
+    <p class="who"><b>Palantir Technologies</b> <span>PLTR</span></p>
+    <h3><a href="https://www.fool.com/investing/2026/12/31/palantir-stock-at-a-record-high-strong-business-steep-price/?source=iedfolrf0000001" rel="noopener nofollow"><span class="hl">Palantir Stock at a Record High: Strong Business, Steep Price</span></a></h3>
+    <p class="meta">fool.com, 31 Dec, 3:27 p.m. New York time</p>
+    <div class="facts">
+      <p><span class="big">−1.1%</span> that session, against −0.8% for the market</p>
+      <p><span class="big">No unusual move</span> an ordinary day for this stock</p>
+    </div>
+    <p class="summary">Palantir&#39;s share price did not have an unusual day on December 31, 2026. The headline is an analysis piece about valuation, not a new event, so it did not cause any move.</p>
+    
+    <h4>What holds it up</h4>
+    <ul class="claims">
+      <li>Palantir fell 1.1% on 2026-12-31, which is not an unusual day for the stock. <span class="ref"><a href="#s2026-12-31-PLTR-E1" data-open>E1</a></span></li><li>The day&#39;s move was near zero on the unusualness scale (z +0.2), well below the level of 2 that marks an unusual day. <span class="ref"><a href="#s2026-12-31-PLTR-E1" data-open>E1</a></span></li><li>The stock&#39;s sector peers were also weak that day, with a median move of -1.4%, and Palantir ranked 31 of 72 by return. <span class="ref"><a href="#s2026-12-31-PLTR-E3" data-open>E3</a></span></li><li>The headline is a Motley Fool analysis piece on valuation and a William Blair analyst&#39;s view, and it reports no new company event. <span class="ref"><a href="#s2026-12-31-PLTR-E2" data-open>E2</a></span></li>
+    </ul>
+    
+    
+    <h4>The strongest case against</h4>
+    <p class="objection">The headline says the stock hit a record high, which is a real price event. But it names no cause, and the record-high news was already out on December 30, so it cannot explain a day when the stock fell 1.1%.</p>
+    
+    <details>
+      <summary>Every step: 3 lookups, 0.2¢, 6 seconds</summary>
+      <ol class="steps">
+        <li><b>Investigator</b> looked up price history (E1)</li><li><b>Investigator</b> looked up other company news (E2)</li><li><b>Investigator</b> looked up sector and closest peers (E3)</li><li><b>Investigator</b> submitted an answer</li><li><b>Challenger</b> ruled on every claim</li>
+      </ol>
+      
+      
+      <div class="ev" id="s2026-12-31-PLTR-E1">
+        <p><b>E1</b> Price history: PLTR</p>
+        <pre tabindex="0">session | stock | S&amp;P 500 fund | beyond market | unusualness (z) | volume vs usual
+2026-12-23 | +1.0% | +0.8% | -0.7% | -0.2 | 0.9x
+2026-12-24 | +0.2% | +0.8% | -1.6% | -0.5 | 0.4x
+2026-12-28 | -0.6% | -0.2% | -0.2% | -0.0 | 0.7x
+2026-12-29 | +0.8% | -0.3% | +1.5% | +0.4 | 0.6x
+2026-12-30 | +2.1% | -0.9% | +4.1% | +1.2 | 1.2x
+2026-12-31 | -1.1% | -0.8% | +0.8% | +0.2 | 0.8x  &lt;- the session in question
+|z| of 2 or more is an unusual day for this stock.</pre>
+      </div>
+      
+      <div class="ev" id="s2026-12-31-PLTR-E2">
+        <p><b>E2</b> Other company news: PLTR</p>
+        <pre tabindex="0">9 distinct headlines (times are New York).
+  Wed 30 Dec 10:39 [fool.com] Prediction: This Will Be Palantir&#39;s Stock Price at the End of 2027
+  Wed 30 Dec 10:54 [el-balad.com] Palantir Stock: $221 by End of 2027 on Slower Growth-El-Balad.com
+  Wed 30 Dec 19:46 [247wallst.com] Palantir (PLTR) Stock Hits New 52-Week High
+  Wed 30 Dec 21:28 [foreignpolicyjournal.com] Palantir (NASDAQ: PLTR) Crosses Historic Revenue Milestone As Commercial AI Demand Drives All-Time High
+  Thu 31 Dec 03:48 [livemint.com] US markets today: Palantir shares m-cap top $500 bn as stock doubles from June lows: Can it join $1 trn club in 2027? | Stock Market News
+  Thu 31 Dec 04:45 [fool.com] Palantir vs. Snowflake: Which Is the Better AI Software Stock to Own for 2027?
+  Thu 31 Dec 11:15 [fool.com] Figma vs. Palantir Technologies: Which Tech Stock Is a Better Buy for 2027?
+  Thu 31 Dec 13:47 [fool.com] Palantir Stock Just Hit a Record High. Here&#39;s the Big Software Stock I Think Has an Easier 2027 Ahead.
+  Thu 31 Dec 15:27 [fool.com] Palantir Stock at a Record High: Strong Business, Steep Price</pre>
+      </div>
+      
+      <div class="ev" id="s2026-12-31-PLTR-E3">
+        <p><b>E3</b> Sector and closest peers: PLTR</p>
+        <pre tabindex="0">Information Technology: 71 other S&amp;P 500 companies on 2026-12-31.
+Median stock move -1.4%; PLTR ranked 31 of 72 by return.
+Stocks that usually move with it most:
+  ZBRA: -0.8% (z +0.1, correlation 0.69)
+  DDOG: -0.8% (z +0.1, correlation 0.54)
+  TEL: -2.6% (z -0.9, correlation 0.53)
+  QCOM: -1.3% (z +0.2, correlation 0.51)
+  INTC: -1.9% (z +0.2, correlation 0.49)
+  KEYS: -1.5% (z +0.0, correlation 0.48)</pre>
+      </div>
+      
+    </details>
+  </article>
+  
+  <article class="card did_not_move">
+    <p class="who"><b>Caterpillar Inc.</b> <span>CAT</span></p>
+    <h3><a href="https://www.prnewswire.com/news-releases/suewallst-reminds-shareholders-of-a-lead-plaintiff-deadline-of-february-19-2027-in-caterpillar-inc-lawsuit---cat-302976463.html" rel="noopener nofollow"><span class="hl">SueWallSt Reminds Shareholders of a Lead Plaintiff Deadline of February 19,2027 in Caterpillar Inc. Lawsuit-CAT</span></a></h3>
+    <p class="meta">prnewswire.com, 31 Dec, 10:17 a.m. New York time</p>
+    <div class="facts">
+      <p><span class="big">−1.1%</span> that session, against −0.8% for the market</p>
+      <p><span class="big">No unusual move</span> an ordinary day for this stock</p>
+    </div>
+    <p class="summary">Caterpillar&#39;s December 31 move was small and not unusual for the stock. The headline is a law-firm reminder about a lawsuit that other firms had already been publicizing since December 29.</p>
+    
+    <h4>What holds it up</h4>
+    <ul class="claims">
+      <li>On 2026-12-31 Caterpillar fell 1.1%, which is not an unusual day for the stock (z +0.2). <span class="ref"><a href="#s2026-12-31-CAT-E1" data-open>E1</a></span></li><li>The stock&#39;s move that day was close to its sector: the median industrial stock fell 1.4%, and CAT ranked 26 of 74. <span class="ref"><a href="#s2026-12-31-CAT-E3" data-open>E3</a></span></li>
+    </ul>
+    
+    
+    <h4>The strongest case against</h4>
+    <p class="objection">The lawsuit could still matter to readers who had not seen the earlier alerts, and a reminder about a deadline might draw new buyers or sellers later, though no move showed up that day.</p>
+    
+    <details>
+      <summary>Every step: 3 lookups, 0.2¢, 9 seconds</summary>
+      <ol class="steps">
+        <li><b>Investigator</b> looked up price history (E1)</li><li><b>Investigator</b> looked up other company news (E2)</li><li><b>Investigator</b> looked up sector and closest peers (E3)</li><li><b>Investigator</b> submitted an answer</li><li><b>Challenger</b> ruled on every claim</li>
+      </ol>
+      <p class="meta">2 of 4 claims did not survive checking and were dropped.</p>
+      
+      <div class="ev" id="s2026-12-31-CAT-E1">
+        <p><b>E1</b> Price history: CAT</p>
+        <pre tabindex="0">session | stock | S&amp;P 500 fund | beyond market | unusualness (z) | volume vs usual
+2026-12-23 | +2.1% | +0.8% | +0.8% | +0.4 | 0.6x
+2026-12-24 | +0.4% | +0.8% | -0.9% | -0.5 | 0.2x
+2026-12-28 | -0.4% | -0.2% | -0.0% | -0.0 | 0.6x
+2026-12-29 | -0.4% | -0.3% | +0.1% | +0.1 | 0.4x
+2026-12-30 | -1.7% | -0.9% | -0.2% | -0.1 | 0.5x
+2026-12-31 | -1.1% | -0.8% | +0.3% | +0.2 | 0.6x  &lt;- the session in question
+|z| of 2 or more is an unusual day for this stock.</pre>
+      </div>
+      
+      <div class="ev" id="s2026-12-31-CAT-E2">
+        <p><b>E2</b> Other company news: CAT</p>
+        <pre tabindex="0">13 distinct headlines (times are New York).
+  Tue 29 Dec 20:31 [pr-inside.com] ROSEN, SKILLED TRIAL COUNSEL, Encourages Caterpillar Inc. Investors...
+  Tue 29 Dec 21:46 [pr-inside.com] CAT LAWSUIT ALERT: Levi &amp; Korsinsky Notifies Caterpillar Inc. Investors...
+  Wed 30 Dec 07:16 [pr-inside.com] Pomerantz LLP Announces Securities Class Action Lawsuit Against Caterpillar...
+  Wed 30 Dec 11:46 [pr-inside.com] Levi &amp; Korsinsky Notifies Caterpillar Inc. (CAT) Investors of Lead...
+  Wed 30 Dec 18:32 [pr-inside.com] ROSEN, SKILLED INVESTOR RIGHTS COUNSEL, Encourages Caterpillar Inc....
+  Wed 30 Dec 19:16 [pr-inside.com] Class Action Lawsuit Filed: Caterpillar Inc. (CAT) - Lead Plaintiff...
+  Thu 31 Dec 08:46 [pr-inside.com] Class Action Lawsuit Alert: Levi &amp; Korsinsky Reminds Caterpillar Inc....
+  Thu 31 Dec 10:01 [prnewswire.com] Faruqi &amp; Faruqi, LLP Urges Caterpillar Inc. (NYSE: CAT) Investors to Seek Counsel Before the February 19,2027 Lead Plaintiff Deadline in the Securities Class Action
+  Thu 31 Dec 10:01 [pr-inside.com] ROSEN, LEADING INVESTOR COUNSEL, Encourages Caterpillar Inc. Investors...
+  Thu 31 Dec 10:17 [prnewswire.com] SueWallSt Reminds Shareholders of a Lead Plaintiff Deadline of February 19,2027 in Caterpillar Inc. Lawsuit-CAT
+  Thu 31 Dec 11:30 [fool.com] Caterpillar Stock Is Down About 45% From Its High. Here&#39;s the Price Where I&#39;d Start Buying.
+  Thu 31 Dec 11:31 [pr-inside.com] Caterpillar Inc. (CAT) Class Action Lawsuit: Levi &amp; Korsinsky Reminds...
+  Thu 31 Dec 13:31 [pr-inside.com] Caterpillar Inc. (CAT) Securities Class Action: Investors With Losses...</pre>
+      </div>
+      
+      <div class="ev" id="s2026-12-31-CAT-E3">
+        <p><b>E3</b> Sector and closest peers: CAT</p>
+        <pre tabindex="0">Industrials: 73 other S&amp;P 500 companies on 2026-12-31.
+Median stock move -1.4%; CAT ranked 26 of 74 by return.
+Stocks that usually move with it most:
+  ETN: -2.0% (z -0.2, correlation 0.77)
+  FIX: -1.8% (z +0.0, correlation 0.76)
+  JCI: -1.8% (z -0.4, correlation 0.75)
+  AME: -1.4% (z -0.4, correlation 0.75)
+  TT: -2.4% (z -1.0, correlation 0.75)
+  VRT: -2.5% (z -0.0, correlation 0.75)</pre>
+      </div>
+      
+    </details>
+  </article>
+  
+  <article class="card did_not_move">
+    <p class="who"><b>Southwest Airlines</b> <span>LUV</span></p>
+    <h3><a href="https://fortune.com/article/southwest-airlines-ceo-bob-jordan-meetings-not-work-blocks-off-calendar-productivity-hacks-leadership-strategy/" rel="noopener nofollow"><span class="hl">Meetings are not work, says Southwest Airlines CEO—and he took action, by blocking his calendar every afternoon from Wednesday to Friday</span></a></h3>
+    <p class="meta">fortune.com, 31 Dec, 12:47 p.m. New York time</p>
+    <div class="facts">
+      <p><span class="big">−3.8%</span> that session, against −0.8% for the market</p>
+      <p><span class="big">No unusual move</span> the wider sector or market explains it better</p>
+    </div>
+    <p class="summary">Southwest fell 3.8% on December 31, but that was not an unusual day for the stock. Airline peers fell about as much on the same day, so the headline does not explain the drop.</p>
+    
+    <h4>What holds it up</h4>
+    <ul class="claims">
+      <li>Southwest (LUV) fell 3.8% on 2026-12-31, but its unusualness score was -1.4, below the level of 2 that marks an unusual day for this stock. <span class="ref"><a href="#s2026-12-31-LUV-E1" data-open>E1</a></span></li><li>The only Southwest headline in the session is the Fortune article about the CEO blocking his calendar, published at 12:47 New York time. <span class="ref"><a href="#s2026-12-31-LUV-E2" data-open>E2</a></span></li><li>Airline peers fell the same day: Delta (DAL) fell 3.3% and United (UAL) fell 4.2%, and LUV ranked 72 of 74 industrial stocks by return. <span class="ref"><a href="#s2026-12-31-LUV-E3" data-open>E3</a></span></li>
+    </ul>
+    
+    
+    <h4>The strongest case against</h4>
+    <p class="objection">The stock fell 2.9% more than the market, so some of the drop could be company-specific, and the CEO article might have added to it.</p>
+    
+    <details>
+      <summary>Every step: 3 lookups, 0.2¢, 14 seconds</summary>
+      <ol class="steps">
+        <li><b>Investigator</b> looked up price history (E1)</li><li><b>Investigator</b> looked up other company news (E2)</li><li><b>Investigator</b> looked up sector and closest peers (E3)</li><li><b>Investigator</b> submitted an answer</li><li><b>Challenger</b> ruled on every claim</li>
+      </ol>
+      
+      
+      <div class="ev" id="s2026-12-31-LUV-E1">
+        <p><b>E1</b> Price history: LUV</p>
+        <pre tabindex="0">session | stock | S&amp;P 500 fund | beyond market | unusualness (z) | volume vs usual
+2026-12-23 | +3.8% | +0.8% | +2.9% | +1.4 | 0.7x
+2026-12-24 | +1.5% | +0.8% | +0.6% | +0.3 | 0.4x
+2026-12-28 | -0.9% | -0.2% | -0.6% | -0.3 | 0.5x
+2026-12-29 | -1.1% | -0.3% | -0.7% | -0.3 | 1.0x
+2026-12-30 | +2.2% | -0.9% | +3.2% | +1.5 | 0.8x
+2026-12-31 | -3.8% | -0.8% | -2.9% | -1.4 | 1.0x  &lt;- the session in question
+|z| of 2 or more is an unusual day for this stock.</pre>
+      </div>
+      
+      <div class="ev" id="s2026-12-31-LUV-E2">
+        <p><b>E2</b> Other company news: LUV</p>
+        <pre tabindex="0">1 distinct headlines (times are New York).
+  Thu 31 Dec 12:47 [fortune.com] Meetings are not work, says Southwest Airlines CEO—and he took action, by blocking his calendar every afternoon from Wednesday to Friday</pre>
+      </div>
+      
+      <div class="ev" id="s2026-12-31-LUV-E3">
+        <p><b>E3</b> Sector and closest peers: LUV</p>
+        <pre tabindex="0">Industrials: 73 other S&amp;P 500 companies on 2026-12-31.
+Median stock move -1.4%; LUV ranked 72 of 74 by return.
+Stocks that usually move with it most:
+  DAL: -3.3% (z -1.2, correlation 0.84)
+  UAL: -4.2% (z -1.2, correlation 0.81)
+  SWK: -2.5% (z -0.8, correlation 0.61)
+  MAS: -2.3% (z -0.8, correlation 0.60)
+  BLDR: -2.3% (z -0.4, correlation 0.57)
+  AOS: -1.5% (z -0.6, correlation 0.50)</pre>
+      </div>
+      
+    </details>
+  </article>
+  
+  <article class="card did_not_move">
+    <p class="who"><b>Mastercard</b> <span>MA</span></p>
+    <h3><a href="https://en.antaranews.com/news/452227/asia-pacific-poised-for-resilient-growth-but-gains-remain-uneven-mastercard-economics-institute-2027-outlook" rel="noopener nofollow"><span class="hl">Asia Pacific poised for resilient growth, but gains remain uneven: Mastercard Economics Institute 2027 Outlook</span></a></h3>
+    <p class="meta">en.antaranews.com, 31 Dec, 5:32 a.m. New York time</p>
+    <div class="facts">
+      <p><span class="big">−1.9%</span> that session, against −0.8% for the market</p>
+      <p><span class="big">No unusual move</span> an ordinary day for this stock</p>
+    </div>
+    <p class="summary">Mastercard fell 1.9% on 2026-12-31, but that was not an unusual day for the stock. The headline is a regional economic outlook, and Visa, its closest peer, fell by a similar amount.</p>
+    
+    <h4>What holds it up</h4>
+    <ul class="claims">
+      <li>Mastercard&#39;s move on 2026-12-31 was -1.9%, with an unusualness score of -1.2, below the level of 2 or more that marks an unusual day. <span class="ref"><a href="#s2026-12-31-MA-E1" data-open>E1</a></span></li><li>Visa, the stock that usually moves most with Mastercard, fell 2.0% the same session, and the broader financial sector had a median move of -0.7%. <span class="ref"><a href="#s2026-12-31-MA-E3" data-open>E3</a></span></li>
+    </ul>
+    
+    
+    <h4>The strongest case against</h4>
+    <p class="objection">The stock&#39;s move after the market was -1.6%, bigger than its total drop of -1.9% minus the market&#39;s -0.8%. Its Visa peer fell 2.0%, so the day may still reflect sector news rather than the outlook.</p>
+    
+    <details>
+      <summary>Every step: 3 lookups, 0.2¢, 132 seconds</summary>
+      <ol class="steps">
+        <li><b>Investigator</b> looked up price history (E1)</li><li><b>Investigator</b> looked up other company news (E2)</li><li><b>Investigator</b> looked up sector and closest peers (E3)</li><li><b>Investigator</b> submitted an answer</li><li><b>Challenger</b> ruled on every claim</li>
+      </ol>
+      <p class="meta">2 of 4 claims did not survive checking and were dropped.</p>
+      
+      <div class="ev" id="s2026-12-31-MA-E1">
+        <p><b>E1</b> Price history: MA</p>
+        <pre tabindex="0">session | stock | S&amp;P 500 fund | beyond market | unusualness (z) | volume vs usual
+2026-12-23 | +0.5% | +0.8% | +0.3% | +0.2 | 0.5x
+2026-12-24 | +1.8% | +0.8% | +1.5% | +1.2 | 0.3x
+2026-12-28 | -0.5% | -0.2% | -0.4% | -0.3 | 0.5x
+2026-12-29 | +0.2% | -0.3% | +0.3% | +0.2 | 0.9x
+2026-12-30 | -1.0% | -0.9% | -0.7% | -0.5 | 0.7x
+2026-12-31 | -1.9% | -0.8% | -1.6% | -1.2 | 1.4x  &lt;- the session in question
+|z| of 2 or more is an unusual day for this stock.</pre>
+      </div>
+      
+      <div class="ev" id="s2026-12-31-MA-E2">
+        <p><b>E2</b> Other company news: MA</p>
+        <pre tabindex="0">1 distinct headlines (times are New York).
+  Thu 31 Dec 05:32 [en.antaranews.com] Asia Pacific poised for resilient growth, but gains remain uneven: Mastercard Economics Institute 2027 Outlook</pre>
+      </div>
+      
+      <div class="ev" id="s2026-12-31-MA-E3">
+        <p><b>E3</b> Sector and closest peers: MA</p>
+        <pre tabindex="0">Financials: 73 other S&amp;P 500 companies on 2026-12-31.
+Median stock move -0.7%; MA ranked 70 of 74 by return.
+Stocks that usually move with it most:
+  V: -2.0% (z -1.3, correlation 0.93)
+  MCO: -1.3% (z -0.6, correlation 0.65)
+  ICE: -0.7% (z -0.4, correlation 0.62)
+  MRSH: -0.7% (z -0.5, correlation 0.62)
+  PRU: -0.6% (z -0.0, correlation 0.59)
+  MSCI: -0.6% (z -0.1, correlation 0.59)</pre>
+      </div>
+      
+    </details>
+  </article>
+  
+</section>
+
+
+
+
+<section class="wall">
+  <h2>The rest of the day’s company news</h2>
+  <p class="note">One headline per company, 64 of 76 shown. The marked ones came with an unusual move, whatever caused it.</p>
+  <p class="tape"><span>Mondelez Has Delivered Bigger Stock Gains but Hershey Has More Cash Behind Its Dividend</span> <i>·</i> <span>Vertiv Is Down About 50% From Its High Even After Raising Guidance. Here&#39;s What It Needs to Show in 2027.</span> <i>·</i> <span>Dana Stock Tumbles Nearly 10% as Auto Parts Giant Gets Hit by Downgrade Before Its $5.1 Billion Eaton Deal</span> <i>·</i> <span>Nike Stock Sinks Again to $32.47 as Sneaker Giant Nears Its Worst Year Ever With One Trading Day Left in 2026</span> <i>·</i> <span>McDonald&#39;s Stock Falls $1.42 as Investors Wait for New 2027 Value Menu to Win Back Budget-Minded Diners</span> <i>·</i> <span>Coca-Cola Stock Dips but Beats the Dow After a Huge 2026 Rally: What Its Big 2027 Revenue Hit Really Means</span> <i>·</i> <span>Johnson &amp; Johnson Stock Falls a Day After $5.5 Billion Talc Settlement Clears a Major Hurdle: What to Know</span> <i>·</i> <span>Stryker Investors Challenge Inari Supply Disclosures in Proposed Lawsuit | EconoTimes</span> <i>·</i> <span>Alo&#39;s Aggressive Store Expansion Puts Lululemon (NASDAQ: LULU) Under Pressure As Shares Sit 81% Off Their Peak</span> <i>·</i> <span>Why Cisco Stock Bumped Higher Today</span> <i>·</i> <span>Super Micro (SMCI) Trades at Four Times Earnings. Bargain or Value Trap?</span> <i>·</i> <span>Contract dispute between Cigna, Mount Sinai could leave tens of thousands looking for new doctors-Newsday</span> <i>·</i> <span>CTVA INVESTOR DEADLINE: Corteva, Inc. Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before February 22,2027 Deadline</span> <i>·</i> <span>&#39;They Would Run Away From This Deal in a Second,&#39; Mark Cuban Just Wrote of UnitedHealth&#39;s Latest Takeover Bid. Here&#39;s the Math for a 71-Year-Old Retiree on One of Its Medicare Plans Who Needs Both Cataracts Removed</span> <i>·</i> <span>Why Akamai Technologies Stock Was a Winner on Wednesday</span> <i>·</i> <span>Marvel Posts Black Widow Tribute Video After ‘Avengers: Doomsday,’ Igniting Fan Demand to Bring Scarlett Johansson Back After Disney Lawsuit</span> <i>·</i> <span>General Mills&#39; CEO Hands Over the Job This Week After Saying the Company Returned $17 Billion to Shareholders. A 67-Year-Old Who Bought 1,000 Shares on His First Day Has Collected Every Dividend and Still Has Less Than He Paid</span> <i>·</i> <span>Newmont Shares Fall Nearly 2% on ASX as Gold Miner Trades 15% Under 52-Week High Amid Broader Market Decline</span> <i>·</i> <span>Bilingual Direct Sales Agent Specialist at Allstate / Insurance Journal Jobs</span> <i>·</i> <span>Trump downplayed Nvidia CEO’s affair with alleged spy to protect chip sales: Report</span> <i>·</i> <span>Gen Digital (GEN) Breaks New Ground With Shares at an All-Time High</span> <i>·</i> <span>Intel CEO turns to startup model to speed up CPU development as RosaicLabs link emerges</span> <i>·</i> <span>Verizon&#39;s CEO says AI agents will need their own plans</span> <i>·</i> <span>Walmart brings back Sriram Venkataraman as Flipkart group CFO- Moneycontrol.com</span> <i>·</i> <span>Boom or Bubble? Moderna Stock Has Soared 747% in 2026. Here&#39;s What Its Valuation Says Now.</span> <i>·</i> <span>PANW stock price today: Palo Alto Networks hits record high, nearly triples in 2026; what&#39;s driving the rally? | Stock Market News</span> <i>·</i> <span>Here&#39;s How Many Shares of PepsiCo You&#39;d Need for $10,000 in Yearly Dividends</span> <i>·</i> <span>Judge freezes CFTC approvals of Kalshi, Coinbase and Bitnomial single-stock perpetuals</span> <i>·</i> <span>Warren Buffett&#39;s Successor, Greg Abel, Enters 2027 With 61% of Berkshire Hathaway&#39;s $352 Billion Portfolio in 5 Unstoppable Stocks</span> <i>·</i> <span>Asia Pacific poised for resilient growth, but gains remain uneven: Mastercard Economics Institute 2027 Outlook</span> <i>·</i> <span>Nu vs. PayPal: Which Fintech Stock Has More Upside in 2027?</span> <i>·</i> <span>Kaaka USA Advance Booking Update: Chiranjeevi&#39;s Film Crosses $100K In US Pre-Sales</span> <i>·</i> <span>Boeing Investors Must File for Lead Role in 737 Suit by Feb. 2 | EconoTimes</span> <i>·</i> <span>Salesforce CEO Marc Benioff shares tech jobs that AI will create most in 2027, says: Help wanted to...</span> <i>·</i> <span>Brown &amp; Brown, Inc. announces 2026 fourth-quarter earnings release and conference call dates</span> <i>·</i> <span>Meet Mira Kulkarni, who started Forest Essentials with ₹2 lakh at 45; now acquired by Estée Lauder | Company Business News</span> <i>·</i> <span>BlackRock European Growth &amp; Dividend Trust Plc-Net Asset Value(s)</span> <i>·</i> <span>Qualcomm Fell 13% in 3 Months: Two Wall Street Analysts Expect Roughly 80% Gains From Here</span> <i>·</i> <span>Lilly (LLY) Highlights Zepbound Weight-Loss Benefits As New Savings Offer Begins; Stock Down</span> <i>·</i> <span>Ravens Need To Upgrade From Derrick Henry In 2027, Longtime NFL GM Contends</span> <i>·</i> <span>Google AI Breach Echoes SolarWinds. Here&#39;s What Cybersecurity Stocks Did in the Year After.</span> <i>·</i> <span>CCI clears Blackstone-backed ASK Group&#39;s acquisition of SageOne Investment Managers- Moneycontrol.com</span> <i>·</i> <span>Is Pfizer&#39;s Dividend Safe in 2027?</span> <i>·</i> <span>CenterPoint Energy files natural gas upgrade plan, proposes rate adjustments-WBIW</span> <i>·</i> <span>Here&#39;s Why Sandisk Could Have the Most Upside of Any Stock in the Market in 2027</span> <i>·</i> <span>SueWallSt Reminds Shareholders of a Lead Plaintiff Deadline of February 19,2027 in Caterpillar Inc. Lawsuit-CAT</span> <i>·</i> <span>Will Netflix Do &#39;A Big, Dumb Deal&#39; To Spur Growth In 2027?</span> <i>·</i> <span>Microsoft finally gave the Windows Run dialog a proper upgrade</span> <i>·</i> <span>What Wall Street Is Watching After Oracle Stock&#39;s Brutal 2026 Slide</span> <i>·</i> <span>Amazon Offloads Levoit Top-Fill Humidifiers After 100K+ Sold, Ring In the New Year With a Record Low Deal</span> <i>·</i> <span>NOW DEADLINE: Levi &amp; Korsinsky Reminds ServiceNow, Inc. Investors of...</span> <i>·</i> <span>Amcor plc is the Highest Yielding Dividend Aristocrat-Here&#39;s What $5,000 Invested 10 Years Ago is Now</span> <i>·</i> <span>Meetings are not work, says Southwest Airlines CEO—and he took action, by blocking his calendar every afternoon from Wednesday to Friday</span> <i>·</i> <span>Stock Of The Day Cardinal Health Offers Growth And Defense</span> <i>·</i> <span>Why The iPhone 20 Screen Could Be Apple’s Biggest Upgrade Yet</span> <i>·</i> <span>The Road Ahead for Uber Stock Looks More Interesting Than Ever</span> <i>·</i> <span>Tom Lee Has a New Favorite Magnificent 7 Stock for 2027 and It&#39;s Not Tesla</span> <i>·</i> <span>Levi &amp; Korsinsky Notifies Lennar Corporation (LEN) Shareholders of...</span> <i>·</i> <span>Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs</span> <i>·</i> <span>Micron Shares Extend Losing Streak to Eight Trading Sessions | EconoTimes</span> <i>·</i> <span>Meta Platforms’ (META) New AI Agent Muse Is Reinforcing Investor Confidence in Its AI Strategy</span> <i>·</i> <span>Intercontinental Exchange (ICE) Accelerates Electronic Fixed-Income Expansion via MarketAxess Acquisition</span> <i>·</i> <span>UPS Yields Nearly 6% and Its Dividend Eats Up 90% of Projected Adjusted Earnings</span> <i>·</i> <span>Palantir Stock at a Record High: Strong Business, Steep Price</span></p>
+</section>
+
+
+<section class="cost">
+  <h2>What tonight cost</h2>
+  <p><b>0.9¢</b> of Claude Haiku 5.5, bringing the month to $0.01 of a $10 hard cap. Page made 31 Dec, 9:28 p.m. New York time. <a href="data/2026-12-31.json">Raw data for this page</a></p>
+  <p class="pager"><a href="2026-12-30.html">← 30 Dec 2026</a></p>
+</section>
+<script>
+function openTarget(){var t=location.hash&&document.getElementById(location.hash.slice(1)),d=t&&t.closest('details');if(d){d.open=true;t.scrollIntoView({block:'center'})}}
+addEventListener('hashchange',openTarget);openTarget();
+document.querySelectorAll('[data-open]').forEach(function(a){a.addEventListener('click',function(){if(a.hash===location.hash)openTarget()})});
+</script>
+</main>
+<footer>
+  <p>This is general education, not personalized financial advice.</p>
+  <p>Written by software and not reviewed by a person before publishing. Headlines belong to their publishers and link to them. News from the GDELT Project, prices from Yahoo Finance, filings from SEC EDGAR.</p>
+</footer>
+</body>
+</html>
